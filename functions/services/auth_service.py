@@ -14,6 +14,22 @@ students_repo = FirestoreRepository("students")
 profiles_repo = FirestoreRepository("profiles")
 otps_repo = FirestoreRepository("otpVerifications")
 
+def _peer_call_node(endpoint: str, method: str = "POST", data: dict = None) -> dict:
+    try:
+        import httpx
+        peer_base = getattr(settings, "NODE_PEER_BASE", "https://digiindia-student-innovation-platform-2.onrender.com")
+        url = f"{peer_base}{endpoint}"
+        with httpx.Client(timeout=6.0) as client:
+            if method.upper() == "POST":
+                r = client.post(url, json=data or {}, headers={"Accept": "application/json"})
+            else:
+                r = client.get(url, headers={"Accept": "application/json"})
+            if r.status_code == 200:
+                return r.json()
+    except Exception:
+        pass
+    return None
+
 class AuthService:
 
     @staticmethod
@@ -202,29 +218,49 @@ class AuthService:
                     "token": token
                 }
 
-        if not student:
-            raise Exception("Invalid SPN/Email or password")
+        # Check local student credentials
+        if student and cls.verify_password(schema.password, student.get("passwordHash", "")):
+            uid = student["uid"]
+            profile = profiles_repo.get(uid) or {}
+            role = student.get("role", "student")
+            if student.get("email", "").lower() == settings.ADMIN_EMAIL.lower():
+                role = "admin"
 
-        if not cls.verify_password(schema.password, student.get("passwordHash", "")):
-            raise Exception("Invalid SPN/Email or password")
+            token = cls.create_jwt_token(uid, student["email"], role)
+            return {
+                "student": {
+                    "uid": uid,
+                    "spn": student.get("spn", ""),
+                    "email": student["email"],
+                    "fullName": profile.get("fullName", student.get("email", "").split("@")[0]),
+                    "role": role
+                },
+                "token": token
+            }
 
-        uid = student["uid"]
-        profile = profiles_repo.get(uid) or {}
-        role = student.get("role", "student")
-        if student.get("email", "").lower() == settings.ADMIN_EMAIL.lower():
-            role = "admin"
-
-        token = cls.create_jwt_token(uid, student["email"], role)
-        return {
-            "student": {
+        # Peer Authentication Failover: Check Node.js Render Gateway
+        peer_data = _peer_call_node("/api/v1/auth/login", "POST", {"identifier": schema.identifier, "password": schema.password})
+        if peer_data and peer_data.get("token") and peer_data.get("student"):
+            peer_s = peer_data["student"]
+            uid = peer_s.get("uid") or (student.get("uid") if student else str(uuid.uuid4()))
+            synced_student = {
+                **(student or {}),
                 "uid": uid,
-                "spn": student.get("spn", ""),
-                "email": student["email"],
-                "fullName": profile.get("fullName", student.get("email", "").split("@")[0]),
-                "role": role
-            },
-            "token": token
-        }
+                "spn": peer_s.get("spn") or (student.get("spn") if student else ""),
+                "email": peer_s.get("email") or (student.get("email") if student else target),
+                "passwordHash": cls.hash_password(schema.password),
+                "role": peer_s.get("role", "student"),
+                "status": "active",
+                "verificationStatus": "verified",
+                "updatedAt": time.time()
+            }
+            try:
+                students_repo.set(uid, synced_student)
+            except Exception:
+                pass
+            return peer_data
+
+        raise Exception("Invalid SPN/Email or password")
 
 
     @classmethod
@@ -322,22 +358,39 @@ class AuthService:
 
         target_email = student.get("email")
         record = otps_repo.get(target_email)
-        if not record:
-            raise Exception("No active password reset request found. Request a new OTP.")
+        reset_success = False
 
-        if time.time() > record.get("expiresAt", 0):
-            raise Exception("OTP has expired. Please request a new one.")
+        if record and time.time() <= record.get("expiresAt", 0) and record.get("otp") == otp:
+            reset_success = True
+            otps_repo.delete(target_email)
+        else:
+            # Peer reset fallback with Node Render
+            peer_res = _peer_call_node("/api/v1/auth/forgot-password/reset", "POST", {
+                "identifier": identifier,
+                "otp": otp,
+                "newPassword": new_password
+            })
+            if peer_res and peer_res.get("status") == "success":
+                reset_success = True
 
-        if record.get("otp") != otp:
-            raise Exception("Invalid OTP verification code")
+        if not reset_success:
+            raise Exception("Invalid OTP verification code or expired request")
 
-        # Hash and update password
+        # Hash and update password locally
         hashed_password = cls.hash_password(new_password)
         student["passwordHash"] = hashed_password
         student["updatedAt"] = time.time()
         students_repo.set(student["uid"], student)
 
-        otps_repo.delete(target_email)
+        # Non-blocking peer sync to Node Render
+        try:
+            _peer_call_node("/api/v1/auth/forgot-password/reset", "POST", {
+                "identifier": identifier,
+                "otp": otp,
+                "newPassword": new_password
+            })
+        except Exception:
+            pass
 
         return {"message": "Password reset successfully! You can now log in with your new password.", "status": "success"}
 

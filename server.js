@@ -20,6 +20,44 @@ const ADMIN_NAME = process.env.ADMIN_NAME || 'Super Administrator';
 const ADMIN_EMAIL = (process.env.ADMIN_EMAIL || 'its.akshatnetworkhub23@gmail.com').toLowerCase();
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'Admin@987';
 const FIREBASE_PROJECT_ID = process.env.FIREBASE_PROJECT_ID || 'digiindia-studentcollaboration';
+const PYTHON_PEER_BASE = process.env.PYTHON_PEER_BASE || 'https://digiindia-student-platform.onrender.com';
+
+function forwardToPeer(url, method = 'GET', body = null, headers = {}) {
+  return new Promise((resolve) => {
+    try {
+      const parsed = new URL(url);
+      const postData = body ? (typeof body === 'string' ? body : JSON.stringify(body)) : null;
+      const reqHeaders = { 'Accept': 'application/json', 'User-Agent': 'DigiIndia-NodeGateway-Peer/1.0', ...headers };
+      if (postData) {
+        reqHeaders['Content-Type'] = 'application/json';
+        reqHeaders['Content-Length'] = Buffer.byteLength(postData);
+      }
+      delete reqHeaders['host'];
+      const req = https.request({
+        hostname: parsed.hostname,
+        port: parsed.port || 443,
+        path: parsed.pathname + parsed.search,
+        method: method,
+        headers: reqHeaders,
+        timeout: 6000
+      }, (res) => {
+        let resData = '';
+        res.on('data', chunk => resData += chunk);
+        res.on('end', () => {
+          let parsedBody = null;
+          try { parsedBody = JSON.parse(resData); } catch (e) { parsedBody = resData; }
+          resolve({ status: res.statusCode, headers: res.headers, body: parsedBody });
+        });
+      });
+      req.on('error', (err) => resolve({ status: 502, error: err.message, body: null }));
+      req.on('timeout', () => { req.destroy(); resolve({ status: 504, error: 'timeout', body: null }); });
+      if (postData) req.write(postData);
+      req.end();
+    } catch (err) {
+      resolve({ status: 500, error: err.message, body: null });
+    }
+  });
+}
 
 // Middleware
 app.use(cors({ origin: '*' }));
@@ -558,6 +596,10 @@ app.post('/api/v1/auth/register', async (req, res) => {
     await saveDoc('profiles', uid, profileDoc);
 
     const token = createJWTToken(uid, email, role);
+
+    // Non-blocking background sync with Python Render
+    forwardToPeer(`${PYTHON_PEER_BASE}/api/v1/auth/register`, 'POST', req.body).catch(() => {});
+
     return res.json({
       student: { uid, spn, email, fullName, role },
       token
@@ -601,25 +643,52 @@ app.post('/api/v1/auth/login', async (req, res) => {
       }
     }
 
-    if (!student || !verifyPassword(password, student.passwordHash)) {
-      return res.status(401).json({ detail: 'Invalid SPN/Email or password' });
+    // 1. Direct local credential verification
+    if (student && verifyPassword(password, student.passwordHash)) {
+      const profiles = await getCollectionDocs('profiles');
+      const profile = profiles.find(p => p.profileId === student.uid || p.studentUID === student.uid) || {};
+      const role = student.email.toLowerCase() === ADMIN_EMAIL ? 'admin' : (student.role || 'student');
+      const token = createJWTToken(student.uid, student.email, role);
+
+      return res.json({
+        student: {
+          uid: student.uid,
+          spn: student.spn || '',
+          email: student.email,
+          fullName: profile.fullName || student.email.split('@')[0],
+          role
+        },
+        token
+      });
     }
 
-    const profiles = await getCollectionDocs('profiles');
-    const profile = profiles.find(p => p.profileId === student.uid || p.studentUID === student.uid) || {};
-    const role = student.email.toLowerCase() === ADMIN_EMAIL ? 'admin' : (student.role || 'student');
-    const token = createJWTToken(student.uid, student.email, role);
+    // 2. Peer Failover: Forward to Python Render service
+    try {
+      const peerRes = await forwardToPeer(`${PYTHON_PEER_BASE}/api/v1/auth/login`, 'POST', { identifier, password });
+      if (peerRes && peerRes.status === 200 && peerRes.body && peerRes.body.token) {
+        if (peerRes.body.student) {
+          const peerStudent = peerRes.body.student;
+          const uid = peerStudent.uid || (student ? student.uid : crypto.randomUUID());
+          const updatedStudent = {
+            ...(student || {}),
+            uid,
+            spn: peerStudent.spn || (student ? student.spn : ''),
+            email: peerStudent.email || (student ? student.email : target),
+            passwordHash: hashPassword(password),
+            role: peerStudent.role || 'student',
+            status: 'active',
+            verificationStatus: 'verified',
+            updatedAt: Date.now() / 1000
+          };
+          await saveDoc('students', uid, updatedStudent);
+        }
+        return res.status(200).json(peerRes.body);
+      }
+    } catch (peerErr) {
+      console.warn('[Peer Auth Note]:', peerErr.message);
+    }
 
-    return res.json({
-      student: {
-        uid: student.uid,
-        spn: student.spn || '',
-        email: student.email,
-        fullName: profile.fullName || student.email.split('@')[0],
-        role
-      },
-      token
-    });
+    return res.status(401).json({ detail: 'Invalid SPN/Email or password' });
   } catch (err) {
     return res.status(401).json({ detail: 'Invalid SPN/Email or password' });
   }
@@ -739,13 +808,19 @@ app.post('/api/v1/auth/forgot-password/request-otp', async (req, res) => {
 
     const ident = identifier.trim().toLowerCase();
     const students = await getCollectionDocs('students');
-    const student = students.find(s =>
+    let student = students.find(s =>
       String(s.spn).toLowerCase() === ident ||
       String(s.email).toLowerCase() === ident ||
       String(s.securityEmail).toLowerCase() === ident
     );
 
     if (!student) {
+      try {
+        const peerRes = await forwardToPeer(`${PYTHON_PEER_BASE}/api/v1/auth/forgot-password/request-otp`, 'POST', { identifier });
+        if (peerRes && peerRes.status === 200) {
+          return res.status(200).json(peerRes.body);
+        }
+      } catch (e) {}
       return res.status(400).json({ detail: 'No student account found matching the provided Primary Email or 8-digit SPN' });
     }
 
@@ -760,6 +835,9 @@ app.post('/api/v1/auth/forgot-password/request-otp', async (req, res) => {
       expiresAt,
       createdAt: Date.now() / 1000
     });
+
+    // Mirror OTP request to Python Render peer
+    forwardToPeer(`${PYTHON_PEER_BASE}/api/v1/auth/forgot-password/request-otp`, 'POST', { identifier }).catch(() => {});
 
     // Send Real OTP Email via Brevo REST API
     const profiles = await getCollectionDocs('profiles');
@@ -817,20 +895,37 @@ app.post('/api/v1/auth/forgot-password/reset', async (req, res) => {
       String(s.securityEmail).toLowerCase() === ident
     );
 
-    if (!student) return res.status(400).json({ detail: 'Invalid SPN or Email' });
-
     const records = await getCollectionDocs('otpVerifications');
-    const record = records.find(r => r.email === student.email);
+    const record = student ? records.find(r => r.email === student.email) : null;
 
-    if (!record) return res.status(400).json({ detail: 'No active password reset request found. Request a new OTP.' });
-    if ((Date.now() / 1000) > record.expiresAt) return res.status(400).json({ detail: 'OTP has expired. Please request a new one.' });
-    if (record.otp !== otp) return res.status(400).json({ detail: 'Invalid OTP verification code' });
+    let resetSuccess = false;
+
+    if (record && (Date.now() / 1000) <= record.expiresAt && record.otp === otp) {
+      resetSuccess = true;
+    } else {
+      // Peer reset failover with Python Render
+      try {
+        const peerRes = await forwardToPeer(`${PYTHON_PEER_BASE}/api/v1/auth/forgot-password/reset`, 'POST', { identifier, otp, newPassword });
+        if (peerRes && peerRes.status === 200) {
+          resetSuccess = true;
+        }
+      } catch (e) {}
+    }
+
+    if (!resetSuccess) {
+      return res.status(400).json({ detail: 'Invalid OTP verification code or expired request' });
+    }
 
     // Update password with zero length limitations
     const newHash = hashPassword(newPassword);
-    student.passwordHash = newHash;
-    student.updatedAt = Date.now() / 1000;
-    await saveDoc('students', student.uid, student);
+    if (student) {
+      student.passwordHash = newHash;
+      student.updatedAt = Date.now() / 1000;
+      await saveDoc('students', student.uid, student);
+    }
+
+    // Mirror reset to Python backend in background
+    forwardToPeer(`${PYTHON_PEER_BASE}/api/v1/auth/forgot-password/reset`, 'POST', { identifier, otp, newPassword }).catch(() => {});
 
     return res.json({
       message: 'Password reset successfully! You can now log in with your new password.',
@@ -4289,8 +4384,15 @@ app.get('/api/v1/ai/knowledge/:knowledgeId', async (req, res) => {
   }
 });
 
-// Catch-all API 404 middleware
-app.use('/api', (req, res) => {
+// Catch-all API peer proxy middleware for Python Render fallback
+app.use('/api', async (req, res) => {
+  try {
+    const peerRes = await forwardToPeer(`${PYTHON_PEER_BASE}${req.originalUrl}`, req.method, req.body, req.headers);
+    if (peerRes && peerRes.status && peerRes.status !== 502 && peerRes.status !== 504) {
+      return res.status(peerRes.status).json(peerRes.body);
+    }
+  } catch (e) {}
+
   res.status(404).json({
     detail: `API endpoint '${req.originalUrl}' not found`,
     status: 404,

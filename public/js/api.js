@@ -48,30 +48,52 @@ const API = {
 
         options.headers = headers;
 
-        const isGet = !options.method || options.method.toUpperCase() === "GET";
+        // Calculate transparent peer fallback URL for dual-engine resilience
         let fallbackUrl = null;
-        if (isGet) {
-            if (url.includes("digiindia-student-platform.onrender.com")) {
-                fallbackUrl = `https://digiindia-student-innovation-platform-2.onrender.com/api/v1${endpoint}`;
-            } else if (url.includes("digiindia-student-innovation-platform-2.onrender.com")) {
-                fallbackUrl = `https://digiindia-student-platform.onrender.com/api/v1${endpoint}`;
-            } else if (url.includes("web.app") || url.includes("firebaseapp.com")) {
-                fallbackUrl = `https://digiindia-student-platform.onrender.com/api/v1${endpoint}`;
-            }
+        if (url.includes("digiindia-student-platform.onrender.com")) {
+            fallbackUrl = `https://digiindia-student-innovation-platform-2.onrender.com/api/v1${endpoint}`;
+        } else if (url.includes("digiindia-student-innovation-platform-2.onrender.com")) {
+            fallbackUrl = `https://digiindia-student-platform.onrender.com/api/v1${endpoint}`;
+        } else if (window.location.origin.includes("web.app") || window.location.origin.includes("firebaseapp.com")) {
+            fallbackUrl = `https://digiindia-student-platform.onrender.com/api/v1${endpoint}`;
         }
+
+        const shouldRetryWithPeer = (status) => {
+            // Failover on 401 (auth out-of-sync), 404 (route on peer service), or 5xx (server error/cold start)
+            return status === 401 || status === 404 || status >= 500;
+        };
+
+        const tryPeerFallback = async (originalErr) => {
+            if (!fallbackUrl) throw originalErr;
+            try {
+                const fbRes = await fetch(fallbackUrl, options);
+                const fbData = await fbRes.json().catch(() => ({}));
+                if (fbRes.ok) {
+                    return fbData;
+                }
+                let fbErrMsg = fbData.detail || fbData.message || `Peer request failed with status ${fbRes.status}`;
+                if (Array.isArray(fbErrMsg)) {
+                    fbErrMsg = fbErrMsg.map(e => `${e.loc ? e.loc.join('->') + ': ' : ''}${e.msg}`).join('; ');
+                } else if (typeof fbErrMsg === 'object') {
+                    fbErrMsg = JSON.stringify(fbErrMsg);
+                }
+                throw new Error(fbErrMsg);
+            } catch (fbErr) {
+                throw (fbErr.message && !fbErr.message.includes('fetch')) ? fbErr : originalErr;
+            }
+        };
 
         try {
             const res = await fetch(url, options);
             const data = await res.json().catch(() => ({}));
             if (!res.ok) {
-                // If 404 on GET request, attempt automatic transparent peer mirror failover
-                if (res.status === 404 && fallbackUrl) {
+                // If status warrants failover and fallbackUrl is present, attempt peer request
+                if (fallbackUrl && shouldRetryWithPeer(res.status)) {
                     try {
-                        const fallbackRes = await fetch(fallbackUrl, options);
-                        if (fallbackRes.ok) {
-                            return await fallbackRes.json();
-                        }
-                    } catch (fbErr) {}
+                        return await tryPeerFallback(new Error(data.detail || data.message || `Status ${res.status}`));
+                    } catch (peerErr) {
+                        throw peerErr;
+                    }
                 }
 
                 let errMsg = data.detail || data.message || `Request failed with status ${res.status}`;
@@ -85,13 +107,13 @@ const API = {
 
             return data;
         } catch (err) {
-            if (isGet && fallbackUrl) {
+            if (fallbackUrl) {
                 try {
-                    const fallbackRes = await fetch(fallbackUrl, options);
-                    if (fallbackRes.ok) {
-                        return await fallbackRes.json();
-                    }
-                } catch (fbErr) {}
+                    return await tryPeerFallback(err);
+                } catch (finalErr) {
+                    console.error(`API Error [${endpoint}]:`, finalErr);
+                    throw finalErr;
+                }
             }
             console.error(`API Error [${endpoint}]:`, err);
             throw err;

@@ -23,9 +23,10 @@ class Settings:
     APP_URL: str = os.getenv("APP_URL", "http://localhost:8000")
     FRONTEND_URL: str = os.getenv("FRONTEND_URL", "http://localhost:5500")
 
-    JWT_SECRET: str = os.getenv("JWT_SECRET", "default_secret_key_digi_india")
+    JWT_SECRET: str = os.getenv("JWT_SECRET", "digi-india-881238-17136031-lucky-project-222594960207")
     JWT_ALGORITHM: str = os.getenv("JWT_ALGORITHM", "HS256")
     JWT_EXPIRE_MINUTES: int = int(os.getenv("JWT_EXPIRE_MINUTES", "1440"))
+    NODE_PEER_BASE: str = os.getenv("NODE_PEER_BASE", "https://digiindia-student-innovation-platform-2.onrender.com")
 
     PORT: int = int(os.getenv("PORT", "8000"))
 

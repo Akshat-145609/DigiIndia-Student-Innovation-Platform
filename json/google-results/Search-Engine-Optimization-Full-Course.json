@@ -1,0 +1,567 @@
+{
+  "search_metadata": {
+    "id": "6b17fc80375c34a9f1c73943",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/tEnlWEwgkAJ_BGPKQac1WL3YARH-CEoDgMUlNkH9uiM/6b17fc80375c34a9f1c73943.json",
+    "markdown_endpoint": "https://serpapi.com/searches/tEnlWEwgkAJ_BGPKQac1WL3YARH-CEoDgMUlNkH9uiM/6b17fc80375c34a9f1c73943.md",
+    "created_at": "2026-12-08 12:48:00 UTC",
+    "processed_at": "2026-12-08 12:48:00 UTC",
+    "google_url": "https://www.google.com/search?q=Search+Engine+Optimization+Full+Course&oq=Search+Engine+Optimization+Full+Course&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM",
+    "raw_html_file": "https://serpapi.com/searches/tEnlWEwgkAJ_BGPKQac1WL3YARH-CEoDgMUlNkH9uiM/6b17fc80375c34a9f1c73943.html",
+    "total_time_taken": 1.57
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Search Engine Optimization Full Course",
+    "location_requested": "Austin, Texas, United States",
+    "location_used": "Austin,Texas,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Search Engine Optimization Full Course",
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "SEO Tutorial for Beginners | SEO Training Course",
+      "link": "https://www.youtube.com/watch?v=f-OugXil1os",
+      "thumbnail": "https://serpapi.com/searches/6b17fc80375c34a9f1c73943/images/mDuiUc0LUKjVr5Qypm-VxF9-xq3Rx1-3VNsWLfRfl6Q.jpg",
+      "channel": "Simplilearn",
+      "duration": "5:57:03",
+      "platform": "YouTube",
+      "date": "Dec 21, 2024",
+      "snippet": "SEO helps businesses rank higher on search engines like Google, driving organic traffic. It involves on-page, off-page, and technical optimization.",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRnh-p6zm4NJXidQQDLXPFraFGvdxNuP-qhDA"
+    },
+    {
+      "position": 2,
+      "title": "SEO Full Course 2026 | SEO Tutorial for Beginners",
+      "link": "https://www.youtube.com/watch?v=0wY741qw0Ys",
+      "thumbnail": "https://serpapi.com/searches/6b17fc80375c34a9f1c73943/images/IUHWXzdEAMIiSNehQwkzI-awjTy9_Fj2OlqD7-qTMsY.jpg",
+      "channel": "Simplilearn",
+      "duration": "6:41:52",
+      "platform": "YouTube",
+      "date": "May 21, 2025",
+      "snippet": "Learn SEO basics, including keyword research, on-page, off-page, and technical SEO, to improve website ranking and drive traffic.",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQgCMiqWqsZRAbCGA6Fm4Ki4a1kwUvvzYvosA"
+    },
+    {
+      "position": 3,
+      "title": "SEO Full Course 2027 [FREE] | SEO Tutorial For Beginners",
+      "link": "https://www.youtube.com/watch?v=jF71pyWlxx4",
+      "thumbnail": "https://serpapi.com/searches/6b17fc80375c34a9f1c73943/images/S29K-DwG91ObBLeNp6KEeTgJ2Ok_0gP9g0xtuRLAzPE.jpg",
+      "channel": "Simplilearn",
+      "duration": "5:13:05",
+      "platform": "YouTube",
+      "date": "May 6, 2026",
+      "snippet": "SEO helps websites appear in search results, attract the right audience, and build long-term online visibility without paid ads.",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTDI1TUhF7w5gcMFLOMIaWMGxgg65aRSjXWCw"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Is SEO still a thing in 2026?",
+      "type": "ai_overview",
+      "page_token": "hhgQgHicHdBRboIwAADQ7BS7gZ8qOFw0McuYAkPppC2t8GOQgpUWSgSF8bXsLPvaYXaAnWUfW3aDl_f-IU-l-L7Z8aap6vlo1Lbt8KjUUabDRBWjuH4tk1ESS3mIEzGf3k-1hyxZrOrWfFKt6QdwFUomQ8kRIFEZFbNnpIE16gM9mXAjlZUAlAThODCogNdoUk1TzDZQ7zaRxXWaQxXpvsHsDnqrziETaKdLEBIJ850OlzgQPXR4D7BLDzbLvN46UwLqsCfrgFYmo57mOXKJHNWhHF7SnOdkJ1osGkUKQJhTXUJNGVBU2p9t6lOSUWFsgSOQpbOCaZxvMPChNTNibPqQPHZhWdmHseXaJ9dEq7sWYmYzmxiwZNsXzIGPA43k5IKku_Yxib0eclR05iBLrovJ4H9ssc-KZl6d1fEzOadxk7J93HyJ25-3Xwe3gWQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=hhgQgHicHdBRboIwAADQ7BS7gZ8qOFw0McuYAkPppC2t8GOQgpUWSgSF8bXsLPvaYXaAnWUfW3aDl_f-IU-l-L7Z8aap6vlo1Lbt8KjUUabDRBWjuH4tk1ESS3mIEzGf3k-1hyxZrOrWfFKt6QdwFUomQ8kRIFEZFbNnpIE16gM9mXAjlZUAlAThODCogNdoUk1TzDZQ7zaRxXWaQxXpvsHsDnqrziETaKdLEBIJ850OlzgQPXR4D7BLDzbLvN46UwLqsCfrgFYmo57mOXKJHNWhHF7SnOdkJ1osGkUKQJhTXUJNGVBU2p9t6lOSUWFsgSOQpbOCaZxvMPChNTNibPqQPHZhWdmHseXaJ9dEq7sWYmYzmxiwZNsXzIGPA43k5IKku_Yxib0eclR05iBLrovJ4H9ssc-KZl6d1fEzOadxk7J93HyJ25-3Xwe3gWQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVN6aG1TamhMYTNGUmJ6aEpUVk5DTVRWeWR6TnVUM05OWnpWbWQwZE1MVTFMVVZaWlEzb3dSRFZPWmpOT1dIQmFYM1ZzWWpOSk1rOHRjRVIxUm5STk9HNWpkMDlYUm1ocE4zVkJWbXhmWVV0NVlUWnVXazQxT0dadFVSSVhaMlozV0dFdE0xQkVYM2xwTUZCRlVERmlla1p2UVVrYUlrRklUakJGTjBaalJEWlpZVmhRVmpoWlN6ZEhTMUYxWlZaQlpYb3RSVTVaVm5jIiwiZmN2IjoiMyIsImVpIjoiZ2Z3WGEtM1BEX3lpMFBFUDFiekZvQUkiLCJxYyI6IkNpWnpaV0Z5WTJnZ1pXNW5hVzVsSUc5d2RHbHRhWHBoZEdsdmJpQm1kV3hzSUdOdmRYSnpaUkFBZmFBWk5qOCIsInF1ZXN0aW9uIjoiSXMgU0VPIHN0aWxsIGEgdGhpbmcgaW4gMjAyNj8iLCJsayI6IkdoeHBjeUJ6Wlc4Z2MzUnBiR3dnWVNCMGFHbHVaeUJwYmlBeU1ESTIiLCJicyI6ImM0V1B2d3ZDTUJDRmNjM2twRkpVYnZZWEVzRTFnd2gyY25CMGtOQ203VUY2a1NSRjlLODNzUjBVRk9mNzN2ZmVNY0VtcVlQVF9nak9vOVlnd1ZkSUpTQUJYX090NE5Oa2pBNmNNdDhCZG1iemc3bEJKZ2xTMEVwYUNyQzBXUVdLU2lRRjV1cXh4b2YwYUVqd1JUS3JPaHpfNG16RGhyczNjWnhaMzUzU2hlQ2paUEFwTWQySlhkaXFEZVVtckMyYU1Eb0dNOU5ZRl95a1k0MmtQTDVRV0tVRVh5YnoxaFVTTHo3YWZ2TDkzaE0iLCJpZCI6ImZjX2dmd1hhLTNQRF95aTBQRVAxYnpGb0FJXzQifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVN6aG1TamhMYTNGUmJ6aEpUVk5DTVRWeWR6TnVUM05OWnpWbWQwZE1MVTFMVVZaWlEzb3dSRFZPWmpOT1dIQmFYM1ZzWWpOSk1rOHRjRVIxUm5STk9HNWpkMDlYUm1ocE4zVkJWbXhmWVV0NVlUWnVXazQxT0dadFVSSVhaMlozV0dFdE0xQkVYM2xwTUZCRlVERmlla1p2UVVrYUlrRklUakJGTjBaalJEWlpZVmhRVmpoWlN6ZEhTMUYxWlZaQlpYb3RSVTVaVm5jIiwiZmN2IjoiMyIsImVpIjoiZ2Z3WGEtM1BEX3lpMFBFUDFiekZvQUkiLCJxYyI6IkNpWnpaV0Z5WTJnZ1pXNW5hVzVsSUc5d2RHbHRhWHBoZEdsdmJpQm1kV3hzSUdOdmRYSnpaUkFBZmFBWk5qOCIsInF1ZXN0aW9uIjoiSXMgU0VPIHN0aWxsIGEgdGhpbmcgaW4gMjAyNj8iLCJsayI6IkdoeHBjeUJ6Wlc4Z2MzUnBiR3dnWVNCMGFHbHVaeUJwYmlBeU1ESTIiLCJicyI6ImM0V1B2d3ZDTUJDRmNjM2twRkpVYnZZWEVzRTFnd2gyY25CMGtOQ203VUY2a1NSRjlLODNzUjBVRk9mNzN2ZmVNY0VtcVlQVF9nak9vOVlnd1ZkSUpTQUJYX090NE5Oa2pBNmNNdDhCZG1iemc3bEJKZ2xTMEVwYUNyQzBXUVdLU2lRRjV1cXh4b2YwYUVqd1JUS3JPaHpfNG16RGhyczNjWnhaMzUzU2hlQ2paUEFwTWQySlhkaXFEZVVtckMyYU1Eb0dNOU5ZRl95a1k0MmtQTDVRV0tVRVh5YnoxaFVTTHo3YWZ2TDkzaE0iLCJpZCI6ImZjX2dmd1hhLTNQRF95aTBQRVAxYnpGb0FJXzQifQ%3D%3D"
+    },
+    {
+      "question": "How can I learn search engine optimization?",
+      "type": "ai_overview",
+      "page_token": "VQiHpnicHdBLboJAGADg9BS9gUvlUWwwMY0oIxiZFJj5eWwMzCBjGR5VUtBV07N01cP0AD1LF036HeH7-JSnpvq5i0Xfd5fFbDYMw7Rs21IWU9bWs-xybdiMZVLmGasW88e5-nRkS_syWOt2sHwa2InkMqIm4TYfQXW1hOAwVsWcUrf3IqSAxm5gmymvRoo3wi4kupGbNHIqvMARQ0T4c6i1I6_7VxKjZ6KAyLSuxpGQhIg10NJIAJO8SWu6ASN1EsVvhJ9COYKOPapyF_SVVkTmC7N3Va4LBW9wVkjcJLo7FsgziIMAnMQIbbT2FLyPoAyRxmuuCrEn2A-QaWTE8gNYjUnTbXMF7bannRXaD0NAuJtQwKEWyFhPwzQOfNC6gFGoMcJX2Fgokl0zObK3pT75H1sejnW_6M5t-cXORdYX_JD139X97_sfsCx-0w",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=VQiHpnicHdBLboJAGADg9BS9gUvlUWwwMY0oIxiZFJj5eWwMzCBjGR5VUtBV07N01cP0AD1LF036HeH7-JSnpvq5i0Xfd5fFbDYMw7Rs21IWU9bWs-xybdiMZVLmGasW88e5-nRkS_syWOt2sHwa2InkMqIm4TYfQXW1hOAwVsWcUrf3IqSAxm5gmymvRoo3wi4kupGbNHIqvMARQ0T4c6i1I6_7VxKjZ6KAyLSuxpGQhIg10NJIAJO8SWu6ASN1EsVvhJ9COYKOPapyF_SVVkTmC7N3Va4LBW9wVkjcJLo7FsgziIMAnMQIbbT2FLyPoAyRxmuuCrEn2A-QaWTE8gNYjUnTbXMF7bannRXaD0NAuJtQwKEWyFhPwzQOfNC6gFGoMcJX2Fgokl0zObK3pT75H1sejnW_6M5t-cXORdYX_JD139X97_sfsCx-0w",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVN6aG1TamhMYTNGUmJ6aEpUVk5DTVRWeWR6TnVUM05OWnpWbWQwZE1MVTFMVVZaWlEzb3dSRFZPWmpOT1dIQmFYM1ZzWWpOSk1rOHRjRVIxUm5STk9HNWpkMDlYUm1ocE4zVkJWbXhmWVV0NVlUWnVXazQxT0dadFVSSVhaMlozV0dFdE0xQkVYM2xwTUZCRlVERmlla1p2UVVrYUlrRklUakJGTjBaalJEWlpZVmhRVmpoWlN6ZEhTMUYxWlZaQlpYb3RSVTVaVm5jIiwiZmN2IjoiMyIsImVpIjoiZ2Z3WGEtM1BEX3lpMFBFUDFiekZvQUkiLCJxYyI6IkNpWnpaV0Z5WTJnZ1pXNW5hVzVsSUc5d2RHbHRhWHBoZEdsdmJpQm1kV3hzSUdOdmRYSnpaUkFBZmFBWk5qOCIsInF1ZXN0aW9uIjoiSG93IGNhbiBJIGxlYXJuIHNlYXJjaCBlbmdpbmUgb3B0aW1pemF0aW9uPyIsImxrIjoiR2lwb2IzY2dZMkZ1SUdrZ2JHVmhjbTRnYzJWaGNtTm9JR1Z1WjJsdVpTQnZjSFJwYldsNllYUnBiMjQiLCJicyI6ImM0V1B2d3ZDTUJDRmNjM2twRkpVYnZZWEVzRTFnd2gyY25CMGtOQ203VUY2a1NSRjlLODNzUjBVRk9mNzN2ZmVNY0VtcVlQVF9nak9vOVlnd1ZkSUpTQUJYX090NE5Oa2pBNmNNdDhCZG1iemc3bEJKZ2xTMEVwYUNyQzBXUVdLU2lRRjV1cXh4b2YwYUVqd1JUS3JPaHpfNG16RGhyczNjWnhaMzUzU2hlQ2paUEFwTWQySlhkaXFEZVVtckMyYU1Eb0dNOU5ZRl95a1k0MmtQTDVRV0tVRVh5YnoxaFVTTHo3YWZ2TDkzaE0iLCJpZCI6ImZjX2dmd1hhLTNQRF95aTBQRVAxYnpGb0FJXzQifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVN6aG1TamhMYTNGUmJ6aEpUVk5DTVRWeWR6TnVUM05OWnpWbWQwZE1MVTFMVVZaWlEzb3dSRFZPWmpOT1dIQmFYM1ZzWWpOSk1rOHRjRVIxUm5STk9HNWpkMDlYUm1ocE4zVkJWbXhmWVV0NVlUWnVXazQxT0dadFVSSVhaMlozV0dFdE0xQkVYM2xwTUZCRlVERmlla1p2UVVrYUlrRklUakJGTjBaalJEWlpZVmhRVmpoWlN6ZEhTMUYxWlZaQlpYb3RSVTVaVm5jIiwiZmN2IjoiMyIsImVpIjoiZ2Z3WGEtM1BEX3lpMFBFUDFiekZvQUkiLCJxYyI6IkNpWnpaV0Z5WTJnZ1pXNW5hVzVsSUc5d2RHbHRhWHBoZEdsdmJpQm1kV3hzSUdOdmRYSnpaUkFBZmFBWk5qOCIsInF1ZXN0aW9uIjoiSG93IGNhbiBJIGxlYXJuIHNlYXJjaCBlbmdpbmUgb3B0aW1pemF0aW9uPyIsImxrIjoiR2lwb2IzY2dZMkZ1SUdrZ2JHVmhjbTRnYzJWaGNtTm9JR1Z1WjJsdVpTQnZjSFJwYldsNllYUnBiMjQiLCJicyI6ImM0V1B2d3ZDTUJDRmNjM2twRkpVYnZZWEVzRTFnd2gyY25CMGtOQ203VUY2a1NSRjlLODNzUjBVRk9mNzN2ZmVNY0VtcVlQVF9nak9vOVlnd1ZkSUpTQUJYX090NE5Oa2pBNmNNdDhCZG1iemc3bEJKZ2xTMEVwYUNyQzBXUVdLU2lRRjV1cXh4b2YwYUVqd1JUS3JPaHpfNG16RGhyczNjWnhaMzUzU2hlQ2paUEFwTWQySlhkaXFEZVVtckMyYU1Eb0dNOU5ZRl95a1k0MmtQTDVRV0tVRVh5YnoxaFVTTHo3YWZ2TDkzaE0iLCJpZCI6ImZjX2dmd1hhLTNQRF95aTBQRVAxYnpGb0FJXzQifQ%3D%3D"
+    },
+    {
+      "question": "Can I learn SEO myself?",
+      "type": "ai_overview",
+      "page_token": "-TTOpnicHdBNToNAGADQeApv4LJ0GKixSWNEmbakQ8IwM_xsGhhoafko2NICXRnP4srDeADP4kLjAd7mvX_A7lB-34RF2zanqaZ1XTfa1vUW8pGqKy05DQelqQQgTVQ5ndxP0ONGzexTZz3XneUJZkeQQQD1wAlYqXSwHDPf5-DHBAavcigXfSn1WHCS9VxvVpI4Fx4YvbdDAffRhdrmJN_DjumSU2HrsmxDr0JOzguHLRyuSGlSFHVJKcZuwPwYK-xya-IuFE6qpRH9gXiRIRXEiL3Aq6vLM71mlcLWUszZUhyKwa1kHEl1pYgNoU4xFYZP9KzKUFGsuOsx8mAm3PKYfOqjQzNPx8SZ7xzLt42O8WwhSHNOw7oTV5d7ABCE1jkWyOTzBihIHO8Zvtuoywzf_Y_N1puqnTbHevupjnnS5tk6ab_K25-3X8FNf3E",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=-TTOpnicHdBNToNAGADQeApv4LJ0GKixSWNEmbakQ8IwM_xsGhhoafko2NICXRnP4srDeADP4kLjAd7mvX_A7lB-34RF2zanqaZ1XTfa1vUW8pGqKy05DQelqQQgTVQ5ndxP0ONGzexTZz3XneUJZkeQQQD1wAlYqXSwHDPf5-DHBAavcigXfSn1WHCS9VxvVpI4Fx4YvbdDAffRhdrmJN_DjumSU2HrsmxDr0JOzguHLRyuSGlSFHVJKcZuwPwYK-xya-IuFE6qpRH9gXiRIRXEiL3Aq6vLM71mlcLWUszZUhyKwa1kHEl1pYgNoU4xFYZP9KzKUFGsuOsx8mAm3PKYfOqjQzNPx8SZ7xzLt42O8WwhSHNOw7oTV5d7ABCE1jkWyOTzBihIHO8Zvtuoywzf_Y_N1puqnTbHevupjnnS5tk6ab_K25-3X8FNf3E",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVN6aG1TamhMYTNGUmJ6aEpUVk5DTVRWeWR6TnVUM05OWnpWbWQwZE1MVTFMVVZaWlEzb3dSRFZPWmpOT1dIQmFYM1ZzWWpOSk1rOHRjRVIxUm5STk9HNWpkMDlYUm1ocE4zVkJWbXhmWVV0NVlUWnVXazQxT0dadFVSSVhaMlozV0dFdE0xQkVYM2xwTUZCRlVERmlla1p2UVVrYUlrRklUakJGTjBaalJEWlpZVmhRVmpoWlN6ZEhTMUYxWlZaQlpYb3RSVTVaVm5jIiwiZmN2IjoiMyIsImVpIjoiZ2Z3WGEtM1BEX3lpMFBFUDFiekZvQUkiLCJxYyI6IkNpWnpaV0Z5WTJnZ1pXNW5hVzVsSUc5d2RHbHRhWHBoZEdsdmJpQm1kV3hzSUdOdmRYSnpaUkFBZmFBWk5qOCIsInF1ZXN0aW9uIjoiQ2FuIEkgbGVhcm4gU0VPIG15c2VsZj8iLCJsayI6IkdoWmpZVzRnYVNCc1pXRnliaUJ6Wlc4Z2JYbHpaV3htIiwiYnMiOiJjNFdQdnd2Q01CQ0ZjYzNrcEZKVWJ2WVhFc0UxZ3doMmNuQjBrTkNtN1VGNmtTUkY5Szgzc1IwVUZPZjczdmZlTWNFbXFZUFRfZ2pPbzlZZ3dWZElKU0FCWF9PdDROTmtqQTZjTXQ4QmRtYnpnN2xCSmdsUzBFcGFDckMwV1FXS1NpUUY1dXF4eG9mMGFFandSVEtyT2h6XzRtekRocnMzY1p4WjM1M1NoZUNqWlBBcE1kMkpYZGlxRGVVbXJDMmFNRG9HTTlOWUZfeWtZNDJrUEw1UVdLVUVYeWJ6MWhVU0x6N2Fmdkw5M2hNIiwiaWQiOiJmY19nZndYYS0zUERfeWkwUEVQMWJ6Rm9BSV80In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVN6aG1TamhMYTNGUmJ6aEpUVk5DTVRWeWR6TnVUM05OWnpWbWQwZE1MVTFMVVZaWlEzb3dSRFZPWmpOT1dIQmFYM1ZzWWpOSk1rOHRjRVIxUm5STk9HNWpkMDlYUm1ocE4zVkJWbXhmWVV0NVlUWnVXazQxT0dadFVSSVhaMlozV0dFdE0xQkVYM2xwTUZCRlVERmlla1p2UVVrYUlrRklUakJGTjBaalJEWlpZVmhRVmpoWlN6ZEhTMUYxWlZaQlpYb3RSVTVaVm5jIiwiZmN2IjoiMyIsImVpIjoiZ2Z3WGEtM1BEX3lpMFBFUDFiekZvQUkiLCJxYyI6IkNpWnpaV0Z5WTJnZ1pXNW5hVzVsSUc5d2RHbHRhWHBoZEdsdmJpQm1kV3hzSUdOdmRYSnpaUkFBZmFBWk5qOCIsInF1ZXN0aW9uIjoiQ2FuIEkgbGVhcm4gU0VPIG15c2VsZj8iLCJsayI6IkdoWmpZVzRnYVNCc1pXRnliaUJ6Wlc4Z2JYbHpaV3htIiwiYnMiOiJjNFdQdnd2Q01CQ0ZjYzNrcEZKVWJ2WVhFc0UxZ3doMmNuQjBrTkNtN1VGNmtTUkY5Szgzc1IwVUZPZjczdmZlTWNFbXFZUFRfZ2pPbzlZZ3dWZElKU0FCWF9PdDROTmtqQTZjTXQ4QmRtYnpnN2xCSmdsUzBFcGFDckMwV1FXS1NpUUY1dXF4eG9mMGFFandSVEtyT2h6XzRtekRocnMzY1p4WjM1M1NoZUNqWlBBcE1kMkpYZGlxRGVVbXJDMmFNRG9HTTlOWUZfeWtZNDJrUEw1UVdLVUVYeWJ6MWhVU0x6N2Fmdkw5M2hNIiwiaWQiOiJmY19nZndYYS0zUERfeWkwUEVQMWJ6Rm9BSV80In0%3D"
+    },
+    {
+      "question": "Can I do a full SEO course online and in free?",
+      "type": "ai_overview",
+      "page_token": "LKv_BnicHdBdbpswAABg9RS7QR8bXApVI0VTSSCJFcz8h3FeKmIT3NhAmtDS8DTtLH3qYXaAnaUPm3aDT9-vD_fc2j9Xb6bvj-fpZDIMw03ddbWrblTXTMrzpVUTVTq3K5Wdhvch-L5Xs_h1Hc1f1hHmJJZOO8lQmS0QxHkSqeXDWqzgO12lowJIEA90yBEkEvRDL6IX7oEszdWg_fWtLHAgFgmlIi8qHuS6MXPk8WHHyDkVWycP0Eej2ZR-wrcjvqMtZLg5bvQBAuTQXC9rQJcu47n2pA3OBUhC2ZCgdGa1HesLax9BnsCxjGFGgTZsYU4sQUw20O5ae9EeD4g9ngo_H0hBMiGcJTFsY6PbbaulpN7IY7KvhB14nONUwJA0DxEl3TPmJktj7hOG_PQQhQVIxw37Z2LG0vj9Dt2SBHsaV8wtMb7eq7eZf_3_c_a0b_rp8dTVn-pUlX2ln8r-t_329fMvMqWI8Q",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=LKv_BnicHdBdbpswAABg9RS7QR8bXApVI0VTSSCJFcz8h3FeKmIT3NhAmtDS8DTtLH3qYXaAnaUPm3aDT9-vD_fc2j9Xb6bvj-fpZDIMw03ddbWrblTXTMrzpVUTVTq3K5Wdhvch-L5Xs_h1Hc1f1hHmJJZOO8lQmS0QxHkSqeXDWqzgO12lowJIEA90yBEkEvRDL6IX7oEszdWg_fWtLHAgFgmlIi8qHuS6MXPk8WHHyDkVWycP0Eej2ZR-wrcjvqMtZLg5bvQBAuTQXC9rQJcu47n2pA3OBUhC2ZCgdGa1HesLax9BnsCxjGFGgTZsYU4sQUw20O5ae9EeD4g9ngo_H0hBMiGcJTFsY6PbbaulpN7IY7KvhB14nONUwJA0DxEl3TPmJktj7hOG_PQQhQVIxw37Z2LG0vj9Dt2SBHsaV8wtMb7eq7eZf_3_c_a0b_rp8dTVn-pUlX2ln8r-t_329fMvMqWI8Q",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVN6aG1TamhMYTNGUmJ6aEpUVk5DTVRWeWR6TnVUM05OWnpWbWQwZE1MVTFMVVZaWlEzb3dSRFZPWmpOT1dIQmFYM1ZzWWpOSk1rOHRjRVIxUm5STk9HNWpkMDlYUm1ocE4zVkJWbXhmWVV0NVlUWnVXazQxT0dadFVSSVhaMlozV0dFdE0xQkVYM2xwTUZCRlVERmlla1p2UVVrYUlrRklUakJGTjBaalJEWlpZVmhRVmpoWlN6ZEhTMUYxWlZaQlpYb3RSVTVaVm5jIiwiZmN2IjoiMyIsImVpIjoiZ2Z3WGEtM1BEX3lpMFBFUDFiekZvQUkiLCJxYyI6IkNpWnpaV0Z5WTJnZ1pXNW5hVzVsSUc5d2RHbHRhWHBoZEdsdmJpQm1kV3hzSUdOdmRYSnpaUkFBZmFBWk5qOCIsInF1ZXN0aW9uIjoiQ2FuIEkgZG8gYSBmdWxsIFNFTyBjb3Vyc2Ugb25saW5lIGFuZCBpbiBmcmVlPyIsImxrIjoiR2l0allXNGdhU0JrYnlCbWRXeHNJSE5sYnlCamIzVnljMlVnYjI1c2FXNWxJR0Z1WkNCcGJpQm1jbVZsIiwiYnMiOiJjNFdQdnd2Q01CQ0ZjYzNrcEZKVWJ2WVhFc0UxZ3doMmNuQjBrTkNtN1VGNmtTUkY5Szgzc1IwVUZPZjczdmZlTWNFbXFZUFRfZ2pPbzlZZ3dWZElKU0FCWF9PdDROTmtqQTZjTXQ4QmRtYnpnN2xCSmdsUzBFcGFDckMwV1FXS1NpUUY1dXF4eG9mMGFFandSVEtyT2h6XzRtekRocnMzY1p4WjM1M1NoZUNqWlBBcE1kMkpYZGlxRGVVbXJDMmFNRG9HTTlOWUZfeWtZNDJrUEw1UVdLVUVYeWJ6MWhVU0x6N2Fmdkw5M2hNIiwiaWQiOiJmY19nZndYYS0zUERfeWkwUEVQMWJ6Rm9BSV80In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVN6aG1TamhMYTNGUmJ6aEpUVk5DTVRWeWR6TnVUM05OWnpWbWQwZE1MVTFMVVZaWlEzb3dSRFZPWmpOT1dIQmFYM1ZzWWpOSk1rOHRjRVIxUm5STk9HNWpkMDlYUm1ocE4zVkJWbXhmWVV0NVlUWnVXazQxT0dadFVSSVhaMlozV0dFdE0xQkVYM2xwTUZCRlVERmlla1p2UVVrYUlrRklUakJGTjBaalJEWlpZVmhRVmpoWlN6ZEhTMUYxWlZaQlpYb3RSVTVaVm5jIiwiZmN2IjoiMyIsImVpIjoiZ2Z3WGEtM1BEX3lpMFBFUDFiekZvQUkiLCJxYyI6IkNpWnpaV0Z5WTJnZ1pXNW5hVzVsSUc5d2RHbHRhWHBoZEdsdmJpQm1kV3hzSUdOdmRYSnpaUkFBZmFBWk5qOCIsInF1ZXN0aW9uIjoiQ2FuIEkgZG8gYSBmdWxsIFNFTyBjb3Vyc2Ugb25saW5lIGFuZCBpbiBmcmVlPyIsImxrIjoiR2l0allXNGdhU0JrYnlCbWRXeHNJSE5sYnlCamIzVnljMlVnYjI1c2FXNWxJR0Z1WkNCcGJpQm1jbVZsIiwiYnMiOiJjNFdQdnd2Q01CQ0ZjYzNrcEZKVWJ2WVhFc0UxZ3doMmNuQjBrTkNtN1VGNmtTUkY5Szgzc1IwVUZPZjczdmZlTWNFbXFZUFRfZ2pPbzlZZ3dWZElKU0FCWF9PdDROTmtqQTZjTXQ4QmRtYnpnN2xCSmdsUzBFcGFDckMwV1FXS1NpUUY1dXF4eG9mMGFFandSVEtyT2h6XzRtekRocnMzY1p4WjM1M1NoZUNqWlBBcE1kMkpYZGlxRGVVbXJDMmFNRG9HTTlOWUZfeWtZNDJrUEw1UVdLVUVYeWJ6MWhVU0x6N2Fmdkw5M2hNIiwiaWQiOiJmY19nZndYYS0zUERfeWkwUEVQMWJ6Rm9BSV80In0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "You can learn SEO end-to-end through free self-paced academies, structured multi-course specializations, or [Highlight start] full-length video courses that cover traditional search and AI search visibility [Highlight end] .",
+        "snippet_highlighted_words": [
+          "[Highlight start] full-length video courses that cover traditional search and AI search visibility [Highlight end]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Free Courses & Academies"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Semrush Academy: Offers free, self-paced courses with certificates covering keyword research, on-page SEO, local SEO, and AI search essentials.",
+            "reference_indexes": [
+              1
+            ]
+          },
+          {
+            "snippet": "HubSpot Academy: Provides a free AEO Fundamentals certification course (about 2 hours and 20 minutes) focused on search intent, EEAT, schema markup, and visibility in AI answer engines and traditional search.",
+            "snippet_links": [
+              {
+                "text": "AEO Fundamentals",
+                "link": "https://academy.hubspot.com/courses/aeo-fundamentals-certification-en"
+              }
+            ],
+            "reference_indexes": [
+              2
+            ]
+          },
+          {
+            "snippet": "Great Learning: Offers SEO for Beginners, a short free course (1.5 hours) covering crawling, indexing, ranking, on-page/off-page/technical SEO, and Google/YouTube SEO basics.",
+            "snippet_links": [
+              {
+                "text": "SEO for Beginners",
+                "link": "https://www.mygreatlearning.com/academy/learn-for-free/courses/seo-for-beginners1"
+              }
+            ],
+            "reference_indexes": [
+              3
+            ]
+          },
+          {
+            "snippet": "Community Picks: On r/SEO, multiple users recommended pairing free guides—such as Google's SEO Starter Guide and Ahrefs' SEO guide—with courses from Semrush Academy and HubSpot Academy.",
+            "snippet_links": [
+              {
+                "text": "r/SEO",
+                "link": "https://www.reddit.com/r/SEO/comments/1b5vnzk/whats_the_best_seo_course/"
+              }
+            ],
+            "reference_indexes": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Structured & Multi-Course Programs"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Coursera: The Search Engine Optimization (SEO) Specialization is a beginner-friendly, five-course series covering keyword research, competitive analysis, content strategy, analytics, and client reporting.",
+            "snippet_links": [
+              {
+                "text": "Search Engine Optimization (SEO) Specialization",
+                "link": "https://www.coursera.org/specializations/seo"
+              }
+            ]
+          },
+          {
+            "snippet": "Simplilearn: Hosts a 30-hour SEO Course [2027 Updated] playlist covering core SEO, keyword research, backlinks, local SEO, and SEO tools.",
+            "snippet_links": [
+              {
+                "text": "SEO Course [2027 Updated]",
+                "link": "https://www.youtube.com/playlist?list=PLEiEAq2VkUUJcRzDRLS90PtiRQIDcV_7A"
+              }
+            ],
+            "reference_indexes": [
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Full-Length Video Courses"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "These full-length video courses walk through SEO fundamentals, technical audits, and AI search optimization from start to finish:"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Search Engine Optimization (SEO) Specialization - Coursera",
+        "link": "https://www.coursera.org/specializations/seo",
+        "snippet": "Search Engine Optimization (SEO) Specialization Become an SEO Expert. Master search engine optimization tools and strategies Instructors: Eric Enge +1 more 5 cours...",
+        "source": "Coursera",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.coursera.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyMl8ZuYO1gPIdyEcAswaObFjQvJhJAMxvVn9hCDOGGx_KIV0RSwCT_FkxC38hoW3R_qDkFNyGvx3AS9HmpG29NF1NzNINdD7YGPlo"
+      },
+      {
+        "index": 1,
+        "title": "SEO Training Courses: Best Free SEO Courses with Certification",
+        "link": "https://www.semrush.com/academy/courses/seo/",
+        "snippet": "Semrush Academy SEO Courses: 100% free, self-paced courses led by industry experts with certificates of completion endorsed by Semrush Academy and the instructor a...",
+        "source": "Semrush",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.semrush.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxr1c26lqZZzMWfk8salh4hKz3mvhbuY6Eki_UQt1TiTKnhgOlSZapT_AgAla-Gvz-uD_djZo5Oo2b6XDPtQdxntq53qFReDoLSimX"
+      },
+      {
+        "index": 2,
+        "title": "AEO Fundamentals",
+        "link": "https://academy.hubspot.com/courses/aeo-fundamentals-certification-en",
+        "snippet": "HubSpot Academy AEO Fundamentals: Free 2-hour 20-minute certification course (7 lessons, 19 videos) taught by Jorie Munroe and Jenn Sanchez. Core Focus: Answer Eng...",
+        "source": "HubSpot Academy",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://academy.hubspot.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_nlmTvaC9TrsJuljVaYCq3gh5ZuvL1cpM1aebRKqKapifqDSIcuZUmleM29le1RTUsmIBcLM4FCXuUSbrPF-0izr3pKwO9_DDxNPt"
+      },
+      {
+        "index": 3,
+        "title": "Free SEO Course With Certificate For Beginners - Great Learning",
+        "link": "https://www.mygreatlearning.com/academy/learn-for-free/courses/seo-for-beginners1",
+        "snippet": "SEO for Beginners: Free course (1.5 learning hrs, 4.4 rating, 135.1K+ learners, lifetime access, no prior knowledge required) taught by Mr. Vishal Padghan; quizzes...",
+        "source": "Great Learning",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mygreatlearning.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScCMs9FUNfGLvy_R3yPi9jN1EU4sf3qOYpFc-arsGyr2jel5zIxbhUCPXdyY2_WGvdSKcrw18YtZs0kZlF_w39c5N-7wBTX2k9zfvh"
+      },
+      {
+        "index": 4,
+        "title": "What's the best SEO course? - Reddit",
+        "link": "https://www.reddit.com/r/SEO/comments/1b5vnzk/whats_the_best_seo_course/",
+        "snippet": "Free SEO Resources: Recommended free resources for learning SEO include Google's SEO Starter Guide, Ahrefs' SEO guide, Semrush Academy's Technical SEO Course, and ...",
+        "source": "Reddit",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 5,
+        "title": "SEO Course [2027 Updated] - YouTube",
+        "link": "https://www.youtube.com/playlist?list=PLEiEAq2VkUUJcRzDRLS90PtiRQIDcV_7A",
+        "snippet": "SEO Course [2027 Updated]: Simplilearn YouTube playlist, 30 hours; covers Search Engine Optimization, website visibility, organic traffic. Topics: What Is SEO, Key...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHJkqM3iMt4WIn_L0b3S7nYFrSGsPkUjZlkMCSQlUY6t75VpQ-Txrgd3sLa49uFjZC041B5IBNY4SU4gKS1j1nXvo4W4d4ht9OegYF"
+      },
+      {
+        "index": 6,
+        "title": "SEO Full Course 2026 | Free Training for Beginners",
+        "link": "https://www.youtube.com/watch?v=Hf_fvzPC5bk",
+        "snippet": "SEO is a reliable method for attracting customers online and getting recommended in Google's AI overviews and by AI tools like ChatGPT. Google processes over 5 tri...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF7-zu1dh3i6BmXOu5NV2AxTDl6-goQLBf5-TTdx0TRPBorLh4v8WEt8Klr9hpdksy6lQBNIjbDmtvzkuX-nWpq5Yr0im3iklG35p6"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Search Engine Optimization (SEO) Specialization",
+      "link": "https://www.coursera.org/specializations/seo",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.coursera.org/specializations/seo&usg=AOvVaw1P3nepD1qBzGEF4RBz33uu",
+      "displayed_link": "https://www.coursera.org › ... › Business › Marketing",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png",
+      "snippet": "This Specialization will teach you to optimize website content for the best possible search engine ranking. You'll learn the theory behind Google search",
+      "snippet_highlighted_words": [
+        "optimize website content for the best possible search engine ranking"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This Specialization will teach you to optimize website content for the best possible search engine ranking. You'll learn the theory behind Google search",
+          "source_info_link": "https://www.coursera.org/specializations/seo",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CixodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvc3BlY2lhbGl6YXRpb25zL3NlbxIEGgIIABqwBRICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIoFCAAQABgAIAAqSAoGc2VhcmNoFbWosEAaBmxvb2t1cBoMc2VhcmNoZW5naW5lGglzZWFyY2hpbmcaGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbipXCgZlbmdpbmUVeImjQBoHZW5naW5lcxoMc2VhcmNoZW5naW5lGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uKmcKDG9wdGltaXphdGlvbhW6xqJAGgxvcHRpbWlzYXRpb24aA3NlbxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uGhJlbmdpbmVvcHRpbWl6YXRpb24aEWl2O3A7b3B0aW1pemF0aW9uKjAKBGZ1bGwVBCBmPRoIY29tcGxldGUaBmVudGlyZRoFd2hvbGUaCmZ1bGxjb3Vyc2UqKwoGY291cnNlFRcJT0AaB2NsYXNzZXMaB2NvdXJzZXMaCmZ1bGxjb3Vyc2UyLGh0dHBzOi8vd3d3LmNvdXJzZXJhLm9yZy9zcGVjaWFsaXphdGlvbnMvc2VvOkE8Yj5TZWFyY2ggRW5naW5lIE9wdGltaXphdGlvbjwvYj4gKFNFTykgU3BlY2lhbGl6YXRpb24gLSBDb3Vyc2VyYUKjAVRoaXMgU3BlY2lhbGl6YXRpb24gd2lsbCB0ZWFjaCB5b3UgdG8gPGI-b3B0aW1pemUgd2Vic2l0ZSBjb250ZW50IGZvciB0aGUgYmVzdCBwb3NzaWJsZSBzZWFyY2ggZW5naW5lIHJhbmtpbmc8L2I-LiBZb3UmIzM5O2xsIGxlYXJuIHRoZSB0aGVvcnkgYmVoaW5kIEdvb2dsZSBzZWFyY2giAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CixodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvc3BlY2lhbGl6YXRpb25zL3NlbxIEGgIIABqwBRICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIoFCAAQABgAIAAqSAoGc2VhcmNoFbWosEAaBmxvb2t1cBoMc2VhcmNoZW5naW5lGglzZWFyY2hpbmcaGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbipXCgZlbmdpbmUVeImjQBoHZW5naW5lcxoMc2VhcmNoZW5naW5lGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uKmcKDG9wdGltaXphdGlvbhW6xqJAGgxvcHRpbWlzYXRpb24aA3NlbxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uGhJlbmdpbmVvcHRpbWl6YXRpb24aEWl2O3A7b3B0aW1pemF0aW9uKjAKBGZ1bGwVBCBmPRoIY29tcGxldGUaBmVudGlyZRoFd2hvbGUaCmZ1bGxjb3Vyc2UqKwoGY291cnNlFRcJT0AaB2NsYXNzZXMaB2NvdXJzZXMaCmZ1bGxjb3Vyc2UyLGh0dHBzOi8vd3d3LmNvdXJzZXJhLm9yZy9zcGVjaWFsaXphdGlvbnMvc2VvOkE8Yj5TZWFyY2ggRW5naW5lIE9wdGltaXphdGlvbjwvYj4gKFNFTykgU3BlY2lhbGl6YXRpb24gLSBDb3Vyc2VyYUKjAVRoaXMgU3BlY2lhbGl6YXRpb24gd2lsbCB0ZWFjaCB5b3UgdG8gPGI-b3B0aW1pemUgd2Vic2l0ZSBjb250ZW50IGZvciB0aGUgYmVzdCBwb3NzaWJsZSBzZWFyY2ggZW5naW5lIHJhbmtpbmc8L2I-LiBZb3UmIzM5O2xsIGxlYXJuIHRoZSB0aGVvcnkgYmVoaW5kIEdvb2dsZSBzZWFyY2giAhABSABYAGgA",
+      "source": "Coursera"
+    },
+    {
+      "position": 2,
+      "title": "AEO Fundamentals",
+      "link": "https://academy.hubspot.com/courses/aeo-fundamentals-certification-en",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://academy.hubspot.com/courses/aeo-fundamentals-certification-en&usg=AOvVaw2ZYqOD7Hh-7qYVPSp_oSZW",
+      "displayed_link": "https://academy.hubspot.com › courses › aeo-fundamen...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX_____5uH_dFD_bkj_zsT_2tL_i3D_d1T_n4r_aUD_1Mz_ck3_hmj_vK7_rJr_kXf_Zjv_wrb_3tj_iGv_-fj_Yzb_fVz_tKT_z8X_f2D_8Oz_s6L_a0L_c07_6ub_nIWcEQ2fAAAAoklEQVR4Ac3ORQKDUAwE0CEBQn9wd-5_yro33fOW0cE-ecQ-7vwAn0IRwk3EB4cPkZJ6uIpFE3xK0ywvcFFSVeNH2kS4aDsY-sMwXpoTLGM7u0KEqhKWiIlUZfZhcIumaxkK10Yzo2so0cJottrjbFMrcbVcq4MmRjMhdUBK82o0SxaVhTg1et6cbazKxsegXUJgdUFtpRH28E-St_ivxg6cAI_EBtASuaRuAAAAAElFTkSuQmCC.png",
+      "snippet": "This course explores the fundamental strategies and tactics of Answer Engine Optimization (AEO) and how it complements traditional search engine ...",
+      "snippet_highlighted_words": [
+        "Answer Engine Optimization (AEO"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This course explores the fundamental strategies and tactics of Answer Engine Optimization (AEO) and how it complements traditional search engine ...",
+          "source_info_link": "https://academy.hubspot.com/courses/aeo-fundamentals-certification-en",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX_____5uH_dFD_bkj_zsT_2tL_i3D_d1T_n4r_aUD_1Mz_ck3_hmj_vK7_rJr_kXf_Zjv_wrb_3tj_iGv_-fj_Yzb_fVz_tKT_z8X_f2D_8Oz_s6L_a0L_c07_6ub_nIWcEQ2fAAAAoklEQVR4Ac3ORQKDUAwE0CEBQn9wd-5_yro33fOW0cE-ecQ-7vwAn0IRwk3EB4cPkZJ6uIpFE3xK0ywvcFFSVeNH2kS4aDsY-sMwXpoTLGM7u0KEqhKWiIlUZfZhcIumaxkK10Yzo2so0cJottrjbFMrcbVcq4MmRjMhdUBK82o0SxaVhTg1et6cbazKxsegXUJgdUFtpRH28E-St_ivxg6cAI_EBtASuaRuAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkVodHRwczovL2FjYWRlbXkuaHVic3BvdC5jb20vY291cnNlcy9hZW8tZnVuZGFtZW50YWxzLWNlcnRpZmljYXRpb24tZW4SBBoCCAAapwUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCBBQgAEAAYACAAKkgKBnNlYXJjaBUcwERAGgZsb29rdXAaDHNlYXJjaGVuZ2luZRoJc2VhcmNoaW5nGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24qVwoGZW5naW5lFdxqWD8aB2VuZ2luZXMaDHNlYXJjaGVuZ2luZRoDc2VvGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24aEmVuZ2luZW9wdGltaXphdGlvbipnCgxvcHRpbWl6YXRpb24V3GpYPxoMb3B0aW1pc2F0aW9uGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uGhFpdjtwO29wdGltaXphdGlvbiowCgRmdWxsFdUUZD0aCGNvbXBsZXRlGgZlbnRpcmUaBXdob2xlGgpmdWxsY291cnNlKisKBmNvdXJzZRVYHSA_GgdjbGFzc2VzGgdjb3Vyc2VzGgpmdWxsY291cnNlMkVodHRwczovL2FjYWRlbXkuaHVic3BvdC5jb20vY291cnNlcy9hZW8tZnVuZGFtZW50YWxzLWNlcnRpZmljYXRpb24tZW46IkFFTyBGdW5kYW1lbnRhbHMgLSBIdWJTcG90IEFjYWRlbXlCoAFUaGlzIGNvdXJzZSBleHBsb3JlcyB0aGUgZnVuZGFtZW50YWwgc3RyYXRlZ2llcyBhbmQgdGFjdGljcyBvZiA8Yj5BbnN3ZXIgRW5naW5lIE9wdGltaXphdGlvbiAoQUVPPC9iPikgYW5kIGhvdyBpdCBjb21wbGVtZW50cyB0cmFkaXRpb25hbCBzZWFyY2ggZW5naW5lJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkVodHRwczovL2FjYWRlbXkuaHVic3BvdC5jb20vY291cnNlcy9hZW8tZnVuZGFtZW50YWxzLWNlcnRpZmljYXRpb24tZW4SBBoCCAAapwUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCBBQgAEAAYACAAKkgKBnNlYXJjaBUcwERAGgZsb29rdXAaDHNlYXJjaGVuZ2luZRoJc2VhcmNoaW5nGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24qVwoGZW5naW5lFdxqWD8aB2VuZ2luZXMaDHNlYXJjaGVuZ2luZRoDc2VvGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24aEmVuZ2luZW9wdGltaXphdGlvbipnCgxvcHRpbWl6YXRpb24V3GpYPxoMb3B0aW1pc2F0aW9uGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uGhFpdjtwO29wdGltaXphdGlvbiowCgRmdWxsFdUUZD0aCGNvbXBsZXRlGgZlbnRpcmUaBXdob2xlGgpmdWxsY291cnNlKisKBmNvdXJzZRVYHSA_GgdjbGFzc2VzGgdjb3Vyc2VzGgpmdWxsY291cnNlMkVodHRwczovL2FjYWRlbXkuaHVic3BvdC5jb20vY291cnNlcy9hZW8tZnVuZGFtZW50YWxzLWNlcnRpZmljYXRpb24tZW46IkFFTyBGdW5kYW1lbnRhbHMgLSBIdWJTcG90IEFjYWRlbXlCoAFUaGlzIGNvdXJzZSBleHBsb3JlcyB0aGUgZnVuZGFtZW50YWwgc3RyYXRlZ2llcyBhbmQgdGFjdGljcyBvZiA8Yj5BbnN3ZXIgRW5naW5lIE9wdGltaXphdGlvbiAoQUVPPC9iPikgYW5kIGhvdyBpdCBjb21wbGVtZW50cyB0cmFkaXRpb25hbCBzZWFyY2ggZW5naW5lJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "HubSpot Academy"
+    },
+    {
+      "position": 3,
+      "title": "Introduction to Search Engine Optimization (SEO)",
+      "link": "https://www.ama.org/on-demand/introduction-to-search-engine-optimization-seo/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.ama.org/on-demand/introduction-to-search-engine-optimization-seo/&usg=AOvVaw2p-pjoqIbpXY_tkUIj2X1E",
+      "displayed_link": "https://www.ama.org › Courses",
+      "snippet": "Introduction to SEO. This introductory training provides a foundational understanding of search engine optimization and its impact on content visibility.",
+      "snippet_highlighted_words": [
+        "provides a foundational understanding of search engine optimization"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Introduction to SEO. This introductory training provides a foundational understanding of search engine optimization and its impact on content visibility.",
+          "source_info_link": "https://www.ama.org/on-demand/introduction-to-search-engine-optimization-seo/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ck1odHRwczovL3d3dy5hbWEub3JnL29uLWRlbWFuZC9pbnRyb2R1Y3Rpb24tdG8tc2VhcmNoLWVuZ2luZS1vcHRpbWl6YXRpb24tc2VvLxIEGgIIABrEBRICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQJ4FCAAQABgAIAAqSAoGc2VhcmNoFTEtqEAaBmxvb2t1cBoMc2VhcmNoZW5naW5lGglzZWFyY2hpbmcaGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbipXCgZlbmdpbmUV3feOQBoHZW5naW5lcxoMc2VhcmNoZW5naW5lGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uKmcKDG9wdGltaXphdGlvbhXG3otAGgxvcHRpbWlzYXRpb24aA3NlbxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uGhJlbmdpbmVvcHRpbWl6YXRpb24aEWl2O3A7b3B0aW1pemF0aW9uKjAKBGZ1bGwVAAAAABoIY29tcGxldGUaBmVudGlyZRoFd2hvbGUaCmZ1bGxjb3Vyc2UqKwoGY291cnNlFcEDiT8aB2NsYXNzZXMaB2NvdXJzZXMaCmZ1bGxjb3Vyc2UyTWh0dHBzOi8vd3d3LmFtYS5vcmcvb24tZGVtYW5kL2ludHJvZHVjdGlvbi10by1zZWFyY2gtZW5naW5lLW9wdGltaXphdGlvbi1zZW8vOjdJbnRyb2R1Y3Rpb24gdG8gPGI-U2VhcmNoIEVuZ2luZSBPcHRpbWl6YXRpb248L2I-IChTRU8pQqABSW50cm9kdWN0aW9uIHRvIFNFTy4gVGhpcyBpbnRyb2R1Y3RvcnkgdHJhaW5pbmcgPGI-cHJvdmlkZXMgYSBmb3VuZGF0aW9uYWwgdW5kZXJzdGFuZGluZyBvZiBzZWFyY2ggZW5naW5lIG9wdGltaXphdGlvbjwvYj4gYW5kIGl0cyBpbXBhY3Qgb24gY29udGVudCB2aXNpYmlsaXR5LiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ck1odHRwczovL3d3dy5hbWEub3JnL29uLWRlbWFuZC9pbnRyb2R1Y3Rpb24tdG8tc2VhcmNoLWVuZ2luZS1vcHRpbWl6YXRpb24tc2VvLxIEGgIIABrEBRICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQJ4FCAAQABgAIAAqSAoGc2VhcmNoFTEtqEAaBmxvb2t1cBoMc2VhcmNoZW5naW5lGglzZWFyY2hpbmcaGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbipXCgZlbmdpbmUV3feOQBoHZW5naW5lcxoMc2VhcmNoZW5naW5lGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uKmcKDG9wdGltaXphdGlvbhXG3otAGgxvcHRpbWlzYXRpb24aA3NlbxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uGhJlbmdpbmVvcHRpbWl6YXRpb24aEWl2O3A7b3B0aW1pemF0aW9uKjAKBGZ1bGwVAAAAABoIY29tcGxldGUaBmVudGlyZRoFd2hvbGUaCmZ1bGxjb3Vyc2UqKwoGY291cnNlFcEDiT8aB2NsYXNzZXMaB2NvdXJzZXMaCmZ1bGxjb3Vyc2UyTWh0dHBzOi8vd3d3LmFtYS5vcmcvb24tZGVtYW5kL2ludHJvZHVjdGlvbi10by1zZWFyY2gtZW5naW5lLW9wdGltaXphdGlvbi1zZW8vOjdJbnRyb2R1Y3Rpb24gdG8gPGI-U2VhcmNoIEVuZ2luZSBPcHRpbWl6YXRpb248L2I-IChTRU8pQqABSW50cm9kdWN0aW9uIHRvIFNFTy4gVGhpcyBpbnRyb2R1Y3RvcnkgdHJhaW5pbmcgPGI-cHJvdmlkZXMgYSBmb3VuZGF0aW9uYWwgdW5kZXJzdGFuZGluZyBvZiBzZWFyY2ggZW5naW5lIG9wdGltaXphdGlvbjwvYj4gYW5kIGl0cyBpbXBhY3Qgb24gY29udGVudCB2aXNpYmlsaXR5LiICEAFIAFgAaAA",
+      "source": "American Marketing Association | AMA",
+      "read_more_link": "https://www.ama.org/on-demand/introduction-to-search-engine-optimization-seo/#:~:text=Introduction%20to%20SEO,its%20impact%20on%20content%20visibility."
+    },
+    {
+      "position": 4,
+      "title": "Search Engine Optimization (SEO) Starter Guide",
+      "link": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://developers.google.com/search/docs/fundamentals/seo-starter-guide&usg=AOvVaw04qdvvksNW0p5JHGAqC3-J",
+      "displayed_link": "https://developers.google.com › ... › Documentation",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEVHcEz____________________6-_v____00MzqpJ3kjIHuuLTaSjPZQyjvvrnb3d7ifG_bUTvXOBbcWkbssKn8_Pz9_f3qkSr65cz1uSr1shr____51Y95oPKFp_Lp8Pf9_f74zHb2wEknc-w_fu7W4fsxdu5plvBLnVW61r6yx_bFrCo-mEeqzrDP48xEhdT4-PhurXRImk50prr09PW_2cKRvpX4-fk_1NRtAAAAOHRSTlMASZG_1P9bmf________8L________U______I_____-P___________________-p____bP__1K7ZPBUAAAEVSURBVHgBjZAFEoMwFAVrv0ZSd3fF9f436wuuM12cnSwktT-pN5qtVrNRL1ENimnkVJsytNOuQzk6Bdft9fu9bs4GTYlxBjgbpMtDEoz4OIBNeiQYJtERE6-n0wnno3TYb2Icn82J5r3AAeEWBJZszFeUZRFWV-sNm5VNZ4vrbr3ezAnsDz77I-63kCdcz-v1hQTXm8_1jvtThXxEMsqS4CnAyCAb_tBm_XpTyOdxexDoRFP5vl7yMXBzZPfBVAABRYb1x6pa-D9UE-gEDBNWNgxTNrXHgYCeWnhDfgETh2ylFr5mU1CWTSDLCglsiCRMc8c1DNchiqJpmyblUJ6n1RzNNEM91nN9WCvQ1r3TydPbtf_4AWLQIeTekR1qAAAAAElFTkSuQmCC.png",
+      "snippet": "A knowledge of basic SEO can have a noticeable impact. Explore the Google SEO starter guide for an overview of search engine optimization essentials.",
+      "snippet_highlighted_words": [
+        "Google SEO starter guide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A knowledge of basic SEO can have a noticeable impact. Explore the Google SEO starter guide for an overview of search engine optimization essentials.",
+          "source_info_link": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEVHcEz____________________6-_v____00MzqpJ3kjIHuuLTaSjPZQyjvvrnb3d7ifG_bUTvXOBbcWkbssKn8_Pz9_f3qkSr65cz1uSr1shr____51Y95oPKFp_Lp8Pf9_f74zHb2wEknc-w_fu7W4fsxdu5plvBLnVW61r6yx_bFrCo-mEeqzrDP48xEhdT4-PhurXRImk50prr09PW_2cKRvpX4-fk_1NRtAAAAOHRSTlMASZG_1P9bmf________8L________U______I_____-P___________________-p____bP__1K7ZPBUAAAEVSURBVHgBjZAFEoMwFAVrv0ZSd3fF9f436wuuM12cnSwktT-pN5qtVrNRL1ENimnkVJsytNOuQzk6Bdft9fu9bs4GTYlxBjgbpMtDEoz4OIBNeiQYJtERE6-n0wnno3TYb2Icn82J5r3AAeEWBJZszFeUZRFWV-sNm5VNZ4vrbr3ezAnsDz77I-63kCdcz-v1hQTXm8_1jvtThXxEMsqS4CnAyCAb_tBm_XpTyOdxexDoRFP5vl7yMXBzZPfBVAABRYb1x6pa-D9UE-gEDBNWNgxTNrXHgYCeWnhDfgETh2ylFr5mU1CWTSDLCglsiCRMc8c1DNchiqJpmyblUJ6n1RzNNEM91nN9WCvQ1r3TydPbtf_4AWLQIeTekR1qAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkhodHRwczovL2RldmVsb3BlcnMuZ29vZ2xlLmNvbS9zZWFyY2gvZG9jcy9mdW5kYW1lbnRhbHMvc2VvLXN0YXJ0ZXItZ3VpZGUSBBoCCAAaxwUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkChBQgAEAAYACAAKkgKBnNlYXJjaBVjUKtAGgZsb29rdXAaDHNlYXJjaGVuZ2luZRoJc2VhcmNoaW5nGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24qVwoGZW5naW5lFVMcCj8aB2VuZ2luZXMaDHNlYXJjaGVuZ2luZRoDc2VvGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24aEmVuZ2luZW9wdGltaXphdGlvbipnCgxvcHRpbWl6YXRpb24V7teOPhoMb3B0aW1pc2F0aW9uGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uGhFpdjtwO29wdGltaXphdGlvbiowCgRmdWxsFQAAAAAaCGNvbXBsZXRlGgZlbnRpcmUaBXdob2xlGgpmdWxsY291cnNlKisKBmNvdXJzZRXWXnw8GgdjbGFzc2VzGgdjb3Vyc2VzGgpmdWxsY291cnNlMkhodHRwczovL2RldmVsb3BlcnMuZ29vZ2xlLmNvbS9zZWFyY2gvZG9jcy9mdW5kYW1lbnRhbHMvc2VvLXN0YXJ0ZXItZ3VpZGU6QzxiPlNFTzwvYj4gU3RhcnRlciBHdWlkZTogVGhlIEJhc2ljcyB8IEdvb2dsZSA8Yj5TZWFyY2g8L2I-IENlbnRyYWxCnAFBIGtub3dsZWRnZSBvZiBiYXNpYyBTRU8gY2FuIGhhdmUgYSBub3RpY2VhYmxlIGltcGFjdC4gRXhwbG9yZSB0aGUgPGI-R29vZ2xlIFNFTyBzdGFydGVyIGd1aWRlPC9iPiBmb3IgYW4gb3ZlcnZpZXcgb2Ygc2VhcmNoIGVuZ2luZSBvcHRpbWl6YXRpb24gZXNzZW50aWFscy4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkhodHRwczovL2RldmVsb3BlcnMuZ29vZ2xlLmNvbS9zZWFyY2gvZG9jcy9mdW5kYW1lbnRhbHMvc2VvLXN0YXJ0ZXItZ3VpZGUSBBoCCAAaxwUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkChBQgAEAAYACAAKkgKBnNlYXJjaBVjUKtAGgZsb29rdXAaDHNlYXJjaGVuZ2luZRoJc2VhcmNoaW5nGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24qVwoGZW5naW5lFVMcCj8aB2VuZ2luZXMaDHNlYXJjaGVuZ2luZRoDc2VvGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24aEmVuZ2luZW9wdGltaXphdGlvbipnCgxvcHRpbWl6YXRpb24V7teOPhoMb3B0aW1pc2F0aW9uGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uGhFpdjtwO29wdGltaXphdGlvbiowCgRmdWxsFQAAAAAaCGNvbXBsZXRlGgZlbnRpcmUaBXdob2xlGgpmdWxsY291cnNlKisKBmNvdXJzZRXWXnw8GgdjbGFzc2VzGgdjb3Vyc2VzGgpmdWxsY291cnNlMkhodHRwczovL2RldmVsb3BlcnMuZ29vZ2xlLmNvbS9zZWFyY2gvZG9jcy9mdW5kYW1lbnRhbHMvc2VvLXN0YXJ0ZXItZ3VpZGU6QzxiPlNFTzwvYj4gU3RhcnRlciBHdWlkZTogVGhlIEJhc2ljcyB8IEdvb2dsZSA8Yj5TZWFyY2g8L2I-IENlbnRyYWxCnAFBIGtub3dsZWRnZSBvZiBiYXNpYyBTRU8gY2FuIGhhdmUgYSBub3RpY2VhYmxlIGltcGFjdC4gRXhwbG9yZSB0aGUgPGI-R29vZ2xlIFNFTyBzdGFydGVyIGd1aWRlPC9iPiBmb3IgYW4gb3ZlcnZpZXcgb2Ygc2VhcmNoIGVuZ2luZSBvcHRpbWl6YXRpb24gZXNzZW50aWFscy4iAhABSABYAGgA",
+      "source": "Google for Developers"
+    },
+    {
+      "position": 5,
+      "title": "SEO Online Courses: Master Search Engine Optimization",
+      "link": "https://www.udemy.com/courses/marketing/search-engine-optimization/?srsltid=AY6E963t_hVif_tXkQZh7EJARmVdWggwHgk2rvzHU2QJFLMQ7T59Sqrw",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.udemy.com/courses/marketing/search-engine-optimization/?srsltid=AY6E963t_hVif_tXkQZh7EJARmVdWggwHgk2rvzHU2QJFLMQ7T59Sqrw&usg=AOvVaw23KiDatM49rNkTYC6_1R_J",
+      "displayed_link": "https://www.udemy.com › courses › marketing › search...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png",
+      "snippet": "Boost your google page rankings with these great SEO courses: on-page seo, off-page seo, link building, keyword research and more.",
+      "snippet_highlighted_words": [
+        "Boost your google page rankings"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Boost your google page rankings with these great SEO courses: on-page seo, off-page seo, link building, keyword research and more.",
+          "source_info_link": "https://www.udemy.com/courses/marketing/search-engine-optimization/?srsltid=AY6E963t_hVif_tXkQZh7EJARmVdWggwHgk2rvzHU2QJFLMQ7T59Sqrw",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CoQBaHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZXMvbWFya2V0aW5nL3NlYXJjaC1lbmdpbmUtb3B0aW1pemF0aW9uLz9zcnNsdGlkPUFZNkU5NjN0X2hWaWZfdFhrUVpoN0VKQVJtVmRXZ2d3SGdrMnJ2ekhVMlFKRkxNUTdUNTlTcXJ3EgQaAggAGq8FEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAiQUIABAAGAAgACpICgZzZWFyY2gV3tmmQBoGbG9va3VwGgxzZWFyY2hlbmdpbmUaCXNlYXJjaGluZxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uKlcKBmVuZ2luZRW-uKBAGgdlbmdpbmVzGgxzZWFyY2hlbmdpbmUaA3NlbxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uGhJlbmdpbmVvcHRpbWl6YXRpb24qZwoMb3B0aW1pemF0aW9uFb64oEAaDG9wdGltaXNhdGlvbhoDc2VvGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24aEmVuZ2luZW9wdGltaXphdGlvbhoRaXY7cDtvcHRpbWl6YXRpb24qMAoEZnVsbBVOmjg9Gghjb21wbGV0ZRoGZW50aXJlGgV3aG9sZRoKZnVsbGNvdXJzZSorCgZjb3Vyc2UVAAAAABoHY2xhc3NlcxoHY291cnNlcxoKZnVsbGNvdXJzZTJDaHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZXMvbWFya2V0aW5nL3NlYXJjaC1lbmdpbmUtb3B0aW1pemF0aW9uLzpDU0VPIE9ubGluZSA8Yj5Db3Vyc2VzPC9iPjogTWFzdGVyIDxiPlNlYXJjaCBFbmdpbmUgT3B0aW1pemF0aW9uPC9iPkKJATxiPkJvb3N0IHlvdXIgZ29vZ2xlIHBhZ2UgcmFua2luZ3M8L2I-IHdpdGggdGhlc2UgZ3JlYXQgU0VPIGNvdXJzZXM6IG9uLXBhZ2Ugc2VvLCBvZmYtcGFnZSBzZW8sIGxpbmsgYnVpbGRpbmcsIGtleXdvcmQgcmVzZWFyY2ggYW5kIG1vcmUuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CoQBaHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZXMvbWFya2V0aW5nL3NlYXJjaC1lbmdpbmUtb3B0aW1pemF0aW9uLz9zcnNsdGlkPUFZNkU5NjN0X2hWaWZfdFhrUVpoN0VKQVJtVmRXZ2d3SGdrMnJ2ekhVMlFKRkxNUTdUNTlTcXJ3EgQaAggAGq8FEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAiQUIABAAGAAgACpICgZzZWFyY2gV3tmmQBoGbG9va3VwGgxzZWFyY2hlbmdpbmUaCXNlYXJjaGluZxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uKlcKBmVuZ2luZRW-uKBAGgdlbmdpbmVzGgxzZWFyY2hlbmdpbmUaA3NlbxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uGhJlbmdpbmVvcHRpbWl6YXRpb24qZwoMb3B0aW1pemF0aW9uFb64oEAaDG9wdGltaXNhdGlvbhoDc2VvGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24aEmVuZ2luZW9wdGltaXphdGlvbhoRaXY7cDtvcHRpbWl6YXRpb24qMAoEZnVsbBVOmjg9Gghjb21wbGV0ZRoGZW50aXJlGgV3aG9sZRoKZnVsbGNvdXJzZSorCgZjb3Vyc2UVAAAAABoHY2xhc3NlcxoHY291cnNlcxoKZnVsbGNvdXJzZTJDaHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZXMvbWFya2V0aW5nL3NlYXJjaC1lbmdpbmUtb3B0aW1pemF0aW9uLzpDU0VPIE9ubGluZSA8Yj5Db3Vyc2VzPC9iPjogTWFzdGVyIDxiPlNlYXJjaCBFbmdpbmUgT3B0aW1pemF0aW9uPC9iPkKJATxiPkJvb3N0IHlvdXIgZ29vZ2xlIHBhZ2UgcmFua2luZ3M8L2I-IHdpdGggdGhlc2UgZ3JlYXQgU0VPIGNvdXJzZXM6IG9uLXBhZ2Ugc2VvLCBvZmYtcGFnZSBzZW8sIGxpbmsgYnVpbGRpbmcsIGtleXdvcmQgcmVzZWFyY2ggYW5kIG1vcmUuIgIQAUgAWABoAA",
+      "source": "Udemy"
+    },
+    {
+      "position": 6,
+      "title": "Search Engine Optimization (SEO) Online Training Courses",
+      "link": "https://www.linkedin.com/learning/topics/search-engine-optimization-seo",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.linkedin.com/learning/topics/search-engine-optimization-seo&usg=AOvVaw2T3nTMvLoT0RkHWwPC6YGn",
+      "displayed_link": "https://www.linkedin.com › ... › Business › Marketing",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABDUlEQVR4AWP4____gOLB44D6nTcsGIo33QHi_zTGd0B2YTiAPpYjHIHNAf_piQk6wGPW8f_rLz8HYRCbXg5AWI4GQGJ0cwDY12gAJDbcHUA4CkZAIqQUK7Ts_m_SfxBMs5RupswBaACr-P47b_5zlG_5DyzZ_r_-8hNF7vuvP__nn3r0X6JhJ-0ccPrR-_-H7735jw9cf_n5v0D1Nuo5gBxQve06zR0AjoL7b7_-__zjN4bc-ScfaOeA33___k9Yfg4mDw7u_Xdeo6uhnQP6D93FMNxlxjF0ZbRzgMXEQ9iyI90cALIMJoccDXRzAK6CZog6YNQBow6gIx54Bwx4x2RAu2bAysoEZu9o7xgAQrvkxt3WZi0AAAAASUVORK5CYII.png",
+      "snippet": "Boost your website's organic traffic through practical SEO strategies. Master keyword research, on-page optimization, and link-building techniques.",
+      "snippet_highlighted_words": [
+        "Boost your website's organic traffic through practical SEO strategies"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Boost your website's organic traffic through practical SEO strategies. Master keyword research, on-page optimization, and link-building techniques.",
+          "source_info_link": "https://www.linkedin.com/learning/topics/search-engine-optimization-seo",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABDUlEQVR4AWP4____gOLB44D6nTcsGIo33QHi_zTGd0B2YTiAPpYjHIHNAf_piQk6wGPW8f_rLz8HYRCbXg5AWI4GQGJ0cwDY12gAJDbcHUA4CkZAIqQUK7Ts_m_SfxBMs5RupswBaACr-P47b_5zlG_5DyzZ_r_-8hNF7vuvP__nn3r0X6JhJ-0ccPrR-_-H7735jw9cf_n5v0D1Nuo5gBxQve06zR0AjoL7b7_-__zjN4bc-ScfaOeA33___k9Yfg4mDw7u_Xdeo6uhnQP6D93FMNxlxjF0ZbRzgMXEQ9iyI90cALIMJoccDXRzAK6CZog6YNQBow6gIx54Bwx4x2RAu2bAysoEZu9o7xgAQrvkxt3WZi0AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkdodHRwczovL3d3dy5saW5rZWRpbi5jb20vbGVhcm5pbmcvdG9waWNzL3NlYXJjaC1lbmdpbmUtb3B0aW1pemF0aW9uLXNlbxIEGgIIABrLBRICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKUFCAAQABgAIAAqSAoGc2VhcmNoFQ8Lu0AaBmxvb2t1cBoMc2VhcmNoZW5naW5lGglzZWFyY2hpbmcaGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbipXCgZlbmdpbmUVQr2bQBoHZW5naW5lcxoMc2VhcmNoZW5naW5lGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uKmcKDG9wdGltaXphdGlvbhXRF5pAGgxvcHRpbWlzYXRpb24aA3NlbxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uGhJlbmdpbmVvcHRpbWl6YXRpb24aEWl2O3A7b3B0aW1pemF0aW9uKjAKBGZ1bGwVAAAAABoIY29tcGxldGUaBmVudGlyZRoFd2hvbGUaCmZ1bGxjb3Vyc2UqKwoGY291cnNlFeM3dkAaB2NsYXNzZXMaB2NvdXJzZXMaCmZ1bGxjb3Vyc2UyR2h0dHBzOi8vd3d3LmxpbmtlZGluLmNvbS9sZWFybmluZy90b3BpY3Mvc2VhcmNoLWVuZ2luZS1vcHRpbWl6YXRpb24tc2VvOkY8Yj5TZWFyY2ggRW5naW5lIE9wdGltaXphdGlvbjwvYj4gKFNFTykgT25saW5lIFRyYWluaW5nIDxiPkNvdXJzZXM8L2I-Qp4BPGI-Qm9vc3QgeW91ciB3ZWJzaXRlJiMzOTtzIG9yZ2FuaWMgdHJhZmZpYyB0aHJvdWdoIHByYWN0aWNhbCBTRU8gc3RyYXRlZ2llczwvYj4uIE1hc3RlciBrZXl3b3JkIHJlc2VhcmNoLCBvbi1wYWdlIG9wdGltaXphdGlvbiwgYW5kIGxpbmstYnVpbGRpbmcgdGVjaG5pcXVlcy4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkdodHRwczovL3d3dy5saW5rZWRpbi5jb20vbGVhcm5pbmcvdG9waWNzL3NlYXJjaC1lbmdpbmUtb3B0aW1pemF0aW9uLXNlbxIEGgIIABrLBRICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKUFCAAQABgAIAAqSAoGc2VhcmNoFQ8Lu0AaBmxvb2t1cBoMc2VhcmNoZW5naW5lGglzZWFyY2hpbmcaGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbipXCgZlbmdpbmUVQr2bQBoHZW5naW5lcxoMc2VhcmNoZW5naW5lGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uKmcKDG9wdGltaXphdGlvbhXRF5pAGgxvcHRpbWlzYXRpb24aA3NlbxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uGhJlbmdpbmVvcHRpbWl6YXRpb24aEWl2O3A7b3B0aW1pemF0aW9uKjAKBGZ1bGwVAAAAABoIY29tcGxldGUaBmVudGlyZRoFd2hvbGUaCmZ1bGxjb3Vyc2UqKwoGY291cnNlFeM3dkAaB2NsYXNzZXMaB2NvdXJzZXMaCmZ1bGxjb3Vyc2UyR2h0dHBzOi8vd3d3LmxpbmtlZGluLmNvbS9sZWFybmluZy90b3BpY3Mvc2VhcmNoLWVuZ2luZS1vcHRpbWl6YXRpb24tc2VvOkY8Yj5TZWFyY2ggRW5naW5lIE9wdGltaXphdGlvbjwvYj4gKFNFTykgT25saW5lIFRyYWluaW5nIDxiPkNvdXJzZXM8L2I-Qp4BPGI-Qm9vc3QgeW91ciB3ZWJzaXRlJiMzOTtzIG9yZ2FuaWMgdHJhZmZpYyB0aHJvdWdoIHByYWN0aWNhbCBTRU8gc3RyYXRlZ2llczwvYj4uIE1hc3RlciBrZXl3b3JkIHJlc2VhcmNoLCBvbi1wYWdlIG9wdGltaXphdGlvbiwgYW5kIGxpbmstYnVpbGRpbmcgdGVjaG5pcXVlcy4iAhABSABYAGgA",
+      "source": "LinkedIn",
+      "read_more_link": "https://www.linkedin.com/learning/topics/search-engine-optimization-seo#:~:text=Boost%20your%20website's%20organic%20traffic,on%2Dpage%20optimization%2C%20and%20link%2Dbuilding%20techniques."
+    },
+    {
+      "position": 7,
+      "title": "Free SEO Course With Certificate For Beginners",
+      "link": "https://www.mygreatlearning.com/academy/learn-for-free/courses/seo-for-beginners1",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.mygreatlearning.com/academy/learn-for-free/courses/seo-for-beginners1&usg=AOvVaw2cuLYs5WGbS4dBTewcxGYk",
+      "displayed_link": "https://www.mygreatlearning.com › academy › courses",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEVHcEz________________-_v_________________________w9fu4yelNi9gAac_U3_IyftUNcdJsnN2itN-Optm1v-HG1O1FY7oAJaQAGKJugsYALqYFNql-kMwTU7wtYlaYAAAADHRSTlMANIK95vtf4v8e00JKiYx9AAAA90lEQVR4AWSShREDIQAEeRecd--_y2BBd5RZ7A6AoyirumnqqixAStv1jq6N1DD2EeMAHLDPgJlDlsAOVmFCDUwPzc7mPMap0FBsz9X3NMukonySzL1F3VlnYFRQwvqITmbvFVzQpU8pQGk3JX1GCapeQgRluaxArfJRwU3QVbFZWYPGyEkP90NyXlY2kbzO47if-3XSbkv0phjj1cvaXQj9-72drEyU-X9o36D7WF0UXUIjxGdrQ-frSrD1bd9zvEjL3dXnip-P536uZZ5n5Ir3T4Yfqe_jdE2N4WOj5ZMFrP2fIf0mjP2GSET4Ehi-pEk4UePNDgDK7hrndHa4JAAAAABJRU5ErkJggg.png",
+      "snippet": "This course helps you to master fundamentals of SEO, optimize your website for search engines, attract organic traffic, and boost your online presence.",
+      "snippet_highlighted_words": [
+        "course",
+        "SEO",
+        "search engines"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.4,
+            "reviews": 7470
+          },
+          "extensions": [
+            "4.4(7,470)"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "This course helps you to master fundamentals of SEO, optimize your website for search engines, attract organic traffic, and boost your online presence.",
+          "source_info_link": "https://www.mygreatlearning.com/academy/learn-for-free/courses/seo-for-beginners1",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEVHcEz________________-_v_________________________w9fu4yelNi9gAac_U3_IyftUNcdJsnN2itN-Optm1v-HG1O1FY7oAJaQAGKJugsYALqYFNql-kMwTU7wtYlaYAAAADHRSTlMANIK95vtf4v8e00JKiYx9AAAA90lEQVR4AWSShREDIQAEeRecd--_y2BBd5RZ7A6AoyirumnqqixAStv1jq6N1DD2EeMAHLDPgJlDlsAOVmFCDUwPzc7mPMap0FBsz9X3NMukonySzL1F3VlnYFRQwvqITmbvFVzQpU8pQGk3JX1GCapeQgRluaxArfJRwU3QVbFZWYPGyEkP90NyXlY2kbzO47if-3XSbkv0phjj1cvaXQj9-72drEyU-X9o36D7WF0UXUIjxGdrQ-frSrD1bd9zvEjL3dXnip-P536uZZ5n5Ir3T4Yfqe_jdE2N4WOj5ZMFrP2fIf0mjP2GSET4Ehi-pEk4UePNDgDK7hrndHa4JAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClFodHRwczovL3d3dy5teWdyZWF0bGVhcm5pbmcuY29tL2FjYWRlbXkvbGVhcm4tZm9yLWZyZWUvY291cnNlcy9zZW8tZm9yLWJlZ2lubmVyczESBBoCCAAa0gUSAggAGgAiACoAMgYIAhICdXM6AEIECAEQAEoAWgByAHoAgkCsBQgAEAAYACAAKkgKBnNlYXJjaBXtGLo_GgZsb29rdXAaDHNlYXJjaGVuZ2luZRoJc2VhcmNoaW5nGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24qVwoGZW5naW5lFRxpbz8aB2VuZ2luZXMaDHNlYXJjaGVuZ2luZRoDc2VvGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24aEmVuZ2luZW9wdGltaXphdGlvbipnCgxvcHRpbWl6YXRpb24VmWhyPxoMb3B0aW1pc2F0aW9uGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uGhFpdjtwO29wdGltaXphdGlvbiowCgRmdWxsFbP26j4aCGNvbXBsZXRlGgZlbnRpcmUaBXdob2xlGgpmdWxsY291cnNlKisKBmNvdXJzZRXArX9AGgdjbGFzc2VzGgdjb3Vyc2VzGgpmdWxsY291cnNlMlFodHRwczovL3d3dy5teWdyZWF0bGVhcm5pbmcuY29tL2FjYWRlbXkvbGVhcm4tZm9yLWZyZWUvY291cnNlcy9zZW8tZm9yLWJlZ2lubmVyczE6NUZyZWUgPGI-U0VPIENvdXJzZTwvYj4gV2l0aCBDZXJ0aWZpY2F0ZSBGb3IgQmVnaW5uZXJzQqwBVGhpcyA8Yj5jb3Vyc2U8L2I-IGhlbHBzIHlvdSB0byBtYXN0ZXIgZnVuZGFtZW50YWxzIG9mIDxiPlNFTzwvYj4sIG9wdGltaXplIHlvdXIgd2Vic2l0ZSBmb3IgPGI-c2VhcmNoIGVuZ2luZXM8L2I-LCBhdHRyYWN0IG9yZ2FuaWMgdHJhZmZpYywgYW5kIGJvb3N0IHlvdXIgb25saW5lIHByZXNlbmNlLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClFodHRwczovL3d3dy5teWdyZWF0bGVhcm5pbmcuY29tL2FjYWRlbXkvbGVhcm4tZm9yLWZyZWUvY291cnNlcy9zZW8tZm9yLWJlZ2lubmVyczESBBoCCAAa0gUSAggAGgAiACoAMgYIAhICdXM6AEIECAEQAEoAWgByAHoAgkCsBQgAEAAYACAAKkgKBnNlYXJjaBXtGLo_GgZsb29rdXAaDHNlYXJjaGVuZ2luZRoJc2VhcmNoaW5nGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24qVwoGZW5naW5lFRxpbz8aB2VuZ2luZXMaDHNlYXJjaGVuZ2luZRoDc2VvGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24aEmVuZ2luZW9wdGltaXphdGlvbipnCgxvcHRpbWl6YXRpb24VmWhyPxoMb3B0aW1pc2F0aW9uGgNzZW8aGHNlYXJjaGVuZ2luZW9wdGltaXphdGlvbhoSZW5naW5lb3B0aW1pemF0aW9uGhFpdjtwO29wdGltaXphdGlvbiowCgRmdWxsFbP26j4aCGNvbXBsZXRlGgZlbnRpcmUaBXdob2xlGgpmdWxsY291cnNlKisKBmNvdXJzZRXArX9AGgdjbGFzc2VzGgdjb3Vyc2VzGgpmdWxsY291cnNlMlFodHRwczovL3d3dy5teWdyZWF0bGVhcm5pbmcuY29tL2FjYWRlbXkvbGVhcm4tZm9yLWZyZWUvY291cnNlcy9zZW8tZm9yLWJlZ2lubmVyczE6NUZyZWUgPGI-U0VPIENvdXJzZTwvYj4gV2l0aCBDZXJ0aWZpY2F0ZSBGb3IgQmVnaW5uZXJzQqwBVGhpcyA8Yj5jb3Vyc2U8L2I-IGhlbHBzIHlvdSB0byBtYXN0ZXIgZnVuZGFtZW50YWxzIG9mIDxiPlNFTzwvYj4sIG9wdGltaXplIHlvdXIgd2Vic2l0ZSBmb3IgPGI-c2VhcmNoIGVuZ2luZXM8L2I-LCBhdHRyYWN0IG9yZ2FuaWMgdHJhZmZpYywgYW5kIGJvb3N0IHlvdXIgb25saW5lIHByZXNlbmNlLiICEAFIAFgAaAA",
+      "source": "Great Learning"
+    },
+    {
+      "position": 8,
+      "title": "10 Best SEO Courses in 2026",
+      "link": "https://www.salesforce.com/marketing/seo-courses/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.salesforce.com/marketing/seo-courses/&usg=AOvVaw3IU5dMyLMCsb9ZT8DJw2yq",
+      "displayed_link": "https://www.salesforce.com › marketing › seo-courses",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png",
+      "snippet": "Discover the 10 best SEO courses to master search engine optimization in 2026, offering lessons on improving rankings, driving traffic, and more.",
+      "snippet_highlighted_words": [
+        "10 best SEO courses"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover the 10 best SEO courses to master search engine optimization in 2026, offering lessons on improving rankings, driving traffic, and more.",
+          "source_info_link": "https://www.salesforce.com/marketing/seo-courses/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9tYXJrZXRpbmcvc2VvLWNvdXJzZXMvEgQaAggAGpgFEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA8gQIABAAGAAgACpICgZzZWFyY2gVhz20PxoGbG9va3VwGgxzZWFyY2hlbmdpbmUaCXNlYXJjaGluZxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uKlcKBmVuZ2luZRV3Z48_GgdlbmdpbmVzGgxzZWFyY2hlbmdpbmUaA3NlbxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uGhJlbmdpbmVvcHRpbWl6YXRpb24qZwoMb3B0aW1pemF0aW9uFafikD8aDG9wdGltaXNhdGlvbhoDc2VvGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24aEmVuZ2luZW9wdGltaXphdGlvbhoRaXY7cDtvcHRpbWl6YXRpb24qMAoEZnVsbBUyErA-Gghjb21wbGV0ZRoGZW50aXJlGgV3aG9sZRoKZnVsbGNvdXJzZSorCgZjb3Vyc2UVsRiYPxoHY2xhc3NlcxoHY291cnNlcxoKZnVsbGNvdXJzZTIxaHR0cHM6Ly93d3cuc2FsZXNmb3JjZS5jb20vbWFya2V0aW5nL3Nlby1jb3Vyc2VzLzovMTAgQmVzdCA8Yj5TRU8gQ291cnNlczwvYj4gaW4gMjAyNiB8IFNhbGVzZm9yY2VCmAFEaXNjb3ZlciB0aGUgPGI-MTAgYmVzdCBTRU8gY291cnNlczwvYj4gdG8gbWFzdGVyIHNlYXJjaCBlbmdpbmUgb3B0aW1pemF0aW9uIGluIDIwMjYsIG9mZmVyaW5nIGxlc3NvbnMgb24gaW1wcm92aW5nIHJhbmtpbmdzLCBkcml2aW5nIHRyYWZmaWMsIGFuZCBtb3JlLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjFodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9tYXJrZXRpbmcvc2VvLWNvdXJzZXMvEgQaAggAGpgFEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA8gQIABAAGAAgACpICgZzZWFyY2gVhz20PxoGbG9va3VwGgxzZWFyY2hlbmdpbmUaCXNlYXJjaGluZxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uKlcKBmVuZ2luZRV3Z48_GgdlbmdpbmVzGgxzZWFyY2hlbmdpbmUaA3NlbxoYc2VhcmNoZW5naW5lb3B0aW1pemF0aW9uGhJlbmdpbmVvcHRpbWl6YXRpb24qZwoMb3B0aW1pemF0aW9uFafikD8aDG9wdGltaXNhdGlvbhoDc2VvGhhzZWFyY2hlbmdpbmVvcHRpbWl6YXRpb24aEmVuZ2luZW9wdGltaXphdGlvbhoRaXY7cDtvcHRpbWl6YXRpb24qMAoEZnVsbBUyErA-Gghjb21wbGV0ZRoGZW50aXJlGgV3aG9sZRoKZnVsbGNvdXJzZSorCgZjb3Vyc2UVsRiYPxoHY2xhc3NlcxoHY291cnNlcxoKZnVsbGNvdXJzZTIxaHR0cHM6Ly93d3cuc2FsZXNmb3JjZS5jb20vbWFya2V0aW5nL3Nlby1jb3Vyc2VzLzovMTAgQmVzdCA8Yj5TRU8gQ291cnNlczwvYj4gaW4gMjAyNiB8IFNhbGVzZm9yY2VCmAFEaXNjb3ZlciB0aGUgPGI-MTAgYmVzdCBTRU8gY291cnNlczwvYj4gdG8gbWFzdGVyIHNlYXJjaCBlbmdpbmUgb3B0aW1pemF0aW9uIGluIDIwMjYsIG9mZmVyaW5nIGxlc3NvbnMgb24gaW1wcm92aW5nIHJhbmtpbmdzLCBkcml2aW5nIHRyYWZmaWMsIGFuZCBtb3JlLiICEAFIAFgAaAA",
+      "source": "Salesforce"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Search engine optimization full course free",
+      "link": "https://www.google.com/search?sca_esv=c3ed7481a01652db&gl=us&hl=en&sxsrf=AKL5yDjX2PP5Y30vt0dZo8-Cm7rRrsduVw:1796734081264&q=Search+engine+optimization+full+course+free&sa=X&ved=2ahUKEwitlK2F7MOYAxV8ETQIHVVeESQQ1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Search+engine+optimization+full+course+free"
+    },
+    {
+      "block_position": 1,
+      "query": "Search engine optimization full course pdf",
+      "link": "https://www.google.com/search?sca_esv=c3ed7481a01652db&gl=us&hl=en&sxsrf=AKL5yDjX2PP5Y30vt0dZo8-Cm7rRrsduVw:1796734081264&q=Search+engine+optimization+full+course+pdf&sa=X&ved=2ahUKEwitlK2F7MOYAxV8ETQIHVVeESQQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Search+engine+optimization+full+course+pdf"
+    },
+    {
+      "block_position": 1,
+      "query": "Google SEO course free with certificate",
+      "link": "https://www.google.com/search?sca_esv=c3ed7481a01652db&gl=us&hl=en&sxsrf=AKL5yDjX2PP5Y30vt0dZo8-Cm7rRrsduVw:1796734081264&q=Google+SEO+course+free+with+certificate&sa=X&ved=2ahUKEwitlK2F7MOYAxV8ETQIHVVeESQQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Google+SEO+course+free+with+certificate"
+    },
+    {
+      "block_position": 1,
+      "query": "Search engine optimization full course online free",
+      "link": "https://www.google.com/search?sca_esv=c3ed7481a01652db&gl=us&hl=en&sxsrf=AKL5yDjX2PP5Y30vt0dZo8-Cm7rRrsduVw:1796734081264&q=Search+engine+optimization+full+course+online+free&sa=X&ved=2ahUKEwitlK2F7MOYAxV8ETQIHVVeESQQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Search+engine+optimization+full+course+online+free"
+    },
+    {
+      "block_position": 1,
+      "query": "Search engine optimization full course online",
+      "link": "https://www.google.com/search?sca_esv=c3ed7481a01652db&gl=us&hl=en&sxsrf=AKL5yDjX2PP5Y30vt0dZo8-Cm7rRrsduVw:1796734081264&q=Search+engine+optimization+full+course+online&sa=X&ved=2ahUKEwitlK2F7MOYAxV8ETQIHVVeESQQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Search+engine+optimization+full+course+online"
+    },
+    {
+      "block_position": 1,
+      "query": "Search engine optimization course",
+      "link": "https://www.google.com/search?sca_esv=c3ed7481a01652db&gl=us&hl=en&sxsrf=AKL5yDjX2PP5Y30vt0dZo8-Cm7rRrsduVw:1796734081264&q=Search+engine+optimization+course&sa=X&ved=2ahUKEwitlK2F7MOYAxV8ETQIHVVeESQQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Search+engine+optimization+course"
+    },
+    {
+      "block_position": 1,
+      "query": "Search engine optimization course free with certificate",
+      "link": "https://www.google.com/search?sca_esv=c3ed7481a01652db&gl=us&hl=en&sxsrf=AKL5yDjX2PP5Y30vt0dZo8-Cm7rRrsduVw:1796734081264&q=Search+engine+optimization+course+free+with+certificate&sa=X&ved=2ahUKEwitlK2F7MOYAxV8ETQIHVVeESQQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Search+engine+optimization+course+free+with+certificate"
+    },
+    {
+      "block_position": 1,
+      "query": "Search engine optimization course by Google",
+      "link": "https://www.google.com/search?sca_esv=c3ed7481a01652db&gl=us&hl=en&sxsrf=AKL5yDjX2PP5Y30vt0dZo8-Cm7rRrsduVw:1796734081264&q=Search+engine+optimization+course+by+Google&sa=X&ved=2ahUKEwitlK2F7MOYAxV8ETQIHVVeESQQ1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Search+engine+optimization+course+by+Google"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Search+Engine+Optimization+Full+Course&sca_esv=c3ed7481a01652db&gl=us&hl=en&sxsrf=AKL5yDjX2PP5Y30vt0dZo8-Cm7rRrsduVw:1796734081264&ei=gfwXa-3PD_yi0PEP1bzFoAI&start=10&sa=N&sstk=AYl2yk8hU3omhy-QSBp0YCzi1ScXXZ_t4fuWJmSIFt2-zcspL44L0P-LV23BVxG0JbSWp689qdh4WEV99zS3Q3kpzGcvZp4POMuATQ&ved=2ahUKEwitlK2F7MOYAxV8ETQIHVVeESQQ8NMDegQIUhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Search+Engine+Optimization+Full+Course&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Search+Engine+Optimization+Full+Course&start=10"
+  }
+}

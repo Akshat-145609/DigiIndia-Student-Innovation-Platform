@@ -1,0 +1,696 @@
+{
+  "search_metadata": {
+    "id": "6b17fd14ba7b05bdf9c7297e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/8oHJs5GY1EXLIy06sw6wjkc64_i9YKxDJbiOxRJmgas/6b17fd14ba7b05bdf9c7297e.json",
+    "markdown_endpoint": "https://serpapi.com/searches/8oHJs5GY1EXLIy06sw6wjkc64_i9YKxDJbiOxRJmgas/6b17fd14ba7b05bdf9c7297e.md",
+    "created_at": "2026-12-08 12:50:28 UTC",
+    "processed_at": "2026-12-08 12:50:28 UTC",
+    "google_url": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&oq=Software+Engineering+Full+Course&hl=hi&gl=in&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIFSW5kaWE",
+    "raw_html_file": "https://serpapi.com/searches/8oHJs5GY1EXLIy06sw6wjkc64_i9YKxDJbiOxRJmgas/6b17fd14ba7b05bdf9c7297e.html",
+    "total_time_taken": 0.59
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Software Engineering Full Course",
+    "location_requested": "India",
+    "location_used": "India",
+    "google_domain": "google.co.in",
+    "hl": "hi",
+    "gl": "in",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Software Engineering Full Course",
+    "total_results": 108,
+    "time_taken_displayed": 0.18,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Software Engineering Full Course for Beginners | 4+ Hours",
+      "link": "https://www.youtube.com/watch?v=8PeiFXqF_tA",
+      "thumbnail": "https://serpapi.com/searches/6b17fd14ba7b05bdf9c7297e/images/1aEiLOcKMVPr0gmsQbQtVp2a4lISmf3PFGp-H-ITAvs.jpg",
+      "channel": "TheTechSlayer",
+      "duration": "4:27:36",
+      "platform": "YouTube",
+      "date": "1 महीने पहले",
+      "snippet": "This course covers software engineering, including its history, methodologies, architecture, and job roles, with a median US salary of $110,140.",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcS-fTl-kEqb2lRoOK1ZXp7klpWKlA9rzv3D3g"
+    },
+    {
+      "position": 2,
+      "title": "Software Engineering Full Course - Day 1 | 45 Days Free Crash ...",
+      "link": "https://www.youtube.com/watch?v=I_kuN-9A9x8",
+      "thumbnail": "https://serpapi.com/searches/6b17fd14ba7b05bdf9c7297e/images/JSNbRyK8W0lLS1WgAq5INYXcU7bWvZ-B2oQhmzT3IxM.jpg",
+      "channel": "Unify Study",
+      "duration": "1:11:09",
+      "platform": "YouTube",
+      "date": "15 सित॰ 2023",
+      "key_moments": [
+        {
+          "time": "26:42",
+          "title": "Prepare the software design",
+          "link": "https://www.youtube.com/watch?v=I_kuN-9A9x8&t=1602"
+        },
+        {
+          "time": "39:52",
+          "title": "Build a prototype model",
+          "link": "https://www.youtube.com/watch?v=I_kuN-9A9x8&t=2392"
+        },
+        {
+          "time": "59:47",
+          "title": "Incremental model",
+          "link": "https://www.youtube.com/watch?v=I_kuN-9A9x8&t=3587"
+        },
+        {
+          "time": "01:01:01",
+          "title": "Difference between incremental and iterative",
+          "link": "https://www.youtube.com/watch?v=I_kuN-9A9x8&t=3661"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Complete Software Engineering in One Shot 4 Hours",
+      "link": "https://www.youtube.com/watch?v=Wnk_pArBylM",
+      "thumbnail": "https://serpapi.com/searches/6b17fd14ba7b05bdf9c7297e/images/WndHqqU7J9onb07Lh8QjqXwu7IWZXJ2-wQZ_iH2GFT0.jpg",
+      "channel": "5 Minutes Engineering",
+      "duration": "3:56:11",
+      "platform": "YouTube",
+      "date": "10 मार्च 2024",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction",
+          "link": "https://www.youtube.com/watch?v=Wnk_pArBylM&t=0"
+        },
+        {
+          "time": "28:41",
+          "title": "Software Development Life Cycle",
+          "link": "https://www.youtube.com/watch?v=Wnk_pArBylM&t=1721"
+        },
+        {
+          "time": "01:11:05",
+          "title": "Requirements Analysis and Specification",
+          "link": "https://www.youtube.com/watch?v=Wnk_pArBylM&t=4265"
+        },
+        {
+          "time": "02:02:51",
+          "title": "Software Design",
+          "link": "https://www.youtube.com/watch?v=Wnk_pArBylM&t=7371"
+        },
+        {
+          "time": "02:36:24",
+          "title": "Estimation",
+          "link": "https://www.youtube.com/watch?v=Wnk_pArBylM&t=9384"
+        },
+        {
+          "time": "02:56:40",
+          "title": "Software Testing",
+          "link": "https://www.youtube.com/watch?v=Wnk_pArBylM&t=10600"
+        },
+        {
+          "time": "03:42:36",
+          "title": "Risk Management",
+          "link": "https://www.youtube.com/watch?v=Wnk_pArBylM&t=13356"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Which course is software engineer?",
+      "type": "ai_overview",
+      "page_token": "snpRFXicHdBdToMwHADweAcTb7DHDdiHbsliUm0xhDHL-LfQl4VRGEj5yNZYtkfP4pOH8QDexcTE3xF-H5-qauufG1Fq3Z9Xk4kxZnzsuqPKx1k3rtpJer602SRLlTqkWb1a3C_sxyJb47NBT51BFEKcKKm46v2ck_KgAh3y-UzEnr3DXnKorDk4Xs-ahylnDybiJRVvxN0CaMqXOnHsmMVlzRkZMiDAsF3RKbNoLFtp13PhegtJFA1hWQcwnNh14zAiriEuq0QhLGEuDs_yknCsc5I4EDNfEtZFERoCRVoaIZ-BLOQUccpKw9v-Ncf9ReJ6RyzRbEhZ-lz4lC3tJEYWMHQVDcGSEeZWHtrhmQkj6fKIiKgOGgAwqfJeKA9MiAcIcE-2HJwE-nZUZO_r6eh_bL0vGr3qT93xKzvlqc7lPtXf9d3v7R_W2YBR",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=snpRFXicHdBdToMwHADweAcTb7DHDdiHbsliUm0xhDHL-LfQl4VRGEj5yNZYtkfP4pOH8QDexcTE3xF-H5-qauufG1Fq3Z9Xk4kxZnzsuqPKx1k3rtpJer602SRLlTqkWb1a3C_sxyJb47NBT51BFEKcKKm46v2ck_KgAh3y-UzEnr3DXnKorDk4Xs-ahylnDybiJRVvxN0CaMqXOnHsmMVlzRkZMiDAsF3RKbNoLFtp13PhegtJFA1hWQcwnNh14zAiriEuq0QhLGEuDs_yknCsc5I4EDNfEtZFERoCRVoaIZ-BLOQUccpKw9v-Ncf9ReJ6RyzRbEhZ-lz4lC3tJEYWMHQVDcGSEeZWHtrhmQkj6fKIiKgOGgAwqfJeKA9MiAcIcE-2HJwE-nZUZO_r6eh_bL0vGr3qT93xKzvlqc7lPtXf9d3v7R_W2YBR",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFptUkZXR1JrWm1aTlFtTTBTMlJoZUhOT1ZXMUdSVzQwTFVsWFJHdEtiVkZNV0ZCNGRVaFhSSFJPVHpZeVNXYzJaMEprZW5OaFJGZG1kMk5WTW05bVRrRlRlbXhVUkUxUk1XUlpRblY1U3pSMFJEUkVjbFpDVkdkSFFSSVhSbVl3V0dFdFprdEJYM1ZoY0hSUlVITm1ZVVIxVVZVYUlrRklUakJGTjBZdFlsbE5VR3N3YTBkMVNUTlVjVlZETlVkcU5uQmFVbnBYYUdjIiwiZmN2IjoiMyIsImVpIjoiRmYwWGEtZktBX3VhcHRRUHNmYUR1UVUiLCJxYyI6IkNpQnpiMlowZDJGeVpTQmxibWRwYm1WbGNtbHVaeUJtZFd4c0lHTnZkWEp6WlJBQWZZNUVMVDgiLCJxdWVzdGlvbiI6IldoaWNoIGNvdXJzZSBpcyBzb2Z0d2FyZSBlbmdpbmVlcj8iLCJsayI6IkdpRjNhR2xqYUNCamIzVnljMlVnYVhNZ2MyOW1kSGRoY21VZ1pXNW5hVzVsWlhJIiwiYnMiOiJjLVB5NUZJS3o4aE16bEJJemk4dEtrNVZ5Q3hXS001UEt5bFBMRXBWU00xTHo4eExUUzJ5TjFLV1Vpd25wSXJMbDBzMVBDT3hCQ1RwWTZpajRHTUV4TWJZVEZPUlVpcUhLc3d4Vk1neFVzakJvb3pMbFV2QkU0czFtWG5wQ2lZS2xhbUpSY1gyUm9wUzh0aWNncVFHWkl4SGZybENTVDZtTW9YaXhKekVva3F3TVJuNDFRZ3dBZ0EiLCJpZCI6ImZjX0ZmMFhhLWZLQV91YXB0UVBzZmFEdVFVXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFptUkZXR1JrWm1aTlFtTTBTMlJoZUhOT1ZXMUdSVzQwTFVsWFJHdEtiVkZNV0ZCNGRVaFhSSFJPVHpZeVNXYzJaMEprZW5OaFJGZG1kMk5WTW05bVRrRlRlbXhVUkUxUk1XUlpRblY1U3pSMFJEUkVjbFpDVkdkSFFSSVhSbVl3V0dFdFprdEJYM1ZoY0hSUlVITm1ZVVIxVVZVYUlrRklUakJGTjBZdFlsbE5VR3N3YTBkMVNUTlVjVlZETlVkcU5uQmFVbnBYYUdjIiwiZmN2IjoiMyIsImVpIjoiRmYwWGEtZktBX3VhcHRRUHNmYUR1UVUiLCJxYyI6IkNpQnpiMlowZDJGeVpTQmxibWRwYm1WbGNtbHVaeUJtZFd4c0lHTnZkWEp6WlJBQWZZNUVMVDgiLCJxdWVzdGlvbiI6IldoaWNoIGNvdXJzZSBpcyBzb2Z0d2FyZSBlbmdpbmVlcj8iLCJsayI6IkdpRjNhR2xqYUNCamIzVnljMlVnYVhNZ2MyOW1kSGRoY21VZ1pXNW5hVzVsWlhJIiwiYnMiOiJjLVB5NUZJS3o4aE16bEJJemk4dEtrNVZ5Q3hXS001UEt5bFBMRXBWU00xTHo4eExUUzJ5TjFLV1Vpd25wSXJMbDBzMVBDT3hCQ1RwWTZpajRHTUV4TWJZVEZPUlVpcUhLc3d4Vk1neFVzakJvb3pMbFV2QkU0czFtWG5wQ2lZS2xhbUpSY1gyUm9wUzh0aWNncVFHWkl4SGZybENTVDZtTW9YaXhKekVva3F3TVJuNDFRZ3dBZ0EiLCJpZCI6ImZjX0ZmMFhhLWZLQV91YXB0UVBzZmFEdVFVXzIifQ%3D%3D"
+    },
+    {
+      "question": "What is L1, L2, L3 software engineer?",
+      "type": "ai_overview",
+      "page_token": "-tOTKXicHdBRbpswAABQ7Q6VdoN-Jji0nRopmkSxE7LUCINt8E9lbBIHDKSJU2g-e5Z-7TA7QO9SaWqP8N7bu913zceP0Th3OM2n02EYJru-39lqovrJvpvK02unpkpaW0rVzO9-3YHfW7WA5yh4eI6ChBJYWG2LDl9wjhLsjc_lirCkJVCkIGIQJWpmSOqvDbUWYJ_lqrltNIpeMXSbOCQun6kZ9six4BqV6L5OkVimLQ43Gd5kuT7RWo2C24FZi_Ty9k-VrzPaiRNtC0BrDEUu2orjkWTmKDM0lNTuecM6SjHXdJS8g0A2hMfUhSVQA70QKBFxMVofyvb-JrE2LB8AfWTBireHqPSZD41eijooihS0qYe2mqNBoy-LMGTFCCP9PqEmfoTUJ7WuiWfOfOlWmcfixGcvOhchnhFDusAqwC40ud6ql4V__f25eNq2bn449ru_6lhJV-kn6f41Pz-v_gMApIsp",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=-tOTKXicHdBRbpswAABQ7Q6VdoN-Jji0nRopmkSxE7LUCINt8E9lbBIHDKSJU2g-e5Z-7TA7QO9SaWqP8N7bu913zceP0Th3OM2n02EYJru-39lqovrJvpvK02unpkpaW0rVzO9-3YHfW7WA5yh4eI6ChBJYWG2LDl9wjhLsjc_lirCkJVCkIGIQJWpmSOqvDbUWYJ_lqrltNIpeMXSbOCQun6kZ9six4BqV6L5OkVimLQ43Gd5kuT7RWo2C24FZi_Ty9k-VrzPaiRNtC0BrDEUu2orjkWTmKDM0lNTuecM6SjHXdJS8g0A2hMfUhSVQA70QKBFxMVofyvb-JrE2LB8AfWTBireHqPSZD41eijooihS0qYe2mqNBoy-LMGTFCCP9PqEmfoTUJ7WuiWfOfOlWmcfixGcvOhchnhFDusAqwC40ud6ql4V__f25eNq2bn449ru_6lhJV-kn6f41Pz-v_gMApIsp",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFptUkZXR1JrWm1aTlFtTTBTMlJoZUhOT1ZXMUdSVzQwTFVsWFJHdEtiVkZNV0ZCNGRVaFhSSFJPVHpZeVNXYzJaMEprZW5OaFJGZG1kMk5WTW05bVRrRlRlbXhVUkUxUk1XUlpRblY1U3pSMFJEUkVjbFpDVkdkSFFSSVhSbVl3V0dFdFprdEJYM1ZoY0hSUlVITm1ZVVIxVVZVYUlrRklUakJGTjBZdFlsbE5VR3N3YTBkMVNUTlVjVlZETlVkcU5uQmFVbnBYYUdjIiwiZmN2IjoiMyIsImVpIjoiRmYwWGEtZktBX3VhcHRRUHNmYUR1UVUiLCJxYyI6IkNpQnpiMlowZDJGeVpTQmxibWRwYm1WbGNtbHVaeUJtZFd4c0lHTnZkWEp6WlJBQWZZNUVMVDgiLCJxdWVzdGlvbiI6IldoYXQgaXMgTDEsIEwyLCBMMyBzb2Z0d2FyZSBlbmdpbmVlcj8iLCJsayI6IkdpSjNhR0YwSUdseklHd3hJR3d5SUd3eklITnZablIzWVhKbElHVnVaMmx1WldWeSIsImJzIjoiYy1QeTVGSUt6OGhNemxCSXppOHRLazVWeUN4V0tNNVBLeWxQTEVwVlNNMUx6OHhMVFMyeU4xS1dVaXducElyTGwwczFQQ094QkNUcFk2aWo0R01FeE1iWVRGT1JVaXFIS3N3eFZNZ3hVc2pCb296TGxVdkJFNHMxbVhucENpWUtsYW1KUmNYMlJvcFM4dGljZ3FRR1pJeEhmcmxDU1Q2bU1vWGl4SnpFb2txd01SbjQxUWd3QWdBIiwiaWQiOiJmY19GZjBYYS1mS0FfdWFwdFFQc2ZhRHVRVV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFptUkZXR1JrWm1aTlFtTTBTMlJoZUhOT1ZXMUdSVzQwTFVsWFJHdEtiVkZNV0ZCNGRVaFhSSFJPVHpZeVNXYzJaMEprZW5OaFJGZG1kMk5WTW05bVRrRlRlbXhVUkUxUk1XUlpRblY1U3pSMFJEUkVjbFpDVkdkSFFSSVhSbVl3V0dFdFprdEJYM1ZoY0hSUlVITm1ZVVIxVVZVYUlrRklUakJGTjBZdFlsbE5VR3N3YTBkMVNUTlVjVlZETlVkcU5uQmFVbnBYYUdjIiwiZmN2IjoiMyIsImVpIjoiRmYwWGEtZktBX3VhcHRRUHNmYUR1UVUiLCJxYyI6IkNpQnpiMlowZDJGeVpTQmxibWRwYm1WbGNtbHVaeUJtZFd4c0lHTnZkWEp6WlJBQWZZNUVMVDgiLCJxdWVzdGlvbiI6IldoYXQgaXMgTDEsIEwyLCBMMyBzb2Z0d2FyZSBlbmdpbmVlcj8iLCJsayI6IkdpSjNhR0YwSUdseklHd3hJR3d5SUd3eklITnZablIzWVhKbElHVnVaMmx1WldWeSIsImJzIjoiYy1QeTVGSUt6OGhNemxCSXppOHRLazVWeUN4V0tNNVBLeWxQTEVwVlNNMUx6OHhMVFMyeU4xS1dVaXducElyTGwwczFQQ094QkNUcFk2aWo0R01FeE1iWVRGT1JVaXFIS3N3eFZNZ3hVc2pCb296TGxVdkJFNHMxbVhucENpWUtsYW1KUmNYMlJvcFM4dGljZ3FRR1pJeEhmcmxDU1Q2bU1vWGl4SnpFb2txd01SbjQxUWd3QWdBIiwiaWQiOiJmY19GZjBYYS1mS0FfdWFwdFFQc2ZhRHVRVV8yIn0%3D"
+    },
+    {
+      "question": "Is software engineering 4 years?",
+      "type": "ai_overview",
+      "page_token": "orZgJXicHdBfbpswHABg7Q6VdoM-JtgpnRopqkQxkBSM-Dm2wS8VNQQI5s9SOkoed5Y97TA7wO5SadK-I3w_f5mmb_9--ainaXzbrtfzPK-qYahMudLDqunX-dvS67XOjXnNdbu9_3aPHk96R973ztP3vZNwIJkpTNYhyDAKc6l8ZglausVdFBxGtjlYsae49s2QXNU192h_dJ0NNwAperCY0Tb0NRN-NcsUMG_QEnN75D65lsTulBSjDETIzqZT_CEEPGJAY8wCeD-aMRKBiBSqcJwe2tcn6wM6KlW7tyWpHeUCLQjHPK3PhVChQvxO-XQuBR2oAZvz6RnOBZcuX5IULpyoiaVG5oHjkLrw1dnJMoY6ZnmnQnpz4XmJxqqGQICAoUl4HUeEb6CLbIZFfCSq4ZIsR9PiUNBF-zWFq7aYe0jUfHvSP3ab2_-fu5dTN23Hy1D91pcyn8riJZ_-tF8_b_4B7ASI9A",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=orZgJXicHdBfbpswHABg7Q6VdoM-JtgpnRopqkQxkBSM-Dm2wS8VNQQI5s9SOkoed5Y97TA7wO5SadK-I3w_f5mmb_9--ainaXzbrtfzPK-qYahMudLDqunX-dvS67XOjXnNdbu9_3aPHk96R973ztP3vZNwIJkpTNYhyDAKc6l8ZglausVdFBxGtjlYsae49s2QXNU192h_dJ0NNwAperCY0Tb0NRN-NcsUMG_QEnN75D65lsTulBSjDETIzqZT_CEEPGJAY8wCeD-aMRKBiBSqcJwe2tcn6wM6KlW7tyWpHeUCLQjHPK3PhVChQvxO-XQuBR2oAZvz6RnOBZcuX5IULpyoiaVG5oHjkLrw1dnJMoY6ZnmnQnpz4XmJxqqGQICAoUl4HUeEb6CLbIZFfCSq4ZIsR9PiUNBF-zWFq7aYe0jUfHvSP3ab2_-fu5dTN23Hy1D91pcyn8riJZ_-tF8_b_4B7ASI9A",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFptUkZXR1JrWm1aTlFtTTBTMlJoZUhOT1ZXMUdSVzQwTFVsWFJHdEtiVkZNV0ZCNGRVaFhSSFJPVHpZeVNXYzJaMEprZW5OaFJGZG1kMk5WTW05bVRrRlRlbXhVUkUxUk1XUlpRblY1U3pSMFJEUkVjbFpDVkdkSFFSSVhSbVl3V0dFdFprdEJYM1ZoY0hSUlVITm1ZVVIxVVZVYUlrRklUakJGTjBZdFlsbE5VR3N3YTBkMVNUTlVjVlZETlVkcU5uQmFVbnBYYUdjIiwiZmN2IjoiMyIsImVpIjoiRmYwWGEtZktBX3VhcHRRUHNmYUR1UVUiLCJxYyI6IkNpQnpiMlowZDJGeVpTQmxibWRwYm1WbGNtbHVaeUJtZFd4c0lHTnZkWEp6WlJBQWZZNUVMVDgiLCJxdWVzdGlvbiI6IklzIHNvZnR3YXJlIGVuZ2luZWVyaW5nIDQgeWVhcnM/IiwibGsiOiJHaDlwY3lCemIyWjBkMkZ5WlNCbGJtZHBibVZsY21sdVp5QTBJSGxsWVhKeiIsImJzIjoiYy1QeTVGSUt6OGhNemxCSXppOHRLazVWeUN4V0tNNVBLeWxQTEVwVlNNMUx6OHhMVFMyeU4xS1dVaXducElyTGwwczFQQ094QkNUcFk2aWo0R01FeE1iWVRGT1JVaXFIS3N3eFZNZ3hVc2pCb296TGxVdkJFNHMxbVhucENpWUtsYW1KUmNYMlJvcFM4dGljZ3FRR1pJeEhmcmxDU1Q2bU1vWGl4SnpFb2txd01SbjQxUWd3QWdBIiwiaWQiOiJmY19GZjBYYS1mS0FfdWFwdFFQc2ZhRHVRVV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFptUkZXR1JrWm1aTlFtTTBTMlJoZUhOT1ZXMUdSVzQwTFVsWFJHdEtiVkZNV0ZCNGRVaFhSSFJPVHpZeVNXYzJaMEprZW5OaFJGZG1kMk5WTW05bVRrRlRlbXhVUkUxUk1XUlpRblY1U3pSMFJEUkVjbFpDVkdkSFFSSVhSbVl3V0dFdFprdEJYM1ZoY0hSUlVITm1ZVVIxVVZVYUlrRklUakJGTjBZdFlsbE5VR3N3YTBkMVNUTlVjVlZETlVkcU5uQmFVbnBYYUdjIiwiZmN2IjoiMyIsImVpIjoiRmYwWGEtZktBX3VhcHRRUHNmYUR1UVUiLCJxYyI6IkNpQnpiMlowZDJGeVpTQmxibWRwYm1WbGNtbHVaeUJtZFd4c0lHTnZkWEp6WlJBQWZZNUVMVDgiLCJxdWVzdGlvbiI6IklzIHNvZnR3YXJlIGVuZ2luZWVyaW5nIDQgeWVhcnM%2FIiwibGsiOiJHaDlwY3lCemIyWjBkMkZ5WlNCbGJtZHBibVZsY21sdVp5QTBJSGxsWVhKeiIsImJzIjoiYy1QeTVGSUt6OGhNemxCSXppOHRLazVWeUN4V0tNNVBLeWxQTEVwVlNNMUx6OHhMVFMyeU4xS1dVaXducElyTGwwczFQQ094QkNUcFk2aWo0R01FeE1iWVRGT1JVaXFIS3N3eFZNZ3hVc2pCb296TGxVdkJFNHMxbVhucENpWUtsYW1KUmNYMlJvcFM4dGljZ3FRR1pJeEhmcmxDU1Q2bU1vWGl4SnpFb2txd01SbjQxUWd3QWdBIiwiaWQiOiJmY19GZjBYYS1mS0FfdWFwdFFQc2ZhRHVRVV8yIn0%3D"
+    },
+    {
+      "question": "How to software engineer salary?",
+      "type": "ai_overview",
+      "page_token": "ld-2rHicHdBBjtowAEBR9Q6VeoNZQjxpqEBCVSkxkJKg2E6MsxkZGzBjO3HBjAnLnqWrOcwcoHep1FG3f_f-r9_m1Oo_H27Ke3eZDIchhMGx645mPxDd4NQO-aVvxVBwY3Zc6Mnoywh8PYhpel3Nvv9czcoKpcxIw2hhuU7uxaK4Io3ee6IwHS_F3FwRlQynTjVW_SD6ZhB1p4qIqACwx2mi1xQYkZoLh8qXseNIJyNKM8fqvK_t-BmBsaUL1JUEWjKXPZ-jTQVmVEIdsDYbQscR2zqfV6BC2yYrHj0lsXJ1KwIzedjFcl1Gt3YDzRmTrJVzFVGbcEp939DVnd-bfk1rQOxtiVu33saoTZVcNM8zxjCwOIIHSWGQEJbisVFoWaMadaeyUps8rWJUoRWi2mNQL3dR-Eygysv6W_TuDYXJWGEz1YSHg3iZxg__f06fDtZP3Lk7vorznvu9fOL-TX_6-_EfA1SMVg",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ld-2rHicHdBBjtowAEBR9Q6VeoNZQjxpqEBCVSkxkJKg2E6MsxkZGzBjO3HBjAnLnqWrOcwcoHep1FG3f_f-r9_m1Oo_H27Ke3eZDIchhMGx645mPxDd4NQO-aVvxVBwY3Zc6Mnoywh8PYhpel3Nvv9czcoKpcxIw2hhuU7uxaK4Io3ee6IwHS_F3FwRlQynTjVW_SD6ZhB1p4qIqACwx2mi1xQYkZoLh8qXseNIJyNKM8fqvK_t-BmBsaUL1JUEWjKXPZ-jTQVmVEIdsDYbQscR2zqfV6BC2yYrHj0lsXJ1KwIzedjFcl1Gt3YDzRmTrJVzFVGbcEp939DVnd-bfk1rQOxtiVu33saoTZVcNM8zxjCwOIIHSWGQEJbisVFoWaMadaeyUps8rWJUoRWi2mNQL3dR-Eygysv6W_TuDYXJWGEz1YSHg3iZxg__f06fDtZP3Lk7vorznvu9fOL-TX_6-_EfA1SMVg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFptUkZXR1JrWm1aTlFtTTBTMlJoZUhOT1ZXMUdSVzQwTFVsWFJHdEtiVkZNV0ZCNGRVaFhSSFJPVHpZeVNXYzJaMEprZW5OaFJGZG1kMk5WTW05bVRrRlRlbXhVUkUxUk1XUlpRblY1U3pSMFJEUkVjbFpDVkdkSFFSSVhSbVl3V0dFdFprdEJYM1ZoY0hSUlVITm1ZVVIxVVZVYUlrRklUakJGTjBZdFlsbE5VR3N3YTBkMVNUTlVjVlZETlVkcU5uQmFVbnBYYUdjIiwiZmN2IjoiMyIsImVpIjoiRmYwWGEtZktBX3VhcHRRUHNmYUR1UVUiLCJxYyI6IkNpQnpiMlowZDJGeVpTQmxibWRwYm1WbGNtbHVaeUJtZFd4c0lHTnZkWEp6WlJBQWZZNUVMVDgiLCJxdWVzdGlvbiI6IkhvdyB0byBzb2Z0d2FyZSBlbmdpbmVlciBzYWxhcnk/IiwibGsiOiJHaDlvYjNjZ2RHOGdjMjltZEhkaGNtVWdaVzVuYVc1bFpYSWdjMkZzWVhKNSIsImJzIjoiYy1QeTVGSUt6OGhNemxCSXppOHRLazVWeUN4V0tNNVBLeWxQTEVwVlNNMUx6OHhMVFMyeU4xS1dVaXducElyTGwwczFQQ094QkNUcFk2aWo0R01FeE1iWVRGT1JVaXFIS3N3eFZNZ3hVc2pCb296TGxVdkJFNHMxbVhucENpWUtsYW1KUmNYMlJvcFM4dGljZ3FRR1pJeEhmcmxDU1Q2bU1vWGl4SnpFb2txd01SbjQxUWd3QWdBIiwiaWQiOiJmY19GZjBYYS1mS0FfdWFwdFFQc2ZhRHVRVV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFptUkZXR1JrWm1aTlFtTTBTMlJoZUhOT1ZXMUdSVzQwTFVsWFJHdEtiVkZNV0ZCNGRVaFhSSFJPVHpZeVNXYzJaMEprZW5OaFJGZG1kMk5WTW05bVRrRlRlbXhVUkUxUk1XUlpRblY1U3pSMFJEUkVjbFpDVkdkSFFSSVhSbVl3V0dFdFprdEJYM1ZoY0hSUlVITm1ZVVIxVVZVYUlrRklUakJGTjBZdFlsbE5VR3N3YTBkMVNUTlVjVlZETlVkcU5uQmFVbnBYYUdjIiwiZmN2IjoiMyIsImVpIjoiRmYwWGEtZktBX3VhcHRRUHNmYUR1UVUiLCJxYyI6IkNpQnpiMlowZDJGeVpTQmxibWRwYm1WbGNtbHVaeUJtZFd4c0lHTnZkWEp6WlJBQWZZNUVMVDgiLCJxdWVzdGlvbiI6IkhvdyB0byBzb2Z0d2FyZSBlbmdpbmVlciBzYWxhcnk%2FIiwibGsiOiJHaDlvYjNjZ2RHOGdjMjltZEhkaGNtVWdaVzVuYVc1bFpYSWdjMkZzWVhKNSIsImJzIjoiYy1QeTVGSUt6OGhNemxCSXppOHRLazVWeUN4V0tNNVBLeWxQTEVwVlNNMUx6OHhMVFMyeU4xS1dVaXducElyTGwwczFQQ094QkNUcFk2aWo0R01FeE1iWVRGT1JVaXFIS3N3eFZNZ3hVc2pCb296TGxVdkJFNHMxbVhucENpWUtsYW1KUmNYMlJvcFM4dGljZ3FRR1pJeEhmcmxDU1Q2bU1vWGl4SnpFb2txd01SbjQxUWd3QWdBIiwiaWQiOiJmY19GZjBYYS1mS0FfdWFwdFFQc2ZhRHVRVV8yIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "A full software engineering course [यहां से हाइलाइट हो रहा है] covers the end-to-end process of planning, designing, building, testing, and maintaining reliable software systems [यहां तक हाइलाइट हो रहा है] . You can study it through structured online courses, university-style lecture series, or hands-on coding pathways.",
+        "snippet_highlighted_words": [
+          "[यहां से हाइलाइट हो रहा है] covers the end-to-end process of planning, designing, building, testing, and maintaining reliable software systems [यहां तक हाइलाइट हो रहा है]"
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Core Syllabus Breakdown"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Software Process & SDLC: Waterfall, Iterative, Spiral, V-Model, RAD, and Agile/Scrum workflows."
+          },
+          {
+            "snippet": "Requirements Engineering: Gathering user needs, functional vs. non-functional requirements, and writing a Software Requirements Specification (SRS)."
+          },
+          {
+            "snippet": "System & Software Design: System architecture, design patterns, coupling and cohesion, UI/UX basics, and database modeling."
+          },
+          {
+            "snippet": "Implementation & Tooling: Writing clean code, version control (Git/GitHub), APIs, and build/deployment pipelines."
+          },
+          {
+            "snippet": "Testing, Quality & Maintenance: Unit and integration testing, debugging, security/reliability, software metrics, and long-term maintenance.",
+            "reference_indexes": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Structured Courses & Learning Paths"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Structured Beginner Overview: IBM's Introduction to Software Engineering on Coursera walks through SDLC, Agile, basic programming, architecture patterns, and career roles.",
+            "snippet_links": [
+              {
+                "text": "Introduction to Software Engineering on Coursera",
+                "link": "https://www.coursera.org/learn/introduction-to-software-engineering"
+              }
+            ],
+            "reference_indexes": [
+              2
+            ]
+          },
+          {
+            "snippet": "Written Tutorials & Reference: The Software Engineering Tutorial on GeeksforGeeks breaks down models, metrics, requirements, and design topics into bite-sized articles.",
+            "snippet_links": [
+              {
+                "text": "Software Engineering Tutorial on GeeksforGeeks",
+                "link": "https://www.geeksforgeeks.org/software-engineering/software-engineering/"
+              }
+            ],
+            "reference_indexes": [
+              0
+            ]
+          },
+          {
+            "snippet": "Hands-On Coding Track: The Free Software Engineering Course at Coding Temple focuses on practical web and backend development with HTML/CSS, JavaScript, React, Python, APIs, and databases.",
+            "snippet_links": [
+              {
+                "text": "Free Software Engineering Course at Coding Temple",
+                "link": "https://www.codingtemple.com/free-courses/software-engineering/"
+              }
+            ],
+            "reference_indexes": [
+              3
+            ]
+          },
+          {
+            "snippet": "University & Certificate Catalogs: You can browse broader programs and specialized tracks across edX Software Engineering Courses or Udemy Software Engineering Courses.",
+            "snippet_links": [
+              {
+                "text": "edX Software Engineering Courses",
+                "link": "https://www.edx.org/learn/software-engineering"
+              },
+              {
+                "text": "Udemy Software Engineering Courses",
+                "link": "https://www.udemy.com/courses/development/software-engineering/"
+              }
+            ],
+            "reference_indexes": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "These video courses give you full walkthroughs of software engineering fundamentals, SDLC models, and end-to-end development workflows:"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Software Engineering Tutorial - GeeksforGeeks",
+        "link": "https://www.geeksforgeeks.org/software-engineering/software-engineering/",
+        "snippet": "# Software Engineering Tutorial * Software Engineering is the systematic process of designing, developing, testing, and maintaining software to create reliable, ef...",
+        "source": "GeeksforGeeks",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.geeksforgeeks.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpdBH0q8x_8rDA5Qn0sRgpbOTn3wvHjiqgc70ZsFbIOf5VG8hIKAJNFCr1hZzAqA7RmWBQPcuC7m6SBj4jMBKg_p6amYELzWJclQ9eTOBMwP6KsZ5TmIOKRUMrTfW8TT__Ep6-hmryBd8DiirLIXa9K_Q"
+      },
+      {
+        "index": 1,
+        "title": "Software Engineering Full Course - Day 1 | 45 Days Free Crash Course on ...",
+        "link": "https://www.youtube.com/watch?t=473&v=I_kuN-9A9x8",
+        "snippet": "This session will cover the complete Software Engineering course, focusing on the syllabus for exams like UGC NET and SET. Today's focus will be on the Software De...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw-drvdDmNDJvpaSVWJPytrPX5TUKtfsfNp3-QHe5RGgfoqZq0kXRx9Vu5ysZp-yx10uMwusxKmdnAvBHHs_LxYEXtHjNyUzmiimom6ddJZHyEPa9Xl7_2cOqYNxMWQKygERi1eWRljdofNqO3RFkJkUo"
+      },
+      {
+        "index": 2,
+        "title": "Software Engineering: Explore Development Methods and Careers | Coursera",
+        "link": "https://www.coursera.org/learn/introduction-to-software-engineering",
+        "snippet": "Introduction to Software Engineering (IBM on Coursera; Rav Ahuja; 4.7 rating across 4,894 reviews; 492,215 enrolled; beginner level; 2 weeks at 10 hours/week; flex...",
+        "source": "Coursera",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.coursera.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFoCIjS2ze2_FUMCz5-FvDSXoGQXX8sO_T6U6Tl0-Z7PRQh4CtwUG3pT7SJwtWT7D6OLwLRtADeWQVtyy04oyuXYzU8sslE3iJ0-BOOniaEtTBuUuUBJs7UU3NMJAi_7G9johYtsDKnZUTf7Ipy1E2gtU"
+      },
+      {
+        "index": 3,
+        "title": "Free Software Engineering Course | Coding Temple",
+        "link": "https://www.codingtemple.com/free-courses/software-engineering/",
+        "snippet": "# Free Software Engineering Course Learn to code at your own pace with a full software engineering pathway: HTML, CSS, JavaScript, React, Python, databases and API...",
+        "source": "Coding Temple",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.codingtemple.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2fBd-suoJ5_3Bol_sa570SVbBVnOZOEpLYhC_Iq_2yGnaLigv-OKlHMqJmKG48HFc2sf5EfPAl0OOE0Xxljm7BhCynm9uTKqVrZ6d40RBLgb9HYa_YlT0t1Evq4CXEWH5JMZTzZ_SnPs0KKspmsWraZY"
+      },
+      {
+        "index": 4,
+        "title": "Complete Software Engineering Playlist: From Basics to Deployment",
+        "link": "https://www.youtube.com/watch?v=BDsCCtFl8WE",
+        "snippet": "Learn software engineering from basics to deployment, covering Java, Spring Boot, Git, CI/CD, Azure, database, and UI development.",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-z5Zfpr-NMAhMix7EguEwnZj10uEsDY1uVegkbEorI7X_bm-OauQqSj9sEldJfDC5k8hcDdjpwoX_rgAVba-xDjI0LvlgJ4F1CkV3rC0iDY5zg1a7dTn94C6wCdRNr3k-ymaB7siWdmfRvq5_0JvHygM"
+      },
+      {
+        "index": 5,
+        "title": "Software Engineering Full Course - YouTube",
+        "link": "https://www.youtube.com/playlist?list=PL_pbwdIyffslgxMVyXhnHiSn_EWTvx1G-",
+        "snippet": "Software Engineering Full Course (SECourses, 17 hours): Full semester playlist covering 14 lectures plus a .NET/C# tutorial. Foundations & Processes: Introduction",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD5krCWSRp6hyAkD1NrtsTzBgBJFbWbxR0vklVbHcty4Pj3vC621ygdIMhTtA6MJJ2uxytmu0FqrZwQdGvZB5NXu0-VEpp9gX5hhwsTDU7m9HnnsGzOS5lFOvAavczsNi_8-OkhCLTXrPzDz6SAJPNFNk"
+      },
+      {
+        "index": 6,
+        "title": "LECTURE NOTES ON SOFTWARE ENGINEERING Course Code",
+        "link": "https://www.vssut.ac.in/lecture_notes/lecture1428551142.pdf",
+        "snippet": "# Module 1: Lecture 1: Introduction to Software Engineering Lecture 2: Software Development Life Cycle- Classical Waterfall Model Lecture 3: Iterative Waterfall Mo...",
+        "source": "VSSUT",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.vssut.ac.in&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnWIA6P1Z0DpghD0SicaACg24Xt-IKNcv2fAnTXAwxxPw2_x_RsHiXDMGcecO-5Ak0oep1EHU64JMNFK8nnf2at5uuCxw7jg-VAmqnB30z8UD53QLNZGfJencceCbWxoT3kpD2KyuSt7P0dTASG7VMkVY"
+      },
+      {
+        "index": 7,
+        "title": "Software Engineering | Course Deep Dive",
+        "link": "https://www.youtube.com/watch?t=152&v=V_9-BhQM1ss",
+        "snippet": "The Software Engineering curriculum covers topics such as internet technologies, computer programming, software development, hardware and architecture, and profess...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4Hws0u0hG-LhcMfoFYJ8-KPMvp-fb7zGiUGxhgexiU3wq3WeFFLkWcPZVTKzHFWa60LIn-iQm_TidNlduwG4FblIbWQtvCM53HmWhm_Jed8MjBrG_vy0yyyBKH-qViFEIuQPdoBC-cGwd54DVPO9omkk"
+      },
+      {
+        "index": 8,
+        "title": "Software engineering courses online: Python and algorithms | edX",
+        "link": "https://www.edx.org/learn/software-engineering",
+        "snippet": "# Explore the best online software engineering courses Breaking into the software engineering field doesn't have to be daunting. Explore edX courses and programs b...",
+        "source": "edX",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.edx.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0JhYGN3B0zG6bveBd5L2U-ByZxKJ9tGM6rNvIXNCyEPP1kdfTI2jv2f7YQ4o8Coga7P8PgR0AY_dtjduTmcpnlDjFnKAR6xBzbJYaL8Fp4H9CwGgA2CRZHRkn09cs6AvqnGGkp-yKQ4fexQzt_DQZg9Y"
+      },
+      {
+        "index": 9,
+        "title": "Software Engineering Online Courses – Beginner to Advanced - Udemy",
+        "link": "https://www.udemy.com/courses/development/software-engineering/",
+        "snippet": "Software Engineering Online Courses – Beginner to Advanced - Development - Web Development - Data Science - Mobile Development - Programming Languages - Game Devel...",
+        "source": "Udemy",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.udemy.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6bZIJA9GNtYL-L01ve4grwxGkS9w4IQZbLA4mN6P66svRqCJNBa9FbFj8jgg47TiAjnuDFkeXpqvPrErsRI-Of0WuPrq0AV7V0oXGBLZE4Xk_PFfclXPb8hhEdI_sjk9VttwHqAlazKs795pR6ADQaPc"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Software Engineering Tutorial",
+      "link": "https://www.geeksforgeeks.org/software-engineering/software-engineering/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.geeksforgeeks.org/software-engineering/software-engineering/&usg=AOvVaw0KsX2WllhGW8Bn9NySCj9l",
+      "displayed_link": "https://www.geeksforgeeks.org › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwujUQvjUUujEUvjUUujUUujUUujUUvjUYvjUYvjUYujUUvjUUvjUYwi0MvjUYvjUaDgY7PAAAAEXRSTlMACRRIe7hrNKX_21qN6SD0zVxKFHYAAACqSURBVHgB3Y8FkgMgEASxlcGW_7_2sPPkAUmjXei4t8N7_0RCTETEclZkSZK7HhSbXJbUI43PaiejxHWgzVUFpqRh9R6V0levaD7C0pYS3C9kgAc0uIdUEIx_hRh4As9FQssHg-GHrEWF9kWYb9Z8pceBlYzR4o5bDZ1X2kUy6yvmQK5RmAzVBUKrRYoaTtCY10uGrTKOfEUKqQGg4rdwnpLZ_0zkfskr8gHhwgjM82lwXwAAAABJRU5ErkJggg.png",
+      "date": "13 अग॰ 2026",
+      "snippet": "Software Engineering Tutorial · Basics · Software Development Models · Information Systems · Software Project Management(SPM) · Software Metrices.",
+      "snippet_highlighted_words": [
+        "Software Engineering Tutorial"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Software Engineering Tutorial · Basics · Software Development Models · Information Systems · Software Project Management(SPM) · Software Metrices.",
+          "source_info_link": "https://www.geeksforgeeks.org/software-engineering/software-engineering/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwujUQvjUUujEUvjUUujUUujUUujUUvjUYvjUYvjUYujUUvjUUvjUYwi0MvjUYvjUaDgY7PAAAAEXRSTlMACRRIe7hrNKX_21qN6SD0zVxKFHYAAACqSURBVHgB3Y8FkgMgEASxlcGW_7_2sPPkAUmjXei4t8N7_0RCTETEclZkSZK7HhSbXJbUI43PaiejxHWgzVUFpqRh9R6V0levaD7C0pYS3C9kgAc0uIdUEIx_hRh4As9FQssHg-GHrEWF9kWYb9Z8pceBlYzR4o5bDZ1X2kUy6yvmQK5RmAzVBUKrRYoaTtCY10uGrTKOfEUKqQGg4rdwnpLZ_0zkfskr8gHhwgjM82lwXwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CkhodHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9zb2Z0d2FyZS1lbmdpbmVlcmluZy9zb2Z0d2FyZS1lbmdpbmVlcmluZy8SBBoCCAAapAYSAggBGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkD-BQgAEAAYACAAKl8KCHNvZnR3YXJlFeEv8EAaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVlbmdpbmVlcmluZxoNaXY7ZDtzb2Z0d2FyZRoNaXY7ZDtjb21wdXRlcip1CgtlbmdpbmVlcmluZxU-achAGghlbmdpbmVlchoh4KSH4KSC4KSc4KWA4KSo4KS_4KSv4KSw4KS_4KSC4KSXGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGhBpdjtkO2VuZ2luZWVyaW5nGg1pdjtkO2VuZ2luZWVyKlUKBGZ1bGwVAh7wPRoGZW50aXJlGgV3aG9sZRoJ4KSr4KWB4KSyGgpmdWxsY291cnNlGglpdjtkO2Z1bGwaC2l2O2Q7ZW50aXJlGgppdjtkO3dob2xlKoUBCgZjb3Vyc2UVZ7auPRoHY2xhc3NlcxoHY291cnNlcxoIc3ViamVjdHMaCHR1dG9yaWFsGg_gpJXgpYvgpLDgpY3gpLgaCmZ1bGxjb3Vyc2UaC2l2O2Q7Y291cnNlGgppdjtkO2NsYXNzGgxpdjtkO2NsYXNzZXMaDGl2O2Q7Y291cnNlczJIaHR0cHM6Ly93d3cuZ2Vla3Nmb3JnZWVrcy5vcmcvc29mdHdhcmUtZW5naW5lZXJpbmcvc29mdHdhcmUtZW5naW5lZXJpbmcvOjQ8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZzwvYj4gVHV0b3JpYWwgLSBHZWVrc2ZvckdlZWtzQrwBPGI-U29mdHdhcmUgRW5naW5lZXJpbmcgVHV0b3JpYWw8L2I-ICZtaWRkb3Q7IEJhc2ljcyAmbWlkZG90OyBTb2Z0d2FyZSBEZXZlbG9wbWVudCBNb2RlbHMgJm1pZGRvdDsgSW5mb3JtYXRpb24gU3lzdGVtcyAmbWlkZG90OyBTb2Z0d2FyZSBQcm9qZWN0IE1hbmFnZW1lbnQoU1BNKSAmbWlkZG90OyBTb2Z0d2FyZSBNZXRyaWNlcy4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CkhodHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9zb2Z0d2FyZS1lbmdpbmVlcmluZy9zb2Z0d2FyZS1lbmdpbmVlcmluZy8SBBoCCAAapAYSAggBGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkD-BQgAEAAYACAAKl8KCHNvZnR3YXJlFeEv8EAaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVlbmdpbmVlcmluZxoNaXY7ZDtzb2Z0d2FyZRoNaXY7ZDtjb21wdXRlcip1CgtlbmdpbmVlcmluZxU-achAGghlbmdpbmVlchoh4KSH4KSC4KSc4KWA4KSo4KS_4KSv4KSw4KS_4KSC4KSXGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGhBpdjtkO2VuZ2luZWVyaW5nGg1pdjtkO2VuZ2luZWVyKlUKBGZ1bGwVAh7wPRoGZW50aXJlGgV3aG9sZRoJ4KSr4KWB4KSyGgpmdWxsY291cnNlGglpdjtkO2Z1bGwaC2l2O2Q7ZW50aXJlGgppdjtkO3dob2xlKoUBCgZjb3Vyc2UVZ7auPRoHY2xhc3NlcxoHY291cnNlcxoIc3ViamVjdHMaCHR1dG9yaWFsGg_gpJXgpYvgpLDgpY3gpLgaCmZ1bGxjb3Vyc2UaC2l2O2Q7Y291cnNlGgppdjtkO2NsYXNzGgxpdjtkO2NsYXNzZXMaDGl2O2Q7Y291cnNlczJIaHR0cHM6Ly93d3cuZ2Vla3Nmb3JnZWVrcy5vcmcvc29mdHdhcmUtZW5naW5lZXJpbmcvc29mdHdhcmUtZW5naW5lZXJpbmcvOjQ8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZzwvYj4gVHV0b3JpYWwgLSBHZWVrc2ZvckdlZWtzQrwBPGI-U29mdHdhcmUgRW5naW5lZXJpbmcgVHV0b3JpYWw8L2I-ICZtaWRkb3Q7IEJhc2ljcyAmbWlkZG90OyBTb2Z0d2FyZSBEZXZlbG9wbWVudCBNb2RlbHMgJm1pZGRvdDsgSW5mb3JtYXRpb24gU3lzdGVtcyAmbWlkZG90OyBTb2Z0d2FyZSBQcm9qZWN0IE1hbmFnZW1lbnQoU1BNKSAmbWlkZG90OyBTb2Z0d2FyZSBNZXRyaWNlcy4iAhABSABYAGgA",
+      "source": "GeeksforGeeks"
+    },
+    {
+      "position": 2,
+      "title": "Introduction to Software Engineering",
+      "link": "https://www.coursera.org/learn/introduction-to-software-engineering",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.coursera.org/learn/introduction-to-software-engineering&usg=AOvVaw0DEKOI19oRoT1e3aK5VEm2",
+      "displayed_link": "https://www.coursera.org › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png",
+      "snippet": "There are 6 modules in this course · The Software Development Lifecycle · Introduction to Software Development · Basics of Programming · Software Architecture, ...",
+      "snippet_highlighted_words": [
+        "There are 6 modules in this course"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "There are 6 modules in this course · The Software Development Lifecycle · Introduction to Software Development · Basics of Programming · Software Architecture, ...",
+          "source_info_link": "https://www.coursera.org/learn/introduction-to-software-engineering",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CkNodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvbGVhcm4vaW50cm9kdWN0aW9uLXRvLXNvZnR3YXJlLWVuZ2luZWVyaW5nEgQaAggAGrAGEgIIABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJAigYIABAAGAAgACpfCghzb2Z0d2FyZRXcSrlAGhvgpLjgpYngpKvgpY3gpJ_gpLXgpYfgpK_gpLAaE3NvZnR3YXJlZW5naW5lZXJpbmcaDWl2O2Q7c29mdHdhcmUaDWl2O2Q7Y29tcHV0ZXIqdQoLZW5naW5lZXJpbmcVu8yZQBoIZW5naW5lZXIaIeCkh-CkguCknOClgOCkqOCkv-Ckr-CksOCkv-CkguCklxoTc29mdHdhcmVlbmdpbmVlcmluZxoQaXY7ZDtlbmdpbmVlcmluZxoNaXY7ZDtlbmdpbmVlcipVCgRmdWxsFczJyj4aBmVudGlyZRoFd2hvbGUaCeCkq-ClgeCkshoKZnVsbGNvdXJzZRoJaXY7ZDtmdWxsGgtpdjtkO2VudGlyZRoKaXY7ZDt3aG9sZSqFAQoGY291cnNlFffBKEAaB2NsYXNzZXMaB2NvdXJzZXMaCHN1YmplY3RzGgh0dXRvcmlhbBoP4KSV4KWL4KSw4KWN4KS4GgpmdWxsY291cnNlGgtpdjtkO2NvdXJzZRoKaXY7ZDtjbGFzcxoMaXY7ZDtjbGFzc2VzGgxpdjtkO2NvdXJzZXMyQ2h0dHBzOi8vd3d3LmNvdXJzZXJhLm9yZy9sZWFybi9pbnRyb2R1Y3Rpb24tdG8tc29mdHdhcmUtZW5naW5lZXJpbmc6NkludHJvZHVjdGlvbiB0byA8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZzwvYj4gLSBDb3Vyc2VyYULLATxiPlRoZXJlIGFyZSA2IG1vZHVsZXMgaW4gdGhpcyBjb3Vyc2U8L2I-ICZtaWRkb3Q7IFRoZSBTb2Z0d2FyZSBEZXZlbG9wbWVudCBMaWZlY3ljbGUgJm1pZGRvdDsgSW50cm9kdWN0aW9uIHRvIFNvZnR3YXJlIERldmVsb3BtZW50ICZtaWRkb3Q7IEJhc2ljcyBvZiBQcm9ncmFtbWluZyAmbWlkZG90OyBTb2Z0d2FyZSBBcmNoaXRlY3R1cmUsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CkNodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvbGVhcm4vaW50cm9kdWN0aW9uLXRvLXNvZnR3YXJlLWVuZ2luZWVyaW5nEgQaAggAGrAGEgIIABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJAigYIABAAGAAgACpfCghzb2Z0d2FyZRXcSrlAGhvgpLjgpYngpKvgpY3gpJ_gpLXgpYfgpK_gpLAaE3NvZnR3YXJlZW5naW5lZXJpbmcaDWl2O2Q7c29mdHdhcmUaDWl2O2Q7Y29tcHV0ZXIqdQoLZW5naW5lZXJpbmcVu8yZQBoIZW5naW5lZXIaIeCkh-CkguCknOClgOCkqOCkv-Ckr-CksOCkv-CkguCklxoTc29mdHdhcmVlbmdpbmVlcmluZxoQaXY7ZDtlbmdpbmVlcmluZxoNaXY7ZDtlbmdpbmVlcipVCgRmdWxsFczJyj4aBmVudGlyZRoFd2hvbGUaCeCkq-ClgeCkshoKZnVsbGNvdXJzZRoJaXY7ZDtmdWxsGgtpdjtkO2VudGlyZRoKaXY7ZDt3aG9sZSqFAQoGY291cnNlFffBKEAaB2NsYXNzZXMaB2NvdXJzZXMaCHN1YmplY3RzGgh0dXRvcmlhbBoP4KSV4KWL4KSw4KWN4KS4GgpmdWxsY291cnNlGgtpdjtkO2NvdXJzZRoKaXY7ZDtjbGFzcxoMaXY7ZDtjbGFzc2VzGgxpdjtkO2NvdXJzZXMyQ2h0dHBzOi8vd3d3LmNvdXJzZXJhLm9yZy9sZWFybi9pbnRyb2R1Y3Rpb24tdG8tc29mdHdhcmUtZW5naW5lZXJpbmc6NkludHJvZHVjdGlvbiB0byA8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZzwvYj4gLSBDb3Vyc2VyYULLATxiPlRoZXJlIGFyZSA2IG1vZHVsZXMgaW4gdGhpcyBjb3Vyc2U8L2I-ICZtaWRkb3Q7IFRoZSBTb2Z0d2FyZSBEZXZlbG9wbWVudCBMaWZlY3ljbGUgJm1pZGRvdDsgSW50cm9kdWN0aW9uIHRvIFNvZnR3YXJlIERldmVsb3BtZW50ICZtaWRkb3Q7IEJhc2ljcyBvZiBQcm9ncmFtbWluZyAmbWlkZG90OyBTb2Z0d2FyZSBBcmNoaXRlY3R1cmUsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Coursera"
+    },
+    {
+      "position": 3,
+      "title": "Software engineering courses online: Python and algorithms",
+      "link": "https://www.edx.org/learn/software-engineering",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.edx.org/learn/software-engineering&usg=AOvVaw3u-GbhEcofwy_TSmmCQ_7w",
+      "displayed_link": "https://www.edx.org › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwAJSoBIykAHyUBJSoFKi8BJCsBJSoBIygBJSsBJSoAJioBJSoAGyEXNTn9_f0ABg40SU1GWl3c4eKps7Xr7u9-i42bpqfM09Swu7xWaGy5wcN0gIKJlZdqeXwCNxs7AAAADHRSTlMAecHdTv0Z7ls0lJ0mtXMCAAAA_0lEQVQokdVRSXKEMAw0iweYqL2v2PD_Z0YcUiFU5QHTB3npUktqCfFhGOTyB_ONe73pBqWW7U6Od672ad1-IMS2EKQCEaBgvYXhOz9AkxAzyZTDAbics_PUw84KieOb-0FqqfvdhtyTrybropB0cbQKMdraYY58NAUTD-O8dk6zPHHNaffRex9yApnigKZL1Dto4WbRqzQGKhwcNAguar0bolGIlWw93BlUbm5vhT9T1NdBgxBswdlq6caFWlkaZ7wyeRx2auKZlOU5QZaUhPPxrLoZupya11_MC2yJiUtHi_H12MGivA6Sm9YBXw9yk2StuizmODwS1_829xH4BoLnFWGdDficAAAAAElFTkSuQmCC.png",
+      "snippet": "Learn software engineering from Harvard, Stanford, and IBM. Build skills in Python, data structures, and algorithms, and earn a verified certificate.",
+      "snippet_highlighted_words": [
+        "Learn software engineering from Harvard, Stanford, and IBM"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Popular online software...",
+            "link": "https://www.edx.org/learn/software-engineering#top-courses"
+          },
+          {
+            "title": "Browse software engineering...",
+            "link": "https://www.edx.org/learn/software-engineering#courses"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Learn software engineering from Harvard, Stanford, and IBM. Build skills in Python, data structures, and algorithms, and earn a verified certificate.",
+          "source_info_link": "https://www.edx.org/learn/software-engineering",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwAJSoBIykAHyUBJSoFKi8BJCsBJSoBIygBJSsBJSoAJioBJSoAGyEXNTn9_f0ABg40SU1GWl3c4eKps7Xr7u9-i42bpqfM09Swu7xWaGy5wcN0gIKJlZdqeXwCNxs7AAAADHRSTlMAecHdTv0Z7ls0lJ0mtXMCAAAA_0lEQVQokdVRSXKEMAw0iweYqL2v2PD_Z0YcUiFU5QHTB3npUktqCfFhGOTyB_ONe73pBqWW7U6Od672ad1-IMS2EKQCEaBgvYXhOz9AkxAzyZTDAbics_PUw84KieOb-0FqqfvdhtyTrybropB0cbQKMdraYY58NAUTD-O8dk6zPHHNaffRex9yApnigKZL1Dto4WbRqzQGKhwcNAguar0bolGIlWw93BlUbm5vhT9T1NdBgxBswdlq6caFWlkaZ7wyeRx2auKZlOU5QZaUhPPxrLoZupya11_MC2yJiUtHi_H12MGivA6Sm9YBXw9yk2StuizmODwS1_829xH4BoLnFWGdDficAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL3d3dy5lZHgub3JnL2xlYXJuL3NvZnR3YXJlLWVuZ2luZWVyaW5nEgQaAggAGvcFEgIIARoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA0QUIABAAGAAgACpfCghzb2Z0d2FyZRVUWtZAGhvgpLjgpYngpKvgpY3gpJ_gpLXgpYfgpK_gpLAaE3NvZnR3YXJlZW5naW5lZXJpbmcaDWl2O2Q7c29mdHdhcmUaDWl2O2Q7Y29tcHV0ZXIqdQoLZW5naW5lZXJpbmcVuNfRQBoIZW5naW5lZXIaIeCkh-CkguCknOClgOCkqOCkv-Ckr-CksOCkv-CkguCklxoTc29mdHdhcmVlbmdpbmVlcmluZxoQaXY7ZDtlbmdpbmVlcmluZxoNaXY7ZDtlbmdpbmVlcipVCgRmdWxsFSbr0j4aBmVudGlyZRoFd2hvbGUaCeCkq-ClgeCkshoKZnVsbGNvdXJzZRoJaXY7ZDtmdWxsGgtpdjtkO2VudGlyZRoKaXY7ZDt3aG9sZSqFAQoGY291cnNlFdsDoT8aB2NsYXNzZXMaB2NvdXJzZXMaCHN1YmplY3RzGgh0dXRvcmlhbBoP4KSV4KWL4KSw4KWN4KS4GgpmdWxsY291cnNlGgtpdjtkO2NvdXJzZRoKaXY7ZDtjbGFzcxoMaXY7ZDtjbGFzc2VzGgxpdjtkO2NvdXJzZXMyLmh0dHBzOi8vd3d3LmVkeC5vcmcvbGVhcm4vc29mdHdhcmUtZW5naW5lZXJpbmc6QTxiPlNvZnR3YXJlIGVuZ2luZWVyaW5nIGNvdXJzZXM8L2I-IG9ubGluZTogUHl0aG9uIGFuZCBhbGdvcml0aG1zQpwBPGI-TGVhcm4gc29mdHdhcmUgZW5naW5lZXJpbmcgZnJvbSBIYXJ2YXJkLCBTdGFuZm9yZCwgYW5kIElCTTwvYj4uIEJ1aWxkIHNraWxscyBpbiBQeXRob24sIGRhdGEgc3RydWN0dXJlcywgYW5kIGFsZ29yaXRobXMsIGFuZCBlYXJuIGEgdmVyaWZpZWQgY2VydGlmaWNhdGUuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=Ci5odHRwczovL3d3dy5lZHgub3JnL2xlYXJuL3NvZnR3YXJlLWVuZ2luZWVyaW5nEgQaAggAGvcFEgIIARoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA0QUIABAAGAAgACpfCghzb2Z0d2FyZRVUWtZAGhvgpLjgpYngpKvgpY3gpJ_gpLXgpYfgpK_gpLAaE3NvZnR3YXJlZW5naW5lZXJpbmcaDWl2O2Q7c29mdHdhcmUaDWl2O2Q7Y29tcHV0ZXIqdQoLZW5naW5lZXJpbmcVuNfRQBoIZW5naW5lZXIaIeCkh-CkguCknOClgOCkqOCkv-Ckr-CksOCkv-CkguCklxoTc29mdHdhcmVlbmdpbmVlcmluZxoQaXY7ZDtlbmdpbmVlcmluZxoNaXY7ZDtlbmdpbmVlcipVCgRmdWxsFSbr0j4aBmVudGlyZRoFd2hvbGUaCeCkq-ClgeCkshoKZnVsbGNvdXJzZRoJaXY7ZDtmdWxsGgtpdjtkO2VudGlyZRoKaXY7ZDt3aG9sZSqFAQoGY291cnNlFdsDoT8aB2NsYXNzZXMaB2NvdXJzZXMaCHN1YmplY3RzGgh0dXRvcmlhbBoP4KSV4KWL4KSw4KWN4KS4GgpmdWxsY291cnNlGgtpdjtkO2NvdXJzZRoKaXY7ZDtjbGFzcxoMaXY7ZDtjbGFzc2VzGgxpdjtkO2NvdXJzZXMyLmh0dHBzOi8vd3d3LmVkeC5vcmcvbGVhcm4vc29mdHdhcmUtZW5naW5lZXJpbmc6QTxiPlNvZnR3YXJlIGVuZ2luZWVyaW5nIGNvdXJzZXM8L2I-IG9ubGluZTogUHl0aG9uIGFuZCBhbGdvcml0aG1zQpwBPGI-TGVhcm4gc29mdHdhcmUgZW5naW5lZXJpbmcgZnJvbSBIYXJ2YXJkLCBTdGFuZm9yZCwgYW5kIElCTTwvYj4uIEJ1aWxkIHNraWxscyBpbiBQeXRob24sIGRhdGEgc3RydWN0dXJlcywgYW5kIGFsZ29yaXRobXMsIGFuZCBlYXJuIGEgdmVyaWZpZWQgY2VydGlmaWNhdGUuIgIQAUgAWABoAA",
+      "source": "edX"
+    },
+    {
+      "position": 4,
+      "title": "Software Engineering Online Courses",
+      "link": "https://www.udemy.com/courses/development/software-engineering/?srsltid=AY6E963hlsp91OjqNx-QAyTqxCeHhV4a5Nxon6u8gwW4_Sw3vvYuCe7N",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.udemy.com/courses/development/software-engineering/?srsltid=AY6E963hlsp91OjqNx-QAyTqxCeHhV4a5Nxon6u8gwW4_Sw3vvYuCe7N&usg=AOvVaw1AyRViqgzdGOmKCV_sDRFI",
+      "displayed_link": "https://www.udemy.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png",
+      "snippet": "Take courses online and learn software engineering best practices. Learn the ins and outs of APIs, Agile, Scrum, and more.",
+      "snippet_highlighted_words": [
+        "APIs, Agile, Scrum, and more"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Take courses online and learn software engineering best practices. Learn the ins and outs of APIs, Agile, Scrum, and more.",
+          "source_info_link": "https://www.udemy.com/courses/development/software-engineering/?srsltid=AY6E963hlsp91OjqNx-QAyTqxCeHhV4a5Nxon6u8gwW4_Sw3vvYuCe7N",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CoABaHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZXMvZGV2ZWxvcG1lbnQvc29mdHdhcmUtZW5naW5lZXJpbmcvP3Nyc2x0aWQ9QVk2RTk2M2hsc3A5MU9qcU54LVFBeVRxeENlSGhWNGE1TnhvbjZ1OGd3VzRfU3czdnZZdUNlN04SBBoCCAAa9gUSAggBGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkDQBQgAEAAYACAAKl8KCHNvZnR3YXJlFWaqkUAaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVlbmdpbmVlcmluZxoNaXY7ZDtzb2Z0d2FyZRoNaXY7ZDtjb21wdXRlcip1CgtlbmdpbmVlcmluZxVO2IdAGghlbmdpbmVlchoh4KSH4KSC4KSc4KWA4KSo4KS_4KSv4KSw4KS_4KSC4KSXGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGhBpdjtkO2VuZ2luZWVyaW5nGg1pdjtkO2VuZ2luZWVyKlUKBGZ1bGwVo9_FPRoGZW50aXJlGgV3aG9sZRoJ4KSr4KWB4KSyGgpmdWxsY291cnNlGglpdjtkO2Z1bGwaC2l2O2Q7ZW50aXJlGgppdjtkO3dob2xlKoUBCgZjb3Vyc2UVAAAAABoHY2xhc3NlcxoHY291cnNlcxoIc3ViamVjdHMaCHR1dG9yaWFsGg_gpJXgpYvgpLDgpY3gpLgaCmZ1bGxjb3Vyc2UaC2l2O2Q7Y291cnNlGgppdjtkO2NsYXNzGgxpdjtkO2NsYXNzZXMaDGl2O2Q7Y291cnNlczI_aHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZXMvZGV2ZWxvcG1lbnQvc29mdHdhcmUtZW5naW5lZXJpbmcvOko8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZzwvYj4gT25saW5lIDxiPkNvdXJzZXM8L2I-IOKAkyBCZWdpbm5lciB0byBBZHZhbmNlZEKBAVRha2UgY291cnNlcyBvbmxpbmUgYW5kIGxlYXJuIHNvZnR3YXJlIGVuZ2luZWVyaW5nIGJlc3QgcHJhY3RpY2VzLiBMZWFybiB0aGUgaW5zIGFuZCBvdXRzIG9mIDxiPkFQSXMsIEFnaWxlLCBTY3J1bSwgYW5kIG1vcmU8L2I-LiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CoABaHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZXMvZGV2ZWxvcG1lbnQvc29mdHdhcmUtZW5naW5lZXJpbmcvP3Nyc2x0aWQ9QVk2RTk2M2hsc3A5MU9qcU54LVFBeVRxeENlSGhWNGE1TnhvbjZ1OGd3VzRfU3czdnZZdUNlN04SBBoCCAAa9gUSAggBGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkDQBQgAEAAYACAAKl8KCHNvZnR3YXJlFWaqkUAaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVlbmdpbmVlcmluZxoNaXY7ZDtzb2Z0d2FyZRoNaXY7ZDtjb21wdXRlcip1CgtlbmdpbmVlcmluZxVO2IdAGghlbmdpbmVlchoh4KSH4KSC4KSc4KWA4KSo4KS_4KSv4KSw4KS_4KSC4KSXGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGhBpdjtkO2VuZ2luZWVyaW5nGg1pdjtkO2VuZ2luZWVyKlUKBGZ1bGwVo9_FPRoGZW50aXJlGgV3aG9sZRoJ4KSr4KWB4KSyGgpmdWxsY291cnNlGglpdjtkO2Z1bGwaC2l2O2Q7ZW50aXJlGgppdjtkO3dob2xlKoUBCgZjb3Vyc2UVAAAAABoHY2xhc3NlcxoHY291cnNlcxoIc3ViamVjdHMaCHR1dG9yaWFsGg_gpJXgpYvgpLDgpY3gpLgaCmZ1bGxjb3Vyc2UaC2l2O2Q7Y291cnNlGgppdjtkO2NsYXNzGgxpdjtkO2NsYXNzZXMaDGl2O2Q7Y291cnNlczI_aHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZXMvZGV2ZWxvcG1lbnQvc29mdHdhcmUtZW5naW5lZXJpbmcvOko8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZzwvYj4gT25saW5lIDxiPkNvdXJzZXM8L2I-IOKAkyBCZWdpbm5lciB0byBBZHZhbmNlZEKBAVRha2UgY291cnNlcyBvbmxpbmUgYW5kIGxlYXJuIHNvZnR3YXJlIGVuZ2luZWVyaW5nIGJlc3QgcHJhY3RpY2VzLiBMZWFybiB0aGUgaW5zIGFuZCBvdXRzIG9mIDxiPkFQSXMsIEFnaWxlLCBTY3J1bSwgYW5kIG1vcmU8L2I-LiICEAFIAFgAaAA",
+      "source": "Udemy"
+    },
+    {
+      "position": 5,
+      "title": "LECTURE NOTES ON SOFTWARE ENGINEERING ...",
+      "link": "https://www.vssut.ac.in/lecture_notes/lecture1428551142.pdf",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.vssut.ac.in/lecture_notes/lecture1428551142.pdf&usg=AOvVaw3-oBRKjDV_yrpPS0SynhJu",
+      "displayed_link": "https://www.vssut.ac.in › lecture1428551142",
+      "favicon": "https://serpapi.com/searches/6b17fd14ba7b05bdf9c7297e/images/QGVgGhPKsnvm2xGKg4fz-7dqq7DTh2MI5LARVUCb_NA.png",
+      "snippet": "The whole concept of software solution revolves around the engaged entities. Let us see the important concepts of Object Oriented Design: •. Objects - All ...",
+      "snippet_highlighted_words": [
+        "whole",
+        "software"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "पेज": 213
+          },
+          "extensions": [
+            "213 पेज"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "The whole concept of software solution revolves around the engaged entities. Let us see the important concepts of Object Oriented Design: •. Objects - All ...",
+          "source_info_link": "https://www.vssut.ac.in/lecture_notes/lecture1428551142.pdf",
+          "icon": "https://serpapi.com/searches/6b17fd14ba7b05bdf9c7297e/images/QGVgGhPKsnvm2xGKg4fz--T2I7WReUcv4UxBGgG3UWhtYY9WGvJe6tMOvQg0tUDt.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CjtodHRwczovL3d3dy52c3N1dC5hYy5pbi9sZWN0dXJlX25vdGVzL2xlY3R1cmUxNDI4NTUxMTQyLnBkZhIEGgIIABqRBhICCAAaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQOsFCAAQABgAIAAqXwoIc29mdHdhcmUVLniCQBob4KS44KWJ4KSr4KWN4KSf4KS14KWH4KSv4KSwGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGg1pdjtkO3NvZnR3YXJlGg1pdjtkO2NvbXB1dGVyKnUKC2VuZ2luZWVyaW5nFd4pTUAaCGVuZ2luZWVyGiHgpIfgpILgpJzgpYDgpKjgpL_gpK_gpLDgpL_gpILgpJcaE3NvZnR3YXJlZW5naW5lZXJpbmcaEGl2O2Q7ZW5naW5lZXJpbmcaDWl2O2Q7ZW5naW5lZXIqVQoEZnVsbBWW2tE8GgZlbnRpcmUaBXdob2xlGgngpKvgpYHgpLIaCmZ1bGxjb3Vyc2UaCWl2O2Q7ZnVsbBoLaXY7ZDtlbnRpcmUaCml2O2Q7d2hvbGUqhQEKBmNvdXJzZRXy-ARAGgdjbGFzc2VzGgdjb3Vyc2VzGghzdWJqZWN0cxoIdHV0b3JpYWwaD-CkleCli-CksOCljeCkuBoKZnVsbGNvdXJzZRoLaXY7ZDtjb3Vyc2UaCml2O2Q7Y2xhc3MaDGl2O2Q7Y2xhc3NlcxoMaXY7ZDtjb3Vyc2VzMjtodHRwczovL3d3dy52c3N1dC5hYy5pbi9sZWN0dXJlX25vdGVzL2xlY3R1cmUxNDI4NTUxMTQyLnBkZjo3TEVDVFVSRSBOT1RFUyBPTiA8Yj5TT0ZUV0FSRSBFTkdJTkVFUklORyBDb3Vyc2U8L2I-IC4uLkKzAVRoZSA8Yj53aG9sZTwvYj4gY29uY2VwdCBvZiA8Yj5zb2Z0d2FyZTwvYj4gc29sdXRpb24gcmV2b2x2ZXMgYXJvdW5kIHRoZSBlbmdhZ2VkIGVudGl0aWVzLiBMZXQgdXMgc2VlIHRoZSBpbXBvcnRhbnQgY29uY2VwdHMgb2YgT2JqZWN0IE9yaWVudGVkIERlc2lnbjog4oCiLiBPYmplY3RzIC0gQWxsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CjtodHRwczovL3d3dy52c3N1dC5hYy5pbi9sZWN0dXJlX25vdGVzL2xlY3R1cmUxNDI4NTUxMTQyLnBkZhIEGgIIABqRBhICCAAaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQOsFCAAQABgAIAAqXwoIc29mdHdhcmUVLniCQBob4KS44KWJ4KSr4KWN4KSf4KS14KWH4KSv4KSwGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGg1pdjtkO3NvZnR3YXJlGg1pdjtkO2NvbXB1dGVyKnUKC2VuZ2luZWVyaW5nFd4pTUAaCGVuZ2luZWVyGiHgpIfgpILgpJzgpYDgpKjgpL_gpK_gpLDgpL_gpILgpJcaE3NvZnR3YXJlZW5naW5lZXJpbmcaEGl2O2Q7ZW5naW5lZXJpbmcaDWl2O2Q7ZW5naW5lZXIqVQoEZnVsbBWW2tE8GgZlbnRpcmUaBXdob2xlGgngpKvgpYHgpLIaCmZ1bGxjb3Vyc2UaCWl2O2Q7ZnVsbBoLaXY7ZDtlbnRpcmUaCml2O2Q7d2hvbGUqhQEKBmNvdXJzZRXy-ARAGgdjbGFzc2VzGgdjb3Vyc2VzGghzdWJqZWN0cxoIdHV0b3JpYWwaD-CkleCli-CksOCljeCkuBoKZnVsbGNvdXJzZRoLaXY7ZDtjb3Vyc2UaCml2O2Q7Y2xhc3MaDGl2O2Q7Y2xhc3NlcxoMaXY7ZDtjb3Vyc2VzMjtodHRwczovL3d3dy52c3N1dC5hYy5pbi9sZWN0dXJlX25vdGVzL2xlY3R1cmUxNDI4NTUxMTQyLnBkZjo3TEVDVFVSRSBOT1RFUyBPTiA8Yj5TT0ZUV0FSRSBFTkdJTkVFUklORyBDb3Vyc2U8L2I-IC4uLkKzAVRoZSA8Yj53aG9sZTwvYj4gY29uY2VwdCBvZiA8Yj5zb2Z0d2FyZTwvYj4gc29sdXRpb24gcmV2b2x2ZXMgYXJvdW5kIHRoZSBlbmdhZ2VkIGVudGl0aWVzLiBMZXQgdXMgc2VlIHRoZSBpbXBvcnRhbnQgY29uY2VwdHMgb2YgT2JqZWN0IE9yaWVudGVkIERlc2lnbjog4oCiLiBPYmplY3RzIC0gQWxsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "VSSUT"
+    },
+    {
+      "position": 6,
+      "title": "Free Software Engineering Course",
+      "link": "https://www.codingtemple.com/free-courses/software-engineering/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.codingtemple.com/free-courses/software-engineering/&usg=AOvVaw1Sp92Id86LrrdaVA-biWpa",
+      "displayed_link": "https://www.codingtemple.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEVHcEwAAAAAAAAAAABIa1dIkXVVpYRf1qVUxpsXIRopQTVWtI9RVkWr1Zy26auf5aqGyp5Kd15w3qtUz6NL16kgSzxaaFHZ763H5KiY36Rnd1lzimoNEg5iv5jL7KeJl3P1hRLpAAAAA3RSTlMATNu3u8-LAAAAqklEQVR4AczQVQLDIAwAUEroaKg7zv1vuYy5fi8t-nDGCg4fgxdk8DUKxr8jZ_Aj_gNFWX7Hg6zeERXmsn7Hpu26flAwTlLO87I-4rZrQtOrjMszaq0tut4Mfg2yWld8wGaPiQohBEB43dPu0UKOD7jt0VGBiB_Q71ojqL4fTjjjE0Ki07Z0WtqzfD0taaSr9GN-heUVATe73d5K-eMGLLLxJk28iRpvdgAAliIQR0GMbbgAAAAASUVORK5CYII.png",
+      "snippet": "Free, self-paced software engineering course: learn Python, JavaScript, React and REST APIs by building real projects. Free lifetime access, start anytime.",
+      "snippet_highlighted_words": [
+        "Free, self-paced software engineering course"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Free, self-paced software engineering course: learn Python, JavaScript, React and REST APIs by building real projects. Free lifetime access, start anytime.",
+          "source_info_link": "https://www.codingtemple.com/free-courses/software-engineering/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEVHcEwAAAAAAAAAAABIa1dIkXVVpYRf1qVUxpsXIRopQTVWtI9RVkWr1Zy26auf5aqGyp5Kd15w3qtUz6NL16kgSzxaaFHZ763H5KiY36Rnd1lzimoNEg5iv5jL7KeJl3P1hRLpAAAAA3RSTlMATNu3u8-LAAAAqklEQVR4AczQVQLDIAwAUEroaKg7zv1vuYy5fi8t-nDGCg4fgxdk8DUKxr8jZ_Aj_gNFWX7Hg6zeERXmsn7Hpu26flAwTlLO87I-4rZrQtOrjMszaq0tut4Mfg2yWld8wGaPiQohBEB43dPu0UKOD7jt0VGBiB_Q71ojqL4fTjjjE0Ki07Z0WtqzfD0taaSr9GN-heUVATe73d5K-eMGLLLxJk28iRpvdgAAliIQR0GMbbgAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=Cj9odHRwczovL3d3dy5jb2Rpbmd0ZW1wbGUuY29tL2ZyZWUtY291cnNlcy9zb2Z0d2FyZS1lbmdpbmVlcmluZy8SBBoCCAAahAYSAggAGgAiACoAMgYIAhICaW46AEIECAIQI0oAWgByAHoAgkDeBQgAEAAYACAAKl8KCHNvZnR3YXJlFdfyiUAaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVlbmdpbmVlcmluZxoNaXY7ZDtzb2Z0d2FyZRoNaXY7ZDtjb21wdXRlcip1CgtlbmdpbmVlcmluZxWV75BAGghlbmdpbmVlchoh4KSH4KSC4KSc4KWA4KSo4KS_4KSv4KSw4KS_4KSC4KSXGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGhBpdjtkO2VuZ2luZWVyaW5nGg1pdjtkO2VuZ2luZWVyKlUKBGZ1bGwV7esRPxoGZW50aXJlGgV3aG9sZRoJ4KSr4KWB4KSyGgpmdWxsY291cnNlGglpdjtkO2Z1bGwaC2l2O2Q7ZW50aXJlGgppdjtkO3dob2xlKoUBCgZjb3Vyc2UVqcJzQBoHY2xhc3NlcxoHY291cnNlcxoIc3ViamVjdHMaCHR1dG9yaWFsGg_gpJXgpYvgpLDgpY3gpLgaCmZ1bGxjb3Vyc2UaC2l2O2Q7Y291cnNlGgppdjtkO2NsYXNzGgxpdjtkO2NsYXNzZXMaDGl2O2Q7Y291cnNlczI_aHR0cHM6Ly93d3cuY29kaW5ndGVtcGxlLmNvbS9mcmVlLWNvdXJzZXMvc29mdHdhcmUtZW5naW5lZXJpbmcvOjdGcmVlIDxiPlNvZnR3YXJlIEVuZ2luZWVyaW5nIENvdXJzZTwvYj4gfCBDb2RpbmcgVGVtcGxlQqIBPGI-RnJlZSwgc2VsZi1wYWNlZCBzb2Z0d2FyZSBlbmdpbmVlcmluZyBjb3Vyc2U8L2I-OiBsZWFybiBQeXRob24sIEphdmFTY3JpcHQsIFJlYWN0IGFuZCBSRVNUIEFQSXMgYnkgYnVpbGRpbmcgcmVhbCBwcm9qZWN0cy4gRnJlZSBsaWZldGltZSBhY2Nlc3MsIHN0YXJ0IGFueXRpbWUuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=Cj9odHRwczovL3d3dy5jb2Rpbmd0ZW1wbGUuY29tL2ZyZWUtY291cnNlcy9zb2Z0d2FyZS1lbmdpbmVlcmluZy8SBBoCCAAahAYSAggAGgAiACoAMgYIAhICaW46AEIECAIQI0oAWgByAHoAgkDeBQgAEAAYACAAKl8KCHNvZnR3YXJlFdfyiUAaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVlbmdpbmVlcmluZxoNaXY7ZDtzb2Z0d2FyZRoNaXY7ZDtjb21wdXRlcip1CgtlbmdpbmVlcmluZxWV75BAGghlbmdpbmVlchoh4KSH4KSC4KSc4KWA4KSo4KS_4KSv4KSw4KS_4KSC4KSXGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGhBpdjtkO2VuZ2luZWVyaW5nGg1pdjtkO2VuZ2luZWVyKlUKBGZ1bGwV7esRPxoGZW50aXJlGgV3aG9sZRoJ4KSr4KWB4KSyGgpmdWxsY291cnNlGglpdjtkO2Z1bGwaC2l2O2Q7ZW50aXJlGgppdjtkO3dob2xlKoUBCgZjb3Vyc2UVqcJzQBoHY2xhc3NlcxoHY291cnNlcxoIc3ViamVjdHMaCHR1dG9yaWFsGg_gpJXgpYvgpLDgpY3gpLgaCmZ1bGxjb3Vyc2UaC2l2O2Q7Y291cnNlGgppdjtkO2NsYXNzGgxpdjtkO2NsYXNzZXMaDGl2O2Q7Y291cnNlczI_aHR0cHM6Ly93d3cuY29kaW5ndGVtcGxlLmNvbS9mcmVlLWNvdXJzZXMvc29mdHdhcmUtZW5naW5lZXJpbmcvOjdGcmVlIDxiPlNvZnR3YXJlIEVuZ2luZWVyaW5nIENvdXJzZTwvYj4gfCBDb2RpbmcgVGVtcGxlQqIBPGI-RnJlZSwgc2VsZi1wYWNlZCBzb2Z0d2FyZSBlbmdpbmVlcmluZyBjb3Vyc2U8L2I-OiBsZWFybiBQeXRob24sIEphdmFTY3JpcHQsIFJlYWN0IGFuZCBSRVNUIEFQSXMgYnkgYnVpbGRpbmcgcmVhbCBwcm9qZWN0cy4gRnJlZSBsaWZldGltZSBhY2Nlc3MsIHN0YXJ0IGFueXRpbWUuIgIQAUgAWABoAA",
+      "source": "Coding Temple"
+    },
+    {
+      "position": 7,
+      "title": "Software Engineering Full Course",
+      "link": "https://www.youtube.com/playlist?list=PL_pbwdIyffslgxMVyXhnHiSn_EWTvx1G-",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.youtube.com/playlist?list=PL_pbwdIyffslgxMVyXhnHiSn_EWTvx1G-&usg=AOvVaw0Qh1MkTy8ScrtTtuIx_iGT",
+      "displayed_link": "https://www.youtube.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png",
+      "snippet": "This is a dedicated playlist for all lectures of the Software Engineering course that is given in a full semester education. ...more",
+      "snippet_highlighted_words": [
+        "Software Engineering course",
+        "full"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This is a dedicated playlist for all lectures of the Software Engineering course that is given in a full semester education. ...",
+          "source_info_link": "https://www.youtube.com/playlist?list=PL_pbwdIyffslgxMVyXhnHiSn_EWTvx1G-",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CkhodHRwczovL3d3dy55b3V0dWJlLmNvbS9wbGF5bGlzdD9saXN0PVBMX3Bid2RJeWZmc2xneE1WeVhobkhpU25fRVdUdngxRy0SBBoCCAAa9wUSAggAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkDRBQgAEAAYACAAKl8KCHNvZnR3YXJlFTKi9EAaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVlbmdpbmVlcmluZxoNaXY7ZDtzb2Z0d2FyZRoNaXY7ZDtjb21wdXRlcip1CgtlbmdpbmVlcmluZxUIj-9AGghlbmdpbmVlchoh4KSH4KSC4KSc4KWA4KSo4KS_4KSv4KSw4KS_4KSC4KSXGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGhBpdjtkO2VuZ2luZWVyaW5nGg1pdjtkO2VuZ2luZWVyKlUKBGZ1bGwViBq9QBoGZW50aXJlGgV3aG9sZRoJ4KSr4KWB4KSyGgpmdWxsY291cnNlGglpdjtkO2Z1bGwaC2l2O2Q7ZW50aXJlGgppdjtkO3dob2xlKoUBCgZjb3Vyc2UVisPCQBoHY2xhc3NlcxoHY291cnNlcxoIc3ViamVjdHMaCHR1dG9yaWFsGg_gpJXgpYvgpLDgpY3gpLgaCmZ1bGxjb3Vyc2UaC2l2O2Q7Y291cnNlGgppdjtkO2NsYXNzGgxpdjtkO2NsYXNzZXMaDGl2O2Q7Y291cnNlczJIaHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTF9wYndkSXlmZnNsZ3hNVnlYaG5IaVNuX0VXVHZ4MUctOjE8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZyBGdWxsIENvdXJzZTwvYj4gLSBZb3VUdWJlQpIBVGhpcyBpcyBhIGRlZGljYXRlZCBwbGF5bGlzdCBmb3IgYWxsIGxlY3R1cmVzIG9mIHRoZSA8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZyBjb3Vyc2U8L2I-IHRoYXQgaXMgZ2l2ZW4gaW4gYSA8Yj5mdWxsPC9iPiBzZW1lc3RlciBlZHVjYXRpb24uIC4uLm1vcmUiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CkhodHRwczovL3d3dy55b3V0dWJlLmNvbS9wbGF5bGlzdD9saXN0PVBMX3Bid2RJeWZmc2xneE1WeVhobkhpU25fRVdUdngxRy0SBBoCCAAa9wUSAggAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkDRBQgAEAAYACAAKl8KCHNvZnR3YXJlFTKi9EAaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVlbmdpbmVlcmluZxoNaXY7ZDtzb2Z0d2FyZRoNaXY7ZDtjb21wdXRlcip1CgtlbmdpbmVlcmluZxUIj-9AGghlbmdpbmVlchoh4KSH4KSC4KSc4KWA4KSo4KS_4KSv4KSw4KS_4KSC4KSXGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGhBpdjtkO2VuZ2luZWVyaW5nGg1pdjtkO2VuZ2luZWVyKlUKBGZ1bGwViBq9QBoGZW50aXJlGgV3aG9sZRoJ4KSr4KWB4KSyGgpmdWxsY291cnNlGglpdjtkO2Z1bGwaC2l2O2Q7ZW50aXJlGgppdjtkO3dob2xlKoUBCgZjb3Vyc2UVisPCQBoHY2xhc3NlcxoHY291cnNlcxoIc3ViamVjdHMaCHR1dG9yaWFsGg_gpJXgpYvgpLDgpY3gpLgaCmZ1bGxjb3Vyc2UaC2l2O2Q7Y291cnNlGgppdjtkO2NsYXNzGgxpdjtkO2NsYXNzZXMaDGl2O2Q7Y291cnNlczJIaHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTF9wYndkSXlmZnNsZ3hNVnlYaG5IaVNuX0VXVHZ4MUctOjE8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZyBGdWxsIENvdXJzZTwvYj4gLSBZb3VUdWJlQpIBVGhpcyBpcyBhIGRlZGljYXRlZCBwbGF5bGlzdCBmb3IgYWxsIGxlY3R1cmVzIG9mIHRoZSA8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZyBjb3Vyc2U8L2I-IHRoYXQgaXMgZ2l2ZW4gaW4gYSA8Yj5mdWxsPC9iPiBzZW1lc3RlciBlZHVjYXRpb24uIC4uLm1vcmUiAhABSABYAGgA",
+      "source": "YouTube"
+    },
+    {
+      "position": 8,
+      "title": "3900+ Software Engineering Online Courses for 2026",
+      "link": "https://www.classcentral.com/subject/software-engineering",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.classcentral.com/subject/software-engineering&usg=AOvVaw3K6due2XfE6Xu4kD9YLk7q",
+      "displayed_link": "https://www.classcentral.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEUHITwFIDsADjEABi58g42IjpgAGzgAACnFyMz____l5-kAACYAACPy8_RUXmxhaXbe4OMAAB0AFjW6vsMAACsADDCssLYAABikqbCPlJ1pcX2YnaWfpKvR09YAAAIvPlIhM0ooN00AAC1GUWEUKUIQNXBEAAAArklEQVR4Ac2RhQHDIBAA_wtF4u6e7L9i3Fkgh3M48E3w9wJvjtD_E3ZZLuQLTT-lYWqWfcMSkuMlHde7YfhPqQMGuk7mzAgheEvkvpRRPGcJUWSYyiTNclnkmadIXsqKuI5ZEQ8UOXfUjAjZAKIiWT1fT7Rz5neKBI9RCh78KaAqlwdGRnRd3dNgC16f57nl8ZdkzcJQLHsC3uV8jRfm9fA4JNGTmt0_tHtAGHySCSXgEj7vZ_K-AAAAAElFTkSuQmCC.png",
+      "snippet": "Software Engineering topics · Software Architecture · Clean Code & Code Quality · Open Source · Performance Tuning · Debugging · Design Patterns · Software Development ...",
+      "snippet_highlighted_words": [
+        "Software Engineering topics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Software Engineering topics · Software Architecture · Clean Code & Code Quality · Open Source · Performance Tuning · Debugging · Design Patterns · Software Development ...",
+          "source_info_link": "https://www.classcentral.com/subject/software-engineering",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEUHITwFIDsADjEABi58g42IjpgAGzgAACnFyMz____l5-kAACYAACPy8_RUXmxhaXbe4OMAAB0AFjW6vsMAACsADDCssLYAABikqbCPlJ1pcX2YnaWfpKvR09YAAAIvPlIhM0ooN00AAC1GUWEUKUIQNXBEAAAArklEQVR4Ac2RhQHDIBAA_wtF4u6e7L9i3Fkgh3M48E3w9wJvjtD_E3ZZLuQLTT-lYWqWfcMSkuMlHde7YfhPqQMGuk7mzAgheEvkvpRRPGcJUWSYyiTNclnkmadIXsqKuI5ZEQ8UOXfUjAjZAKIiWT1fT7Rz5neKBI9RCh78KaAqlwdGRnRd3dNgC16f57nl8ZdkzcJQLHsC3uV8jRfm9fA4JNGTmt0_tHtAGHySCSXgEj7vZ_K-AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL3d3dy5jbGFzc2NlbnRyYWwuY29tL3N1YmplY3Qvc29mdHdhcmUtZW5naW5lZXJpbmcSBBoCCAAa0QYSAggAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkCrBggAEAAYACAAKl8KCHNvZnR3YXJlFfP7s0AaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVlbmdpbmVlcmluZxoNaXY7ZDtzb2Z0d2FyZRoNaXY7ZDtjb21wdXRlcip1CgtlbmdpbmVlcmluZxXwKqlAGghlbmdpbmVlchoh4KSH4KSC4KSc4KWA4KSo4KS_4KSv4KSw4KS_4KSC4KSXGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGhBpdjtkO2VuZ2luZWVyaW5nGg1pdjtkO2VuZ2luZWVyKlUKBGZ1bGwVlkBcPxoGZW50aXJlGgV3aG9sZRoJ4KSr4KWB4KSyGgpmdWxsY291cnNlGglpdjtkO2Z1bGwaC2l2O2Q7ZW50aXJlGgppdjtkO3dob2xlKoUBCgZjb3Vyc2UV9cFnPxoHY2xhc3NlcxoHY291cnNlcxoIc3ViamVjdHMaCHR1dG9yaWFsGg_gpJXgpYvgpLDgpY3gpLgaCmZ1bGxjb3Vyc2UaC2l2O2Q7Y291cnNlGgppdjtkO2NsYXNzGgxpdjtkO2NsYXNzZXMaDGl2O2Q7Y291cnNlczI5aHR0cHM6Ly93d3cuY2xhc3NjZW50cmFsLmNvbS9zdWJqZWN0L3NvZnR3YXJlLWVuZ2luZWVyaW5nOkAzOTAwKyA8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZzwvYj4gT25saW5lIDxiPkNvdXJzZXM8L2I-IGZvciAyMDI2QuwBPGI-U29mdHdhcmUgRW5naW5lZXJpbmcgdG9waWNzPC9iPiAmbWlkZG90OyBTb2Z0d2FyZSBBcmNoaXRlY3R1cmUgJm1pZGRvdDsgQ2xlYW4gQ29kZSAmYW1wOyBDb2RlIFF1YWxpdHkgJm1pZGRvdDsgT3BlbiBTb3VyY2UgJm1pZGRvdDsgUGVyZm9ybWFuY2UgVHVuaW5nICZtaWRkb3Q7IERlYnVnZ2luZyAmbWlkZG90OyBEZXNpZ24gUGF0dGVybnMgJm1pZGRvdDsgU29mdHdhcmUgRGV2ZWxvcG1lbnQmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CjlodHRwczovL3d3dy5jbGFzc2NlbnRyYWwuY29tL3N1YmplY3Qvc29mdHdhcmUtZW5naW5lZXJpbmcSBBoCCAAa0QYSAggAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkCrBggAEAAYACAAKl8KCHNvZnR3YXJlFfP7s0AaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVlbmdpbmVlcmluZxoNaXY7ZDtzb2Z0d2FyZRoNaXY7ZDtjb21wdXRlcip1CgtlbmdpbmVlcmluZxXwKqlAGghlbmdpbmVlchoh4KSH4KSC4KSc4KWA4KSo4KS_4KSv4KSw4KS_4KSC4KSXGhNzb2Z0d2FyZWVuZ2luZWVyaW5nGhBpdjtkO2VuZ2luZWVyaW5nGg1pdjtkO2VuZ2luZWVyKlUKBGZ1bGwVlkBcPxoGZW50aXJlGgV3aG9sZRoJ4KSr4KWB4KSyGgpmdWxsY291cnNlGglpdjtkO2Z1bGwaC2l2O2Q7ZW50aXJlGgppdjtkO3dob2xlKoUBCgZjb3Vyc2UV9cFnPxoHY2xhc3NlcxoHY291cnNlcxoIc3ViamVjdHMaCHR1dG9yaWFsGg_gpJXgpYvgpLDgpY3gpLgaCmZ1bGxjb3Vyc2UaC2l2O2Q7Y291cnNlGgppdjtkO2NsYXNzGgxpdjtkO2NsYXNzZXMaDGl2O2Q7Y291cnNlczI5aHR0cHM6Ly93d3cuY2xhc3NjZW50cmFsLmNvbS9zdWJqZWN0L3NvZnR3YXJlLWVuZ2luZWVyaW5nOkAzOTAwKyA8Yj5Tb2Z0d2FyZSBFbmdpbmVlcmluZzwvYj4gT25saW5lIDxiPkNvdXJzZXM8L2I-IGZvciAyMDI2QuwBPGI-U29mdHdhcmUgRW5naW5lZXJpbmcgdG9waWNzPC9iPiAmbWlkZG90OyBTb2Z0d2FyZSBBcmNoaXRlY3R1cmUgJm1pZGRvdDsgQ2xlYW4gQ29kZSAmYW1wOyBDb2RlIFF1YWxpdHkgJm1pZGRvdDsgT3BlbiBTb3VyY2UgJm1pZGRvdDsgUGVyZm9ybWFuY2UgVHVuaW5nICZtaWRkb3Q7IERlYnVnZ2luZyAmbWlkZG90OyBEZXNpZ24gUGF0dGVybnMgJm1pZGRvdDsgU29mdHdhcmUgRGV2ZWxvcG1lbnQmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Class Central"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Software engineering courses after 12th",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&q=Software+engineering+courses+after+12th&sa=X&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+engineering+courses+after+12th"
+    },
+    {
+      "block_position": 1,
+      "query": "Free software engineering courses Harvard",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&q=Free+software+engineering+courses+Harvard&sa=X&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Free+software+engineering+courses+Harvard"
+    },
+    {
+      "block_position": 1,
+      "query": "Software Engineering handwritten notes PDF",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&q=Software+Engineering+handwritten+notes+PDF&sa=X&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+handwritten+notes+PDF"
+    },
+    {
+      "block_position": 1,
+      "query": "How to learn software engineering for free",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&q=How+to+learn+software+engineering+for+free&sa=X&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=How+to+learn+software+engineering+for+free"
+    },
+    {
+      "block_position": 1,
+      "query": "Software engineering salary",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&q=Software+engineering+salary&sa=X&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+engineering+salary"
+    },
+    {
+      "block_position": 1,
+      "query": "Importance of software engineering",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&q=Importance+of+software+engineering&sa=X&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Importance+of+software+engineering"
+    },
+    {
+      "block_position": 1,
+      "query": "Software Engineering notes PDF",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&q=Software+Engineering+notes+PDF&sa=X&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+notes+PDF"
+    },
+    {
+      "block_position": 1,
+      "query": "Introduction to software engineering notes",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&q=Introduction+to+software+engineering+notes&sa=X&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Introduction+to+software+engineering+notes"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&ei=Ff0Xa-fKA_uaptQPsfaDuQU&start=10&sa=N&sstk=AYl2yk_EJF89uhNjKxBIk3ORoV8PF5xH0sCfO-d1EyhdxKbUTEKl3wN42WlYQhJs6BFVDhrE-2VitWpdJ58j-Y6gb7R-cNw5dWI2WA&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ8NMDegQIURAW",
+    "other_pages": {
+      "2": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&ei=Ff0Xa-fKA_uaptQPsfaDuQU&start=10&sa=N&sstk=AYl2yk_EJF89uhNjKxBIk3ORoV8PF5xH0sCfO-d1EyhdxKbUTEKl3wN42WlYQhJs6BFVDhrE-2VitWpdJ58j-Y6gb7R-cNw5dWI2WA&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ8tMDegQIURAE",
+      "3": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&ei=Ff0Xa-fKA_uaptQPsfaDuQU&start=20&sa=N&sstk=AYl2yk_EJF89uhNjKxBIk3ORoV8PF5xH0sCfO-d1EyhdxKbUTEKl3wN42WlYQhJs6BFVDhrE-2VitWpdJ58j-Y6gb7R-cNw5dWI2WA&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ8tMDegQIURAG",
+      "4": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&ei=Ff0Xa-fKA_uaptQPsfaDuQU&start=30&sa=N&sstk=AYl2yk_EJF89uhNjKxBIk3ORoV8PF5xH0sCfO-d1EyhdxKbUTEKl3wN42WlYQhJs6BFVDhrE-2VitWpdJ58j-Y6gb7R-cNw5dWI2WA&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ8tMDegQIURAI",
+      "5": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&ei=Ff0Xa-fKA_uaptQPsfaDuQU&start=40&sa=N&sstk=AYl2yk_EJF89uhNjKxBIk3ORoV8PF5xH0sCfO-d1EyhdxKbUTEKl3wN42WlYQhJs6BFVDhrE-2VitWpdJ58j-Y6gb7R-cNw5dWI2WA&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ8tMDegQIURAK",
+      "6": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&ei=Ff0Xa-fKA_uaptQPsfaDuQU&start=50&sa=N&sstk=AYl2yk_EJF89uhNjKxBIk3ORoV8PF5xH0sCfO-d1EyhdxKbUTEKl3wN42WlYQhJs6BFVDhrE-2VitWpdJ58j-Y6gb7R-cNw5dWI2WA&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ8tMDegQIURAM",
+      "7": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&ei=Ff0Xa-fKA_uaptQPsfaDuQU&start=60&sa=N&sstk=AYl2yk_EJF89uhNjKxBIk3ORoV8PF5xH0sCfO-d1EyhdxKbUTEKl3wN42WlYQhJs6BFVDhrE-2VitWpdJ58j-Y6gb7R-cNw5dWI2WA&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ8tMDegQIURAO",
+      "8": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&ei=Ff0Xa-fKA_uaptQPsfaDuQU&start=70&sa=N&sstk=AYl2yk_EJF89uhNjKxBIk3ORoV8PF5xH0sCfO-d1EyhdxKbUTEKl3wN42WlYQhJs6BFVDhrE-2VitWpdJ58j-Y6gb7R-cNw5dWI2WA&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ8tMDegQIURAQ",
+      "9": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&ei=Ff0Xa-fKA_uaptQPsfaDuQU&start=80&sa=N&sstk=AYl2yk_EJF89uhNjKxBIk3ORoV8PF5xH0sCfO-d1EyhdxKbUTEKl3wN42WlYQhJs6BFVDhrE-2VitWpdJ58j-Y6gb7R-cNw5dWI2WA&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ8tMDegQIURAS",
+      "10": "https://www.google.co.in/search?q=Software+Engineering+Full+Course&sca_esv=c3ed7481a01652db&hl=hi&gl=in&sxsrf=AKL5yDhUyIZgvNJsh9OX8TQqTOV_PSMTug:1796734229068&ei=Ff0Xa-fKA_uaptQPsfaDuQU&start=90&sa=N&sstk=AYl2yk_EJF89uhNjKxBIk3ORoV8PF5xH0sCfO-d1EyhdxKbUTEKl3wN42WlYQhJs6BFVDhrE-2VitWpdJ58j-Y6gb7R-cNw5dWI2WA&ved=2ahUKEwinqerL7MOYAxV7jYkEHTH7IFcQ8tMDegQIURAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Engineering+Full+Course&start=90"
+    }
+  }
+}

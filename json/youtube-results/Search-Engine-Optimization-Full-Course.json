@@ -1,0 +1,1771 @@
+{
+  "search_metadata": {
+    "id": "6b17fbd22c2f134cd6201443",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Fp04QPmkhm0sQ84AEpzs_Z310xKk4aavA7eCKWIapP8/6b17fbd22c2f134cd6201443.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Fp04QPmkhm0sQ84AEpzs_Z310xKk4aavA7eCKWIapP8/6b17fbd22c2f134cd6201443.md",
+    "created_at": "2026-12-08 12:45:06 UTC",
+    "processed_at": "2026-12-08 12:45:06 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Search+Engine+Optimization+Full+Course",
+    "raw_html_file": "https://serpapi.com/searches/Fp04QPmkhm0sQ84AEpzs_Z310xKk4aavA7eCKWIapP8/6b17fbd22c2f134cd6201443.html",
+    "total_time_taken": 1.31
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Search Engine Optimization Full Course"
+  },
+  "search_information": {
+    "total_results": 2781898,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cl75-0vsXa_iIL_uC7L4Pg5uMuAPQyae6iwGQmufQ2xawkB8QASAAYMmGxYvEpPwPggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSyAk_QNeY2rJHcOL09HSmeGaL_KO1NhzATJnqoEt5q0flu4cQt3yE0bCo2gePwNCncnPTztumxmMPGTo67ccs7YtH3SAL7Hu1Cwk7zYnQTVzZEHGvm5cvo74LEncA7Mz8fZpB3UHNsHjqJjLLzcjjsObcWHDnd9clLR9madx0CUSvNS3StBK5LtGXFySmsGGg-gAh20OdEaLSqDvF0ABNaadth3jzj9HFv-ef2PuzZRRt5D_fa6qKMkrZaFwbegxFTLROdN9u1I3og6VmZthYIpLjTGXNMsDBd4Yj8sxFo2ohDrngnPxM9-JToHGCvnShQ8EFfEMju_6jSyfuguQoceNYCOyAeE6NynuPpDbjy-GoG-8IWH5uDjzwv3ItYEnVbFYfA48KLnGSeb9augODFg73iyogFqOz_tFuSBQcIE3iWj-spoAZugAfm-vEpkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWLCRk7Lrw5gDYAGaCWBodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXmxCc5l6XC2Ab1LyAkAyAmKApgLAboLPggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMJdmlhdGx6YWFh0AsS0gwCEAGaDQESqg0CVVPIDQHSDbsCaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215P3V0bV9jYW1wYWlnbj1HLURlbWFuZF9HZW4tQU1FUi1OQS1TZWFyY2gtRU4tUmV0YXJnZXRpbmctU0xHX01RTC1YJnV0bV9jb250ZW50PVF1aWNrLVF1ZXN0aW9uLVZpZXdlcnMmdXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1jcGMmZGV2aWNlPWMmdXRtX3Rlcm09JnV0bV9pZD03MDFWdjAwMDAwaDlaWXNJQU0mZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NTM4NzczMDMyuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF9uUmeUFwPkMuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI-LmTsuvDmAMVewHbAR2DDQM3EAEYASAAEgJoYfD_BwE&num=1&cid=CAASqwHkaJeAtsjSEL7ru-9NNJ5sHWsfXeAsbU43Qwi0LnL0ZdDw3w1HzpWfmMqsjo8RaXl_GKaVfURZjYh-aDxLVOxuemWyQbXMRu0rmEvkK8thqHe6tM5s4vYPS2fXgQXvQtmzJ3RLe82vR0LKrbF4poHN7I6NUAjjLsl1hBZlmGrTAUps08B5zUU0VexlT0Kwh4FEm5dBF8WclOug1mrDYcoEm6m6MS5IKO1bS7U&sig=AOD64_3A-pw9EZ1NPTEfJsHnrqv-yiri4Q&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/aBvvD_lMuR0r9dJQrsRYrCrFTr5fJ8Nkf2Ha5eg7VS9rwebxDlGXfXYiSwgh3FJoaEtZI76gZVthxNt8PSQ4i01R-bbmZrbNCFUxpwrIY2s5zhGL7U-7APekHzPIyHE6_Q"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/aBvvD_lMuR0r9dJQrsRYrCrFTr5fJ8Nkf2Ha5eg7VS9rwebxDlGXfXYiSwgh3FJoaEtZI76gZVthxNt8PSQ4i01R-bbmZrbNCFUxpwrIY2s5zhGL7U-7APekHzPIyHE6_Q"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Drive Revenue With SEO For Your B2B/SaaS As Fast As 90 Days",
+      "link": "https://www.youtube.com/watch?v=NbU9B-rHKOs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=NbU9B-rHKOs",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CssXe0vsXa_iIL_uC7L4Pg5uMuAOluYv6igG2nM_OlxawkB8QAiAAYMmGxYvEpPwPggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAbHn7Pk-qQJcXQrysMu1PqgDBMgDCqoEyQJP0DXmNqyR3Di9PR0pnhmi_yjtTYcwEyZ6qBLeatH5buHELd8hNGwqNoHj8DQp3Jz087bpsZjDxk6Ou3HLO2LR90gC-x7tQsJO82J0E1c2RBxr5uXL6O-CxJ3AOzM_H2aQd1BzbB46iYyy83I47Dm3Fhw53fXJS0fZmncdAlErzUt0rQSuS7RlxckprBhoPoAIdtDnRGi0qg7xdAATWmnbYd484_Rxb_nn9j7s2UUbeQ_32uqijJK2WhcG3oMRUy0TnTfbtSN6IOlZmbYWCKS40xlzTLAwXeGI_LMRaNqIQ654Jz8TPfiU6Bxgr50oUPBBX2Oq7v-o0smhhsAXAXjWC3g33MdmaG3Vreto-GDgLW-HwHANoo9kNofISjqz1etX__utqPx-nmVqpKz4L0hY5El_MmixgVdRVtKqiEYRja1_YVLB2SB83IgFkf3duVaSBQgIE3ifzPzrGaAGoQGAB7GfvdkZkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAtOYlU5Qi1ySEtPc6gIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWLCRk7Lrw5gDYAGaCRtodHRwczovL3d3dy5icmVha2luZ2IyYi5jb22xCdaSPE30boOyyAkXyAmPAcgJwgGYCwG6Cz4IAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDCXZpYXRsemFhYdALEtIMAhABmg0BEqoNAlVTyA0B0g1DaHR0cHM6Ly93d3cuYnJlYWtpbmdiMmIuY29tP2dhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzIwNjUyNjYwObgT____________AYgUA7AUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRcXHk_h8bAUV7oXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI-LmTsuvDmAMVewHbAR2DDQM3EAEYAiAAEgIYEvD_BwE&num=2&cid=CAASqwHkaJeAtsjSEL7ru-9NNJ5sHWsfXeAsbU43Qwi0LnL0ZdDw3w1HzpWfmMqsjo8RaXl_GKaVfURZjYh-aDxLVOxuemWyQbXMRu0rmEvkK8thqHe6tM5s4vYPS2fXgQXvQtmzJ3RLe82vR0LKrbF4poHN7I6NUAjjLsl1hBZlmGrTAUps08B5zUU0VexlT0Kwh4FEm5dBF8WclOug1mrDYcoEm6m6MS5IKO1bS7U&ad_cpn=%5BCPN%5D&sig=AOD64_1b-GEVi5nwwFX4K6hqise92exRwA&ctype=110&video_id=NbU9B-rHKOs&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Breaking B2B",
+        "thumbnail": "https://yt3.ggpht.com/proxy/jo6fnkZNBo9q1QgGkpbFWplkHDl6xNAe7T5Ipoiwlmb0KYjZjYBKTyKduP8NrG0gyhQjgy-qc0C0Vxwc1gcCA247xSGPUiqDqSZr7yR-9wtwgzimahF9Ox5NIkNZmHuAmN992mgAteySGw=w48-h48-nd"
+      },
+      "description": "90-day SEO system designed for B2B SaaS brands that need leads, not just traffic.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/NbU9B-rHKOs/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAXIK8c6Or7HMu_g39bT3g5_4DFvw"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Power Your Whole Business",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CIFEi0vsXa_iIL_uC7L4Pg5uMuAPCo73WigGE6ci4kxawkB8QAyAAYMmGxYvEpPwPggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAbDz1O4DqAMEyAMKqgS1Ak_QnHPylYh3AT6WTNLpGr7oCetEtDUYJGymev5-jPpy9uUr1hIxZyU1lfnwLg3VkPD6_M2txcDaWa-9ePoKTLn1d1_8Bu92y3T_S14kPSF5RW7m5eL_-KzDncI6fTUfEodsUHxzaiKNw67xfz7_D-VYOnyS6ctGQcqFcQorBnegSWipBa5Ns3nFzymsGPQPv80AqL5KcO-nFOZlWxJQKmIP-JGVyChh4bz7JPvIHhpzTLvH4v6Lm7FcRAHI3RBVJD6PKuG2LyIB9QW4sB9Rgr6fNXNO8hFIvq7hrgJkx5tNtDoOJFQXprvrQlGzjdohlFlfswUs8W0Yw-xXiBmPXtJ0snGmf7utXUVNN_AoamK--QPUFYxkIt6VvpiHhE9RkY7u-z89f2UhpmidrPgvT1iBUxkdQ4gF08j1yVmSBQcIE3i6kaEQoAakAYAHuIyrEZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiwkZOy68OYA2ABmgkvaHR0cHM6Ly93d3cuYWN1bWF0aWNhLmNvbS9jbG91ZC1lcnAtZGVtby12aWRlby-xCcT370Qv9ZIEyAkAmAsBugs-CAMQBRgWIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAga6Awl2aWF0bHphYWHQCxKiDD1iGgoYY29tLmFjdW1hdGljYS5pb3MuY2xpZW50ahoKGGNvbS5hY3VtYXRpY2EuYW5kcm9pZGFwcHgAiAEA0gwCEAGaDQESqg0CVVPIDQHSDZsDaHR0cHM6Ly93d3cuYWN1bWF0aWNhLmNvbS9jbG91ZC1lcnAtZGVtby12aWRlby8_Y2FtcGFpZ25pZD0yNDA0NTc2OTg4NyZhZGdyb3VwaWQ9JmFkaWQ9JnV0bV9kZXZpY2U9YyZ1dG1fdGVybT0mdXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1jcGMmdXRtX2NhbXBhaWduPWdvb2dsZS11cy1wbWF4LXVzX3NnX2Jkcm9wZW5wcm9wX3BtYXhfZ2VuZXJhbF9vcHB0eV9zaWduYWxfMDcyMDI2JnV0bV9jb250ZW50PSZ1dG1faWQ9MjQwNDU3Njk4ODcmaHNhX2FjYz03MzgxMzM2MjI1JmhzYV9jYW09MjQwNDU3Njk4ODcmaHNhX2dycD0maHNhX2FkPSZoc2Ffc3JjPXgmaHNhX3RndD0maHNhX2t3PSZoc2FfbXQ9JmhzYV9uZXQ9YWR3b3JkcyZoc2FfdmVyPTMmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0MDQ1NzczOTA3sA7blpSKGbgT____________AbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRc6tcn-sK97UroXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI-LmTsuvDmAMVewHbAR2DDQM3EAEYAyAAEgJfGvD_BwE&num=3&cid=CAASqwHkaJeAtsjSEL7ru-9NNJ5sHWsfXeAsbU43Qwi0LnL0ZdDw3w1HzpWfmMqsjo8RaXl_GKaVfURZjYh-aDxLVOxuemWyQbXMRu0rmEvkK8thqHe6tM5s4vYPS2fXgQXvQtmzJ3RLe82vR0LKrbF4poHN7I6NUAjjLsl1hBZlmGrTAUps08B5zUU0VexlT0Kwh4FEm5dBF8WclOug1mrDYcoEm6m6MS5IKO1bS7U&sig=AOD64_1pfdqRWvSj5iE2cdI3afEILchHwQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Acumatica",
+        "thumbnail": "https://lh5.googleusercontent.com/proxy/fDUp7enqQc1DE5HOBWmxQPtNi-QfNgVhg2OripPlgiU7PEtYEDw3iIa86MtxRlA2ydRV1A4z01L-G0AdSCN3lNJfTmNWBqml343-jWT6NvXYFH3kaHYXUu1OsvsbW9vsOA"
+      },
+      "description": "Scale without limits. Get the ERP built for growth with unlimited users at no added cost.",
+      "thumbnail": {
+        "static": "https://lh5.googleusercontent.com/proxy/fDUp7enqQc1DE5HOBWmxQPtNi-QfNgVhg2OripPlgiU7PEtYEDw3iIa86MtxRlA2ydRV1A4z01L-G0AdSCN3lNJfTmNWBqml343-jWT6NvXYFH3kaHYXUu1OsvsbW9vsOA"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Outperform Your Competitors",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-otZ0vsXa_iIL_uC7L4Pg5uMuAO2lJCEiwGsuaf9iRawkB8QBCAAYMmGxYvEpPwPggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZjBvuUDqAMEyAMKqgSyAk_QNeY2rJHcOL09HSmeGaL_KO1NhzATJnqoEt5q0flu4cQt3yE0bCo2gePwNCncnPTztumxmMPGTo67ccs7YtH3SAL7Hu1Cwk7zYnQTVzZEHGvm5cvo74LEncA7Mz8fZpB3UHNsHjqJjLLzcjjsObcWHDnd9clLR9madx0CUSvNS3StBK5LtGXFySmsGGg-gAh20OdEaLSqDvF0ABNaadth3jzj9HFv-ef2PuzZRRt5D_fa6qKMkrZaFwbegxFTLROdN9u1I3og6VmZthYIpLjTGXNMsDBd4Yj8sxFo2ohDrngnPxM9-JToHGCvnShQ8EFfJ4nu_6jSyf7Z5xM9eNYcaAcuE6O8MXzpDbjy-GoG-5dQSc2qjxlPwPlfEnVbFYfA4-frgBaZb9augOCQxeu044gFl4-P-lOSBQcIE3iI3MwZoAZugAfQvsEakAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWLCRk7Lrw5gDYAGaCThodHRwczovL2dvLmlnbml0ZXZpc2liaWxpdHkuY29tL2RpZ2l0YWwtbWFya2V0aW5nLWF1ZGl0L7EJq22dCwEfLUjICQDICYoCmAsBugs-CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6Awl2aWF0bHphYWHQCxLSDAIQAZoNARKqDQJVU8gNAdINvAFodHRwczovL2dvLmlnbml0ZXZpc2liaWxpdHkuY29tL2RpZ2l0YWwtbWFya2V0aW5nLWF1ZGl0Lz91dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZ1dG1fY2FtcGFpZ249SVYtREctUmVtYXJrZXRpbmcmdXRtX3Rlcm09Jm5ldD15dGlmJmRldmljZT1jJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMjUzNjI0MzA5NbgT____________AbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRdhWvcXPodR17oXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI-LmTsuvDmAMVewHbAR2DDQM3EAEYBCAAEgIcZ_D_BwE&num=4&cid=CAASqwHkaJeAtsjSEL7ru-9NNJ5sHWsfXeAsbU43Qwi0LnL0ZdDw3w1HzpWfmMqsjo8RaXl_GKaVfURZjYh-aDxLVOxuemWyQbXMRu0rmEvkK8thqHe6tM5s4vYPS2fXgQXvQtmzJ3RLe82vR0LKrbF4poHN7I6NUAjjLsl1hBZlmGrTAUps08B5zUU0VexlT0Kwh4FEm5dBF8WclOug1mrDYcoEm6m6MS5IKO1bS7U&sig=AOD64_2GEoRRCkw3yXdc5417hs0m3-Vgsg&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Ignite Visibility",
+        "thumbnail": "https://lh6.googleusercontent.com/proxy/E_SYNUnkFKnJ1wsUlkE6fH9ah4N8GK9E5SIadCttuEk8oBkE99vnYJ1xoTfeiXaRdT6gIeBj9kprjlY1ORyhJxhvlAczpJmbVgTSQD_SnyvXjY-C5L04_OimEXnibNI5dQ"
+      },
+      "description": "Identify your top 3 marketing opportunities and get a clear plan to drive growth.",
+      "thumbnail": {
+        "static": "https://lh6.googleusercontent.com/proxy/E_SYNUnkFKnJ1wsUlkE6fH9ah4N8GK9E5SIadCttuEk8oBkE99vnYJ1xoTfeiXaRdT6gIeBj9kprjlY1ORyhJxhvlAczpJmbVgTSQD_SnyvXjY-C5L04_OimEXnibNI5dQ"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Create More Powerful and Customizable 360 Courses",
+      "link": "https://www.youtube.com/watch?v=B8wIytzhuVo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=B8wIytzhuVo",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CTEJJ0vsXa_iIL_uC7L4Pg5uMuAO5lZiLf_Dr-aS0FLCQHxAFIABgyYbFi8Sk_A-CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABkKXr0QKoAwTIAwqqBMkCT9A15jaskdw4vT0dKZ4Zov8o7U2HMBMmeqgS3mrR-W7hxC3fITRsKjaB4_A0Kdyc9PO26bGYw8ZOjrtxyzti0fdIAvse7ULCTvNidBNXNkQca-bly-jvgsSdwDszPx9mkHdQc2weOomMsvNyOOw5txYcOd31yUtH2Zp3HQJRK81LdK0Erku0ZcXJKawYaD6ACHbQ50RotKoO8XQAE1pp22HePOP0cW_55_Y-7NlFG3kP99rqooyStloXBt6DEVMtE50327UjeiDpWZm2FgikuNMZc0ywMF3hiPyzEWjaiEOueCc_Ez34lOgcYK-dKFDwQV9Voe7_qNLJ2PDFKgd41horf5nfZmjgsOnqaPhg4C0Ynt1wDaKPOlLXzkA67facM-v7rayqdZJlUqes-C9IWOdfbQR7sYFXUVaPm7sfGo2tf2FSn71wetaIBc71qPdTkgUICBN4jp-0rgGgBqEBgAfY2pSuAZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLQjh3SXl0emh1Vm-oCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiwkZOy68OYA2ABmgkdaHR0cHM6Ly9kZXNpZ253aXRobWlnaHR5LmNvbS-xCYrvgYbiSZjIyAkXyAmPAcgJwgGYCwG6Cz4IAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBroDCXZpYXRsemFhYdALEtIMAhABmg0BEqoNAlVTyA0B0g3SAmh0dHBzOi8vZGVzaWdud2l0aG1pZ2h0eS5jb20vP3V0bV90ZXJtPSZ1dG1fY2FtcGFpZ249RGVtYW5kK0dlbistK1lvdVR1YmUsK0Rpc2NvdmVyLCtHbWFpbCsoUikrLStUUEErODUmdXRtX3NvdXJjZT1hZHdvcmRzJnV0bV9tZWRpdW09cHBjJmhzYV9hY2M9NDgzMTU0MTg3MiZoc2FfY2FtPTIyNTMwMzc0MzUwJmhzYV9ncnA9MTc2MTA3MzIzNTQxJmhzYV9hZD03NTEwMDcxMjg3MjcmaHNhX3NyYz15dGlmJmhzYV90Z3Q9YXVkLTIzMTA5MzEzMTEwNzMmaHNhX2t3PSZoc2FfbXQ9JmhzYV9uZXQ9YWR3b3JkcyZoc2FfdmVyPTMmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIyNTMwMzc0MzUwuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF0aAONuvNBnluhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI-LmTsuvDmAMVewHbAR2DDQM3EAEYBSAAEgItE_D_BwE&num=5&cid=CAASqwHkaJeAtsjSEL7ru-9NNJ5sHWsfXeAsbU43Qwi0LnL0ZdDw3w1HzpWfmMqsjo8RaXl_GKaVfURZjYh-aDxLVOxuemWyQbXMRu0rmEvkK8thqHe6tM5s4vYPS2fXgQXvQtmzJ3RLe82vR0LKrbF4poHN7I6NUAjjLsl1hBZlmGrTAUps08B5zUU0VexlT0Kwh4FEm5dBF8WclOug1mrDYcoEm6m6MS5IKO1bS7U&ad_cpn=%5BCPN%5D&sig=AOD64_2fHoyMteuEyaZpK6Birh74lZVpCA&ctype=110&video_id=B8wIytzhuVo&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Maestro",
+        "thumbnail": "https://yt3.ggpht.com/proxy/iVRYdTbDQ_chVMo6M7Kw1MnVxKt6uZdHiInnbzvEsRRpvt78xyzB5xAF2FNhR-modmAFuf8_SyGu9iF2RYVumcsWTy2i8s4CT0Mb6iMoV0wMeZyOUZU0s6roBacBdCFQcoEOL_VIVHT2=w48-h48-nd"
+      },
+      "description": "Plug and Play Solution to Add 360 Blocks and Increase Customization",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/B8wIytzhuVo/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLChKIPDLHun8GVh9m_son61rwhW6A"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "Complete SEO Course for Beginners: Learn to Rank #1 in Google",
+      "link": "https://www.youtube.com/watch?v=xsVTqzratPs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=xsVTqzratPs",
+      "video_id": "xsVTqzratPs",
+      "channel": {
+        "name": "Ahrefs",
+        "channel_id": "UCWquNQV8Y0_defMKnGKrFOQ",
+        "link": "https://www.youtube.com/@AhrefsCom",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/WGSuLikxFMe3DsJ6z4n1-V0Md5q6RWJDP-QYWjoxHOAzT7Xxv_rGxNzUKimI8Ff_Lc9Q2bTjpQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 4300848,
+      "length": "1:57:03",
+      "description": "Learn how to do search engine optimization in our complete SEO training course for beginners. Subscribe ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/xsVTqzratPs/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBT6rWnQCtD02xOYCfDqoMXnaNI3Q"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_8133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCYa22dVqIP0FEXTmS5f2lt2yNcnQ",
+          "time_start": 0
+        },
+        {
+          "title": "What is SEO and why it is important",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_108933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCO55YmmVm6-Zq89Ta54XClJxcDEQ",
+          "time_start": 85
+        },
+        {
+          "title": "What are keywords",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_490866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCluhEiqvlV6CdEQss-J-suIuS7wA",
+          "time_start": 474
+        },
+        {
+          "title": "How to analyze search intent",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_968766.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCOvPW25YtkV304jF7KvszAp9Zedg",
+          "time_start": 939
+        },
+        {
+          "title": "How to find keyword for your site",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_1219233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBGRr9vJ2j-VdjzPtxZOeEqiw3PNA",
+          "time_start": 1191
+        },
+        {
+          "title": "What is ranking difficulty",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_1877800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCzST5VDu9yAWzVjCH-oTc3enjWuw",
+          "time_start": 1861
+        },
+        {
+          "title": "What is on-page SEO",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_2449800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLA--9YfiDorNbk5gmQ3zVT6m8XTaA",
+          "time_start": 2428
+        },
+        {
+          "title": "How to optimize a page for a target keyword",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_2809133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBzUQjWlUfjEpiT3yP6v_2ABl-24g",
+          "time_start": 2786
+        },
+        {
+          "title": "What is link building and why it is important",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_3595233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDeuGxholWOi3o1zmOPurL0Vy5ozA",
+          "time_start": 3579
+        },
+        {
+          "title": "How to get backlinks for your site",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_3907566.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBBICrC_QfH2cC_lkYorRGTz791Yw",
+          "time_start": 3878
+        },
+        {
+          "title": "What makes a backlink “good”",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_4126033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAUrjLbj6O15qiOEuWLwCcsktmxJQ",
+          "time_start": 4106
+        },
+        {
+          "title": "What are link building tactics for beginners",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_4605133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBAoPYRn6TJz43r_Mq4C5FKIYXc1A",
+          "time_start": 4583
+        },
+        {
+          "title": "How to do blogger outreach for backlinks",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_5479100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCSI-SstNBKzi21xTwypO32bGruXw",
+          "time_start": 5450
+        },
+        {
+          "title": "What is technical SEO and why it’s important",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_6233066.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBRB_6EiHCKNvYnc7l_rpXXE8KzCw",
+          "time_start": 6208
+        },
+        {
+          "title": "What are technical SEO best practices",
+          "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault_6676033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBO5mpomMtjJtU_abyBoDswbS7Jng",
+          "time_start": 6660
+        }
+      ]
+    },
+    {
+      "position_on_page": 3,
+      "title": "The Complete SEO & AI SEO Course for 2026 (Full Beginner’s Guide)",
+      "link": "https://www.youtube.com/watch?v=7DRO4rEIHDk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=7DRO4rEIHDk",
+      "video_id": "7DRO4rEIHDk",
+      "channel": {
+        "name": "Surfer Academy and Matt Kenyon",
+        "thumbnail": "https://yt3.ggpht.com/Bv-ZILjuT_wYllBIiy21S4bHSQqd3twvauDKxTr-AjP7TWSP29FZ2QUErta4PEAVg3hXqyYuxA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7mo ago",
+      "views": 412430,
+      "length": "50:46",
+      "description": "Learn SEO in 2026 and rank on Google + AI search (ChatGPT, AI Overviews, and more). Full step-by-step tutorial + 30-day action ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/7DRO4rEIHDk/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCUyb4rcgQb4BeKsDZjQF-Fa2WCbQ"
+      },
+      "chapters": [
+        {
+          "title": "What is SEO?",
+          "thumbnail": "https://i.ytimg.com/vi/7DRO4rEIHDk/hqdefault_28900.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLASS-e3-P9Su97DQwM_XEfa37dxcA",
+          "time_start": 0
+        },
+        {
+          "title": "Mastering Search Intent",
+          "thumbnail": "https://i.ytimg.com/vi/7DRO4rEIHDk/hqdefault_346233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLARdCqEfgt_ch3V672zgNkz8fSj9g",
+          "time_start": 333
+        },
+        {
+          "title": "Finding the right keywords",
+          "thumbnail": "https://i.ytimg.com/vi/7DRO4rEIHDk/hqdefault_628200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBlI32c6YQ8roRv7AMbMoGfxWI1lg",
+          "time_start": 600
+        },
+        {
+          "title": "Creating content that ranks",
+          "thumbnail": "https://i.ytimg.com/vi/7DRO4rEIHDk/hqdefault_1434800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCq0Ph_DBP8M5vlox81Jtpr94ZFBg",
+          "time_start": 1423
+        },
+        {
+          "title": "On-Page SEO",
+          "thumbnail": "https://i.ytimg.com/vi/7DRO4rEIHDk/hqdefault_1820966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAPRFWHjP84XHF17-oUlhQh763__w",
+          "time_start": 1806
+        },
+        {
+          "title": "Backlinks",
+          "thumbnail": "https://i.ytimg.com/vi/7DRO4rEIHDk/hqdefault_2133933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDMckKammnKMUckvr9LANh4sTVl0A",
+          "time_start": 2124
+        },
+        {
+          "title": "Technical SEO",
+          "thumbnail": "https://i.ytimg.com/vi/7DRO4rEIHDk/hqdefault_2398966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCpz2btu0jni_jYDoIi_SxmQEeLLw",
+          "time_start": 2377
+        },
+        {
+          "title": "AI SEO",
+          "thumbnail": "https://i.ytimg.com/vi/7DRO4rEIHDk/hqdefault_2520166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDQXT6YkU7NSpk47g9dwhmX3ouMyw",
+          "time_start": 2494
+        },
+        {
+          "title": "30-day Plan",
+          "thumbnail": "https://i.ytimg.com/vi/7DRO4rEIHDk/hqdefault_2911733.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDQP98MCpOfBVrEbJ5M1qKgOOZNgA",
+          "time_start": 2882
+        },
+        {
+          "title": "What's next?",
+          "thumbnail": "https://i.ytimg.com/vi/7DRO4rEIHDk/hqdefault_3016333.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBa_dX-OKahvyxGEde39DJXVbcmYg",
+          "time_start": 3002
+        }
+      ]
+    },
+    {
+      "position_on_page": 5,
+      "title": "SEO In 5 Minutes | What Is SEO And How Does It Work | SEO Explained | SEO Tutorial | Simplilearn",
+      "link": "https://www.youtube.com/watch?v=MYE6T_gd7H0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=MYE6T_gd7H0",
+      "video_id": "MYE6T_gd7H0",
+      "channel": {
+        "name": "Simplilearn",
+        "channel_id": "UCsvqVGtbbyHaMoevxPAq9Fg",
+        "link": "https://www.youtube.com/@SimplilearnOfficial",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ddQ7tbkFH0piMgZrY4c9UY8djYVf-2EcAMjhMReZ65ITHPk8m_-cWladTN3PVtMTclmvkmlr=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 2460043,
+      "length": "5:05",
+      "description": "This video will help you understand SEO - Search Engine Optimization. SEO or Search Engine Optimization is a technique that ...",
+      "extensions": [
+        "1 product"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/MYE6T_gd7H0/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD9Woj5kuiP0byuAn3mINM7eWdM-A"
+      },
+      "chapters": [
+        {
+          "title": "SEO",
+          "thumbnail": "https://i.ytimg.com/vi/MYE6T_gd7H0/hqdefault_24000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAbLxrjSF-3UQovw2FeB-zZ7Y798g",
+          "time_start": 0
+        },
+        {
+          "title": "1. What is SEO?",
+          "thumbnail": "https://i.ytimg.com/vi/MYE6T_gd7H0/hqdefault_47933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAzvOldPlkl7Rnqw5z_YK-XW5xQyA",
+          "time_start": 32
+        },
+        {
+          "title": "2. On-Page SEO",
+          "thumbnail": "https://i.ytimg.com/vi/MYE6T_gd7H0/hqdefault_71966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAV3t5b-mJiPFAnIXLpceBg_gNMiA",
+          "time_start": 60
+        },
+        {
+          "title": "3. Off-Page SEO",
+          "thumbnail": "https://i.ytimg.com/vi/MYE6T_gd7H0/hqdefault_176800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBzUeg_72EV1__i7iYkAsudu-qnQQ",
+          "time_start": 147
+        }
+      ]
+    },
+    {
+      "position_on_page": 6,
+      "title": "SEO Full Course 2026 | Free Training for Beginners",
+      "link": "https://www.youtube.com/watch?v=Hf_fvzPC5bk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=Hf_fvzPC5bk",
+      "video_id": "Hf_fvzPC5bk",
+      "channel": {
+        "name": "Reliablesoft Academy",
+        "channel_id": "UCUb26GfZqw6S0RhNYTqd2ag",
+        "link": "https://www.youtube.com/@ReliablesoftAcademy",
+        "thumbnail": "https://yt3.ggpht.com/b3kXCOUKRm69sgJR1H3GWRjhsEXcKsmcCcocEvZWC-IXo_Yz2KvYNwlykn6N23grGXN_RgKC=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4w ago",
+      "views": 7757,
+      "length": "25:03",
+      "description": "Digital Marketing Course Bundle (SEO, AI SEO and more) ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDN7spbgk6oRgPvIdwvwfm-reOR0w"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_29933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB_odsW_reWjrGrcLMG5a9K1nph7A",
+          "time_start": 0
+        },
+        {
+          "title": "How SEO works today",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_74333.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCyBNuGF7MmOfzzUGrcIJz73tXv4g",
+          "time_start": 74
+        },
+        {
+          "title": "Set up your free SEO tools",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_187066.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAWmqGfXllSjwHzWx8irAoZMXUrlg",
+          "time_start": 178
+        },
+        {
+          "title": "Understand search intent",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_292766.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBqDhFiFwOAarLKfPSevFY65RAz4g",
+          "time_start": 284
+        },
+        {
+          "title": "Find the right keywords",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_410800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDjmckLo2NQcNDd2UeAdm6Q0oZXXQ",
+          "time_start": 407
+        },
+        {
+          "title": "Money pages and topic clusters",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_548933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCxfxhPa9EOJvcRTrdWB0U-6VwpNw",
+          "time_start": 540
+        },
+        {
+          "title": "Create content that ranks",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_662766.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDXW6grdVjrcZEQNIXmGokQXkDfcg",
+          "time_start": 654
+        },
+        {
+          "title": "On-page SEO checklist",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_784733.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB_4EuB1hgQGBPRbs3deHv5qIHTvA",
+          "time_start": 781
+        },
+        {
+          "title": "Technical SEO basics",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_919066.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAXk8E3qTkIH0MnjSmrvr81Z3TfvA",
+          "time_start": 914
+        },
+        {
+          "title": "Earn links and mentions",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_1045433.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAieyPj00Z2m1TmEWWTrbLAgodalA",
+          "time_start": 1039
+        },
+        {
+          "title": "Get found in AI search",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_1184233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAinliys8isBT97-CMbivpgJZF8ZA",
+          "time_start": 1176
+        },
+        {
+          "title": "Track your results",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_1317033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLA48avZ2K5PiIIfQ94xFvyULhkWRQ",
+          "time_start": 1313
+        },
+        {
+          "title": "Your 30-day SEO plan",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_1408400.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD1nRhUcqxX7BhYjXLAfpZe2rsu9Q",
+          "time_start": 1401
+        },
+        {
+          "title": "Wrap-up",
+          "thumbnail": "https://i.ytimg.com/vi/Hf_fvzPC5bk/hqdefault_1474033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDmDZG6Gn69cbpPzEN3p4jNmJqJWQ",
+          "time_start": 1473
+        }
+      ]
+    },
+    {
+      "position_on_page": 8,
+      "title": "Complete AI SEO Course for Beginners: Learn AEO in 86 Minutes",
+      "link": "https://www.youtube.com/watch?v=uza9GX0E2mw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=uza9GX0E2mw",
+      "video_id": "uza9GX0E2mw",
+      "channel": {
+        "name": "Ahrefs",
+        "channel_id": "UCWquNQV8Y0_defMKnGKrFOQ",
+        "link": "https://www.youtube.com/@AhrefsCom",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/WGSuLikxFMe3DsJ6z4n1-V0Md5q6RWJDP-QYWjoxHOAzT7Xxv_rGxNzUKimI8Ff_Lc9Q2bTjpQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5mo ago",
+      "views": 164251,
+      "length": "1:26:56",
+      "description": "This complete AEO course teaches you everything you need to get traffic from AI search, from how AI search engines actually ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/uza9GX0E2mw/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC4gLDeOBNWbkSw5Sej4QJJCtEUtg"
+      }
+    },
+    {
+      "position_on_page": 9,
+      "title": "Understand search engine optimization (SEO) | Google Digital Marketing & E-commerce Certificate",
+      "link": "https://www.youtube.com/watch?v=5Zz8VbFixOI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=5Zz8VbFixOI",
+      "video_id": "5Zz8VbFixOI",
+      "channel": {
+        "name": "Grow with Google",
+        "channel_id": "UC_fyAp919RnkKmBrMXGwnUQ",
+        "link": "https://www.youtube.com/@growwithgoogle",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/2wrZdGoZcp6JeGIxiNO6lLfHjPgF8uTkUM1dURclf44qhuNouF6q8GPRuEpD2Ez0BmiLfL7cTg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4y ago",
+      "views": 114926,
+      "length": "38:11",
+      "description": "This video is part of the Google Digital Marketing & E-commerce Certificate. If you're curious about the latest trends in technology ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/5Zz8VbFixOI/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBoDHnjoJ-8NMZ5kdJ8AJafGNFfAg"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/5Zz8VbFixOI/hqdefault_5933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC7Bw4VLboptews9fwU7dvJvu4PMw",
+          "time_start": 0
+        },
+        {
+          "title": "Welcome",
+          "thumbnail": "https://i.ytimg.com/vi/5Zz8VbFixOI/hqdefault_54933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLA1h8w-a9whJOSq0SDX-h7CPBpAog",
+          "time_start": 27
+        },
+        {
+          "title": "How does the Google search engine work?",
+          "thumbnail": "https://i.ytimg.com/vi/5Zz8VbFixOI/hqdefault_200166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD8cSlhlsaQCKF_MKhzuoSOvTutVA",
+          "time_start": 184
+        },
+        {
+          "title": "How Google determines website rankings",
+          "thumbnail": "https://i.ytimg.com/vi/5Zz8VbFixOI/hqdefault_548966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDPKvCN78mPIvfyP__E08HBqwywGw",
+          "time_start": 520
+        },
+        {
+          "title": "Breakdown of the Google search engine results pages (SERPs)",
+          "thumbnail": "https://i.ytimg.com/vi/5Zz8VbFixOI/hqdefault_904133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDVY4H0kQkLbJv1n4EfC_gsUiVmxg",
+          "time_start": 890
+        },
+        {
+          "title": "What is SEO and why is it important?",
+          "thumbnail": "https://i.ytimg.com/vi/5Zz8VbFixOI/hqdefault_1112200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB2DmK6oS63pC4TSwbPiHaTLK2PQA",
+          "time_start": 1110
+        },
+        {
+          "title": "First steps before implementing SEO",
+          "thumbnail": "https://i.ytimg.com/vi/5Zz8VbFixOI/hqdefault_1448800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD3NXJBajV2YqJPLonUuGr_td0gCA",
+          "time_start": 1431
+        },
+        {
+          "title": "Keyword research and recommendations",
+          "thumbnail": "https://i.ytimg.com/vi/5Zz8VbFixOI/hqdefault_1703833.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCdu7iZHu92PdFFOmF_FSfGei8lQw",
+          "time_start": 1697
+        },
+        {
+          "title": "Organize your website's pages: Website structure and navigation",
+          "thumbnail": "https://i.ytimg.com/vi/5Zz8VbFixOI/hqdefault_1952000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLABBXYh2Vzp92xUsK6iWH5PFBATwg",
+          "time_start": 1922
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "title": "SEO Full Course 2027 [FREE] | SEO Tutorial For Beginners | Complete SEO Training | Simplilearn",
+      "link": "https://www.youtube.com/watch?v=jF71pyWlxx4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=jF71pyWlxx4",
+      "video_id": "jF71pyWlxx4",
+      "channel": {
+        "name": "Simplilearn",
+        "channel_id": "UCsvqVGtbbyHaMoevxPAq9Fg",
+        "link": "https://www.youtube.com/@SimplilearnOfficial",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ddQ7tbkFH0piMgZrY4c9UY8djYVf-2EcAMjhMReZ65ITHPk8m_-cWladTN3PVtMTclmvkmlr=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7mo ago",
+      "views": 59985,
+      "length": "5:13:05",
+      "description": "SP Jain - AI-Powered Digital Marketing Certificate Program ...",
+      "extensions": [
+        "1 product"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/jF71pyWlxx4/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB6gEs2sUhY5avQgJmqsl6HcTfy0A"
+      },
+      "chapters": [
+        {
+          "title": "Introduction To SEO Full Course 2026",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_7866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDavWuwrbpMz4djc5ueIBHy8ZOrLg",
+          "time_start": 0
+        },
+        {
+          "title": "What SEO actually is",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_242833.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCQ2oGIG4LMCL10TFRg_s4iREEhwA",
+          "time_start": 241
+        },
+        {
+          "title": "How search engines work",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_741800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAueMZvplSQRYsFecjS5olr-gMowA",
+          "time_start": 712
+        },
+        {
+          "title": "SEO facts and advantages",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_1222833.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCyB3xOKQTutwFdh_f43XP5juWXLg",
+          "time_start": 1222
+        },
+        {
+          "title": "SEO strategy and competition",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_1541866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDRRc-cRnrefDdTaacxwFF4wNCkMw",
+          "time_start": 1533
+        },
+        {
+          "title": "SEO limitations and risks",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_2117200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAo1X97rtFW4CupeypQHSaXb_CT9w",
+          "time_start": 2117
+        },
+        {
+          "title": "SEO ethics and manipulation",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_2368266.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDzUYmf0PA75D3dM1-uAp52RPs_aw",
+          "time_start": 2364
+        },
+        {
+          "title": "Types of SEO explained",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_4170133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAK9tJV0SWdUMLohIqhalGunitVrg",
+          "time_start": 4164
+        },
+        {
+          "title": "Keyword research fundamentals",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_4673233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCUxbRNGiWSOI3hQ3u7CWc-_5R9ag",
+          "time_start": 4668
+        },
+        {
+          "title": "Keyword types and content ideas",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_6591066.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDqNLpAQsajiCyp_edKIz9Z-HNCVw",
+          "time_start": 6588
+        },
+        {
+          "title": "Meta tags and page structure",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_8274133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAp48RZzTlrzBIlalwMEMNhGzqkHg",
+          "time_start": 8266
+        },
+        {
+          "title": "Heading tags and hierarchy",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_11600066.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAUCFV3B1ueLcYwC9-uixb4R-wX6Q",
+          "time_start": 11572
+        },
+        {
+          "title": "Image SEO basics",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_14460033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD7GcIpH3lZPhpFAcFKJVVe2pk6qA",
+          "time_start": 14451
+        },
+        {
+          "title": "Internal links and page flow",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_15583066.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD-UhBqoq62zK4Fp9ZWiFzTy9nbDw",
+          "time_start": 15566
+        },
+        {
+          "title": "Technical SEO content checks",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_16123033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC4eO8HiYJuCjjhO3QSzLK1qrlrjw",
+          "time_start": 16121
+        },
+        {
+          "title": "Key Take Aways",
+          "thumbnail": "https://i.ytimg.com/vi/jF71pyWlxx4/hqdefault_17337000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLA6M_Lpbf8yUi_Ss_R7kw11426LfA",
+          "time_start": 17337
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "title": "SEO in 2025: How I'd Learn it if I Were Starting Over",
+      "link": "https://www.youtube.com/watch?v=_s2h7X-c2jE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=_s2h7X-c2jE",
+      "video_id": "_s2h7X-c2jE",
+      "channel": {
+        "name": "Ahrefs",
+        "channel_id": "UCWquNQV8Y0_defMKnGKrFOQ",
+        "link": "https://www.youtube.com/@AhrefsCom",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/WGSuLikxFMe3DsJ6z4n1-V0Md5q6RWJDP-QYWjoxHOAzT7Xxv_rGxNzUKimI8Ff_Lc9Q2bTjpQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 580340,
+      "length": "7:26",
+      "description": "SEO has changed more in the last 2 years than the previous 10 combined and if I had to learn it from scratch in 2025, I wouldn't ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/_s2h7X-c2jE/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDiPzIgWwFo95npu4wSSEQOlUoO0g"
+      }
+    },
+    {
+      "position_on_page": 15,
+      "title": "Learn 80% of SEO in 14 Minutes",
+      "link": "https://www.youtube.com/watch?v=EJj4CpzawPI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=EJj4CpzawPI",
+      "video_id": "EJj4CpzawPI",
+      "channel": {
+        "name": "Ahrefs",
+        "channel_id": "UCWquNQV8Y0_defMKnGKrFOQ",
+        "link": "https://www.youtube.com/@AhrefsCom",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/WGSuLikxFMe3DsJ6z4n1-V0Md5q6RWJDP-QYWjoxHOAzT7Xxv_rGxNzUKimI8Ff_Lc9Q2bTjpQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2mo ago",
+      "views": 84933,
+      "length": "14:33",
+      "description": "Give me 14 minutes to learn SEO the smart way, and you will walk away with the 5 fundamentals that drive 80% of real results in ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/EJj4CpzawPI/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAF9eAnYOBBRY_p6mRpvJTiDXE7CQ"
+      }
+    },
+    {
+      "position_on_page": 17,
+      "title": "The Complete SEO & AI SEO Course for 2027 (FULL COURSE)",
+      "link": "https://www.youtube.com/watch?v=oI-Qw4rZV-Q",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=oI-Qw4rZV-Q",
+      "video_id": "oI-Qw4rZV-Q",
+      "channel": {
+        "name": "Eddy Ballesteros",
+        "channel_id": "UC1LN6T_iiQzAeDj6WKeBGmg",
+        "link": "https://www.youtube.com/@eddyballe",
+        "thumbnail": "https://yt3.ggpht.com/fqCNVkkL9cPyVxVjZzCdoxpIVrlJzJd2K4qBHGtxWIkM8uKQxEbjpRLwu4UJmUsA-CqZ8cxqLw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1mo ago",
+      "views": 11017,
+      "length": "2:00:26",
+      "description": "Learn how to rank your content on Google AND get picked by ChatGPT and AI Overviews. This is my complete AI SEO course.",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB-Cx6kphfvbJM4ub7O_EtalHzfOA"
+      },
+      "chapters": [
+        {
+          "title": "Is SEO dead?",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "Who I am + my results",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 106
+        },
+        {
+          "title": "How to take this course",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 225
+        },
+        {
+          "title": "01 · How search works now",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 336
+        },
+        {
+          "title": "02 · Understanding your niche",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 929
+        },
+        {
+          "title": "03 · Build your SEO HQ board",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 1907
+        },
+        {
+          "title": "04 · Search intent",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 2678
+        },
+        {
+          "title": "05 · Keyword research",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 2937
+        },
+        {
+          "title": "06 · Money pages + the topical map",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 3422
+        },
+        {
+          "title": "07 · The blog post templates",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 3721
+        },
+        {
+          "title": "08 · Write the full article in Poppy",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 3902
+        },
+        {
+          "title": "09 · Three kinds of images",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 4816
+        },
+        {
+          "title": "10 · Checklists, publish + refresh",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 5243
+        },
+        {
+          "title": "11 · One post, five pieces",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 5688
+        },
+        {
+          "title": "12 · Getting recommended by AI",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 6190
+        },
+        {
+          "title": "13 · The 90-day plan",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 6317
+        },
+        {
+          "title": "Bonus · Write a YouTube script in Poppy",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 6385
+        },
+        {
+          "title": "Wrap-up",
+          "thumbnail": "https://i.ytimg.com/vi/oI-Qw4rZV-Q/hqdefault.jpg",
+          "time_start": 7179
+        }
+      ]
+    },
+    {
+      "position_on_page": 20,
+      "title": "SEO Tutorial For Beginners  | SEO Full Course | Search Engine Optimization Tutorial | Simplilearn",
+      "link": "https://www.youtube.com/watch?v=OYRkIGaP80M",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=OYRkIGaP80M",
+      "video_id": "OYRkIGaP80M",
+      "channel": {
+        "name": "Simplilearn",
+        "channel_id": "UCsvqVGtbbyHaMoevxPAq9Fg",
+        "link": "https://www.youtube.com/@SimplilearnOfficial",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ddQ7tbkFH0piMgZrY4c9UY8djYVf-2EcAMjhMReZ65ITHPk8m_-cWladTN3PVtMTclmvkmlr=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7y ago",
+      "views": 2423208,
+      "length": "8:26:47",
+      "description": "SP Jain - AI-Powered Digital Marketing Certificate Program ...",
+      "extensions": [
+        "1 product"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/OYRkIGaP80M/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDqSeqweKaAu5pwx43RuAQZhtC-1w"
+      },
+      "chapters": [
+        {
+          "title": "SEO Tutorial For Beginners Intro",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "1. What is SEO? (Search Engine Optimization)",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 45
+        },
+        {
+          "title": "2. Why SEO?",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 96
+        },
+        {
+          "title": "3. Keyword Research",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 3073
+        },
+        {
+          "title": "4. Copywriting",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 4120
+        },
+        {
+          "title": "5. Employment and Industry Trends",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 4951
+        },
+        {
+          "title": "6. Analytics",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 5122
+        },
+        {
+          "title": "7. Why Keyword Research",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 5632
+        },
+        {
+          "title": "8. Types of Keyword Research",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 5773
+        },
+        {
+          "title": "9. How to do Keyword Research",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 6163
+        },
+        {
+          "title": "10. LSI Keyword",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 7096
+        },
+        {
+          "title": "11. Google Analytics",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 8017
+        },
+        {
+          "title": "12. Google Analytics Report",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 8809
+        },
+        {
+          "title": "13. Google Tag Manager",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 11431
+        },
+        {
+          "title": "14. What is Google Tag Manager",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 11746
+        },
+        {
+          "title": "15. Benefits of Google Tag Manager",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 11803
+        },
+        {
+          "title": "16. How Google Tag Manager Works",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 12031
+        },
+        {
+          "title": "17. How to Get started with Google Tag Manager",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 12721
+        },
+        {
+          "title": "18. How to Rank #1 on Google",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 13564
+        },
+        {
+          "title": "19. Keyword Research",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 13774
+        },
+        {
+          "title": "20. High-Quality Content",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 14668
+        },
+        {
+          "title": "21. How to Rank YouTube Videos",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 17236
+        },
+        {
+          "title": "22. YouTube Keyword Research",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 17404
+        },
+        {
+          "title": "23. Importance of user Engagement",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 19546
+        },
+        {
+          "title": "24. Promote your content",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 19816
+        },
+        {
+          "title": "25. Optimize your youtube videos",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 21115
+        },
+        {
+          "title": "26. Create High-Quality Video",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 21967
+        },
+        {
+          "title": "27. Engage with your Audience",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 22381
+        },
+        {
+          "title": "28. How to get Traffic to your Website",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 23104
+        },
+        {
+          "title": "29. Why is traffic Important",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 23191
+        },
+        {
+          "title": "30. Paid Advertising",
+          "thumbnail": "https://i.ytimg.com/vi/OYRkIGaP80M/hqdefault.jpg",
+          "time_start": 23278
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "title": "Complete AI SEO Course 2026 (Rank #1 on Google Using Claude & ChatGPT)",
+      "link": "https://www.youtube.com/watch?v=P-vPlQ7GmTw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=P-vPlQ7GmTw",
+      "video_id": "P-vPlQ7GmTw",
+      "channel": {
+        "name": "Nico | AI Ranking",
+        "channel_id": "UCWD0OMrAWdSUan3Hh_q9QCA",
+        "link": "https://www.youtube.com/@Nico_AIRanking",
+        "thumbnail": "https://yt3.ggpht.com/Q4POXZNzweo5NaBcH7rrGmecFOce_VRmvhaJ5cOs7_hdXjZ7mPdkGZKc_Gizk0RPuWi9F1m031I=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4mo ago",
+      "views": 41956,
+      "length": "1:19:52",
+      "description": "Get the Masterclass Guide for Free - https://skooltraffictracker.com/complete-system I will uncover the complete 2026 SEO system, ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDg25t677weGJm9yBzX8IUr-V3sGQ"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_10100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBXmcGiT4LU6K6DU95AfU3M2MwjOg",
+          "time_start": 0
+        },
+        {
+          "title": "What you will Learn",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_101933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDQEyZZ5fmJeUFIwDwmrsAHyYqttQ",
+          "time_start": 101
+        },
+        {
+          "title": "Module 1: SEO in 2026",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_244933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBlG_omn2X6T5gVz5WOrBFI6mXdMA",
+          "time_start": 225
+        },
+        {
+          "title": "Module 2: Keyword Research",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_442766.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBGC2PJKWqhJSQWO9E9oYzNnzKE-w",
+          "time_start": 433
+        },
+        {
+          "title": "Module 3: Competitor Analysis",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_1326166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDOXkfYbh9_5xrf1KKH3rBH3C0qQQ",
+          "time_start": 1322
+        },
+        {
+          "title": "Module 4: The Two Types of Pages",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_1981166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBxaDjiXX__-MZmgsGogmFBW91yjg",
+          "time_start": 1966
+        },
+        {
+          "title": "Module 5: Build & Publish",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_3238766.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLADx1EimVyTsEaC17BoR5_VZektbw",
+          "time_start": 3238
+        },
+        {
+          "title": "Module 6: On-Page",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_3575866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBZTUe_Px8ZHzUJvK8Lx8laMrdc6A",
+          "time_start": 3564
+        },
+        {
+          "title": "Module 7: Internal Linking",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_3798900.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCaF_azvDaYZdYUewtzWrHBjbkNIg",
+          "time_start": 3797
+        },
+        {
+          "title": "Module 8: AI Visibility",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_3908933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAcJa3jkGn_Ls4P1dReU1qjH20QWQ",
+          "time_start": 3907
+        },
+        {
+          "title": "Module 9: Backlinks",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_4235333.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCMTt7-DkVobTGP2UEOjWO2mau75Q",
+          "time_start": 4235
+        },
+        {
+          "title": "Final Advice",
+          "thumbnail": "https://i.ytimg.com/vi/P-vPlQ7GmTw/hqdefault_4679433.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDBPIQg_vLYBUcT2Y4PN3ksckSPLQ",
+          "time_start": 4655
+        }
+      ]
+    },
+    {
+      "position_on_page": 22,
+      "title": "The BEST SEO Tutorial for Businesses 2026 (Full Guide)",
+      "link": "https://www.youtube.com/watch?v=ZKZnDORR0ds",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=ZKZnDORR0ds",
+      "video_id": "ZKZnDORR0ds",
+      "channel": {
+        "name": "Caleb Ulku",
+        "channel_id": "UCAqcn2yiuWsTj22V1KmzZhw",
+        "link": "https://www.youtube.com/@calebulku",
+        "thumbnail": "https://yt3.ggpht.com/BDbekEiIDMjDRPoGQmqGVKz-txFnPyEyJe2CRK1ypS-yOZ-5Lg5QmvOS2Wmac3FiQeUvex201A=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11mo ago",
+      "views": 108533,
+      "length": "42:04",
+      "description": "Join our exclusive AI SEO Mastery group for templates and resources: https://www.skool.com/ai-seo-mastery/ Ice Cream Truck: ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ZKZnDORR0ds/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBvOIg_ATkuBECZprM65k1qjzxqrQ"
+      }
+    },
+    {
+      "position_on_page": 23,
+      "title": "SEO For Beginners: A Basic Search Engine Optimization Tutorial for Higher Google Rankings",
+      "link": "https://www.youtube.com/watch?v=DvwS7cV9GmQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=DvwS7cV9GmQ",
+      "video_id": "DvwS7cV9GmQ",
+      "channel": {
+        "name": "Ahrefs",
+        "channel_id": "UCWquNQV8Y0_defMKnGKrFOQ",
+        "link": "https://www.youtube.com/@AhrefsCom",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/WGSuLikxFMe3DsJ6z4n1-V0Md5q6RWJDP-QYWjoxHOAzT7Xxv_rGxNzUKimI8Ff_Lc9Q2bTjpQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8y ago",
+      "views": 1696671,
+      "length": "19:40",
+      "description": "... basics of doing search engine optimization for your website to rank high in Google. Complete SEO Course for Beginners: Learn ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/DvwS7cV9GmQ/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBWFhuRWeeza8kja0H-iCLxfqeCjA"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/DvwS7cV9GmQ/hqdefault_22233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD7fV9yfbaSCPuENLwA828ZWJUrcw",
+          "time_start": 0
+        },
+        {
+          "title": "What is SEO?",
+          "thumbnail": "https://i.ytimg.com/vi/DvwS7cV9GmQ/hqdefault_103966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDE0mhf7Cg0Err-I2FK3kCj0UvAUQ",
+          "time_start": 78
+        },
+        {
+          "title": "Find keywords that are relevant to your niche",
+          "thumbnail": "https://i.ytimg.com/vi/DvwS7cV9GmQ/hqdefault_182066.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCz81ieCs9bzPFq6eCZjbtQVfh3hQ",
+          "time_start": 163
+        },
+        {
+          "title": "Optimize title tags and meta-descriptions",
+          "thumbnail": "https://i.ytimg.com/vi/DvwS7cV9GmQ/hqdefault_356933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAYsS0QWHq6yU5Y5CaevJUU-gEM_Q",
+          "time_start": 356
+        },
+        {
+          "title": "Do Off-page SEO",
+          "thumbnail": "https://i.ytimg.com/vi/DvwS7cV9GmQ/hqdefault_675000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBpG5Kdygw9WLImrc1zokup8-igow",
+          "time_start": 660
+        },
+        {
+          "title": "Use outreach and guest-posting to build links",
+          "thumbnail": "https://i.ytimg.com/vi/DvwS7cV9GmQ/hqdefault_747933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDfSGWCd7kh79h-nGmXGxqSzYJzIQ",
+          "time_start": 732
+        },
+        {
+          "title": "Start a blog and create useful content",
+          "thumbnail": "https://i.ytimg.com/vi/DvwS7cV9GmQ/hqdefault_944700.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCrCslab8MDsulH7pvgXMdNUlqW6w",
+          "time_start": 944
+        },
+        {
+          "title": "Pick topics that provide value to your business",
+          "thumbnail": "https://i.ytimg.com/vi/DvwS7cV9GmQ/hqdefault_1127666.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLA02_S_Rk9BLVusDIPtYTSxSnjWhQ",
+          "time_start": 1110
+        }
+      ]
+    },
+    {
+      "position_on_page": 25,
+      "title": "SEO Full Course 2026 | SEO Tutorial For Beginners | SEO Course | SEO Training | Simplilearn",
+      "link": "https://www.youtube.com/watch?v=JJfjQh1gIn0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=JJfjQh1gIn0",
+      "video_id": "JJfjQh1gIn0",
+      "channel": {
+        "name": "Simplilearn",
+        "channel_id": "UCsvqVGtbbyHaMoevxPAq9Fg",
+        "link": "https://www.youtube.com/@SimplilearnOfficial",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ddQ7tbkFH0piMgZrY4c9UY8djYVf-2EcAMjhMReZ65ITHPk8m_-cWladTN3PVtMTclmvkmlr=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 554608,
+      "length": "11:55:08",
+      "description": "SP Jain - AI-Powered Digital Marketing Certificate Program ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/JJfjQh1gIn0/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBx6wLQi4aLxKEEDQT0BUVFarwbwA"
+      },
+      "chapters": [
+        {
+          "title": "SEO Full Course 2026",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "What is SEO?",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 141
+        },
+        {
+          "title": "Why SEO is Important?",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 417
+        },
+        {
+          "title": "Overview of Types of SEO",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 1140
+        },
+        {
+          "title": "Do's and Don'ts in SEO",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 2980
+        },
+        {
+          "title": "On Page SEO",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 3294
+        },
+        {
+          "title": "Title Tags - On Page SEO Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 3380
+        },
+        {
+          "title": "Meta Description - On Page SEO Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 3417
+        },
+        {
+          "title": "Header Tags - On Page SEO Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 3476
+        },
+        {
+          "title": "URL and URL Structure - On Page SEO Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 3581
+        },
+        {
+          "title": "Image Alt Text - On Page SEO Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 3812
+        },
+        {
+          "title": "Internal Links - On Page SEO Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 3882
+        },
+        {
+          "title": "Keyword Usage - On Page SEO Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 3931
+        },
+        {
+          "title": "Sitemaps - On Page SEO Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 4011
+        },
+        {
+          "title": "Onpage Do's and Don'ts",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 4086
+        },
+        {
+          "title": "How Perfectly Optimized Page Looks Like?",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 4294
+        },
+        {
+          "title": "Top On Page SEO Ranking Factors",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 4449
+        },
+        {
+          "title": "Keyword Research in SEO",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 4659
+        },
+        {
+          "title": "Types of Keyword Research",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 4798
+        },
+        {
+          "title": "Short Tail Keywords",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 4888
+        },
+        {
+          "title": "Long Tail Keywords",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 4912
+        },
+        {
+          "title": "How To Do Keyword Research",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 5191
+        },
+        {
+          "title": "Tools For Keyword Research",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 7032
+        },
+        {
+          "title": "Off Page SEO",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 7286
+        },
+        {
+          "title": "Link Building Don'ts",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 7759
+        },
+        {
+          "title": "How to Build Backlinks?",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 7929
+        },
+        {
+          "title": "Google Algorithms",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 11403
+        },
+        {
+          "title": "Google Panda",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 11559
+        },
+        {
+          "title": "Google Penguin",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 11624
+        },
+        {
+          "title": "RankBrain",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 11819
+        },
+        {
+          "title": "Google Search Console",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 11872
+        },
+        {
+          "title": "Local SEO",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 13584
+        },
+        {
+          "title": "SEO KPIs",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 28832
+        },
+        {
+          "title": "Google Analytics - How to Setup Google Analytics Account",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 29171
+        },
+        {
+          "title": "Google Analytics - Reports",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 29940
+        },
+        {
+          "title": "Google Tag Manager",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 36341
+        },
+        {
+          "title": "Difference Between Google Analytics And Google Analytics 4",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 38511
+        },
+        {
+          "title": "Top Free SEO Tools",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 39284
+        },
+        {
+          "title": "SEO Jobs and Companies Hiring",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 41009
+        },
+        {
+          "title": "SEO Interview Questions And Answers",
+          "thumbnail": "https://i.ytimg.com/vi/JJfjQh1gIn0/hqdefault.jpg",
+          "time_start": 41204
+        }
+      ]
+    },
+    {
+      "position_on_page": 26,
+      "title": "SEO Full Course 2027 | SEO Tutorial For Beginners | Search Engine Optimisation Course | Simplilearn",
+      "link": "https://www.youtube.com/watch?v=DHTvPb7AnMI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=DHTvPb7AnMI",
+      "video_id": "DHTvPb7AnMI",
+      "channel": {
+        "name": "Simplilearn",
+        "channel_id": "UCsvqVGtbbyHaMoevxPAq9Fg",
+        "link": "https://www.youtube.com/@SimplilearnOfficial",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ddQ7tbkFH0piMgZrY4c9UY8djYVf-2EcAMjhMReZ65ITHPk8m_-cWladTN3PVtMTclmvkmlr=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5mo ago",
+      "views": 5755,
+      "length": "4:50:49",
+      "description": "SP Jain - AI-Powered Digital Marketing Certificate Program ...",
+      "extensions": [
+        "1 product"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/DHTvPb7AnMI/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLANZWjVi8cIIujOa5m_OntbLb9aGg"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to SEO Full Course 2026",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_29033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDTfE34lHDttnBw1sMbuTXoUi4xzw",
+          "time_start": 0
+        },
+        {
+          "title": "SEO Basics and Search Engines",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_307133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCdbDIl93Z2lg9kTS94E2sgY8Mdcw",
+          "time_start": 307
+        },
+        {
+          "title": "How Search Engines Work",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_660800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCyuUhQ-xHLZFw3a4rgx2wAPWBi3A",
+          "time_start": 631
+        },
+        {
+          "title": "SEO Facts and Advantages",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_1292766.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLATh7e-D3nMEW-jMYYqwyw35xIpTg",
+          "time_start": 1284
+        },
+        {
+          "title": "Competitors, Ads, and Search Rankings",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_1597233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCiqvCbM2Sg4KlkAsuDHIzHP8Uw7Q",
+          "time_start": 1596
+        },
+        {
+          "title": "SEO Strategy and Limitations",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_1933266.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCRuOL-hv9l2HDBPVVX-Hty5f8gNw",
+          "time_start": 1916
+        },
+        {
+          "title": "Black Hat, White Hat, and Gray Hat SEO",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_2458166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAKp5x6fm1q6nafY03WQFREex7_pg",
+          "time_start": 2429
+        },
+        {
+          "title": "Types of SEO Overview",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_4230133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDLhGK_ScaXaUE3bXmd4Ko4HwAxow",
+          "time_start": 4226
+        },
+        {
+          "title": "Keyword Research Methods",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_4659233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCEoBuhZPRAYbRJ6M1zlSIV5Vev0A",
+          "time_start": 4645
+        },
+        {
+          "title": "Keyword Types by Search Intent",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_6764133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBvq2IQeOivrvxyRPZQMuMCT_ILeA",
+          "time_start": 6764
+        },
+        {
+          "title": "Meta Tags and Website Structure",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_8314033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCy8fNk_qShwi7RO_8SU61Zu_5CWA",
+          "time_start": 8308
+        },
+        {
+          "title": "WordPress SEO Setup",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_9908000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCZ2v-xPRrcGyUuNK_DzQkumo41ZA",
+          "time_start": 9900
+        },
+        {
+          "title": "Heading Tags and Content Hierarchy",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_11958966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC7-W2h9euHRs-jpnDi4V2fw_6nzA",
+          "time_start": 11930
+        },
+        {
+          "title": "Image Optimization Basics",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_14559933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBwfx9Z1riCa9g4dLl7Y1Epkjoamw",
+          "time_start": 14542
+        },
+        {
+          "title": "Internal Linking and Content Quality Checks",
+          "thumbnail": "https://i.ytimg.com/vi/DHTvPb7AnMI/hqdefault_15630000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBYmm2tjbyYyevkk1WYpVIGnYb5bw",
+          "time_start": 15630
+        }
+      ]
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 10,
+      "title": "SEO Course for Beginners (by Ahrefs)",
+      "link": "https://www.youtube.com/playlist?list=PLvJ_dXFSpd2vk6rQ4Rta5MhDIRmakFbp6",
+      "channel": {
+        "name": "Ahrefs",
+        "channel_id": "UCWquNQV8Y0_defMKnGKrFOQ",
+        "link": "https://www.youtube.com/@AhrefsCom"
+      },
+      "videos": [
+        {
+          "title": "SEO Basics: What is SEO and Why is it Important? [SEO Course by Ahrefs]",
+          "length": "8:20",
+          "link": "https://www.youtube.com/watch?v=btwC4zmewss&list=PLvJ_dXFSpd2vk6rQ4Rta5MhDIRmakFbp6&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "What are Keywords and How to Choose Them? 1.1. SEO Course by Ahrefs",
+          "length": "7:59",
+          "link": "https://www.youtube.com/watch?v=H-B5oFJjL8I&list=PLvJ_dXFSpd2vk6rQ4Rta5MhDIRmakFbp6&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 14,
+      "thumbnail": "https://i.ytimg.com/vi/btwC4zmewss/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB9Azb9b4oOrwuaP93eq3PtfnuPrA"
+    },
+    {
+      "position_on_page": 14,
+      "title": "SEO Full Free Course (New Updated) by WsCube Tech",
+      "link": "https://www.youtube.com/playlist?list=PLjVLYmrlmjGdNxIBIdaDEHtI4gAxaYoq1",
+      "channel": {
+        "name": "WsCube Tech",
+        "channel_id": "UC0T6MVd3wQDB5ICAe45OxaQ",
+        "link": "https://www.youtube.com/@wscubetech"
+      },
+      "videos": [
+        {
+          "title": "What is SEO and How Does it Work? | Types of SEO | Search Engine Optimization Full Information",
+          "length": "4:27",
+          "link": "https://www.youtube.com/watch?v=bLUkIgY8MTE&list=PLjVLYmrlmjGdNxIBIdaDEHtI4gAxaYoq1"
+        },
+        {
+          "title": "On-Page vs. Off-Page SEO: What’s the Difference? - Types of SEO",
+          "length": "6:58",
+          "link": "https://www.youtube.com/watch?v=nX9CV3wj6Pk&list=PLjVLYmrlmjGdNxIBIdaDEHtI4gAxaYoq1"
+        }
+      ],
+      "video_count": 94,
+      "thumbnail": "https://i.ytimg.com/vi/bLUkIgY8MTE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCpAWZ1MrQ_zw8mCvfErTSLbT9mbQ"
+    },
+    {
+      "position_on_page": 16,
+      "title": "SEO Course [2027 Updated]",
+      "link": "https://www.youtube.com/playlist?list=PLEiEAq2VkUUJcRzDRLS90PtiRQIDcV_7A",
+      "channel": {
+        "name": "Simplilearn",
+        "channel_id": "UCsvqVGtbbyHaMoevxPAq9Fg",
+        "link": "https://www.youtube.com/@SimplilearnOfficial"
+      },
+      "videos": [
+        {
+          "title": "What Is SEO? | What Is SEO And How Does It Work? | SEO Tutorial For Beginners | Simplilearn",
+          "length": "49:24",
+          "link": "https://www.youtube.com/watch?v=HeeUHugrG5U&list=PLEiEAq2VkUUJcRzDRLS90PtiRQIDcV_7A"
+        },
+        {
+          "title": "Keyword Research Tutorial | Keyword Research For SEO 2026 | SEO Tutorial For Beginners | Simplilearn",
+          "length": "44:47",
+          "link": "https://www.youtube.com/watch?v=RRPuWPtT7YY&list=PLEiEAq2VkUUJcRzDRLS90PtiRQIDcV_7A"
+        }
+      ],
+      "video_count": 22,
+      "thumbnail": "https://i.ytimg.com/vi/HeeUHugrG5U/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAd25LRmtqq5PEyB7p3oZ2c643fcg"
+    },
+    {
+      "position_on_page": 18,
+      "title": "SEO Tutorials for Beginners: Learn Search Engine Optimization Step-By-Step",
+      "link": "https://www.youtube.com/playlist?list=PLvJ_dXFSpd2uHtGoHf8K06ebr-TIrgM0G",
+      "channel": {
+        "name": "Ahrefs",
+        "channel_id": "UCWquNQV8Y0_defMKnGKrFOQ",
+        "link": "https://www.youtube.com/@AhrefsCom"
+      },
+      "videos": [
+        {
+          "title": "What is SEO and How Does it Work?",
+          "length": "13:02",
+          "link": "https://www.youtube.com/watch?v=R-XxAk8-OXY&list=PLvJ_dXFSpd2uHtGoHf8K06ebr-TIrgM0G"
+        },
+        {
+          "title": "SEO For Beginners: A Basic Search Engine Optimization Tutorial for Higher Google Rankings",
+          "length": "19:40",
+          "link": "https://www.youtube.com/watch?v=DvwS7cV9GmQ&list=PLvJ_dXFSpd2uHtGoHf8K06ebr-TIrgM0G&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 12,
+      "thumbnail": "https://i.ytimg.com/vi/R-XxAk8-OXY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAAitkEiSLZyy7mXEeTxZXxepuLSQ"
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 24,
+      "shorts": [
+        {
+          "title": "Complete SEO Course for Beginners – Learn to Rank #1 in Google",
+          "link": "https://www.youtube.com/shorts/04lGXvTQPA4",
+          "thumbnail": "https://i.ytimg.com/vi/04lGXvTQPA4/frame0.jpg",
+          "views_original": "81 views · 4d ago",
+          "views": 81,
+          "video_id": "04lGXvTQPA4"
+        },
+        {
+          "title": "SEO Course - SEO Full Course Beginners To Advanced 2024 Search Engine Optimization",
+          "link": "https://www.youtube.com/shorts/z_JoQ-E-PmY",
+          "thumbnail": "https://i.ytimg.com/vi/z_JoQ-E-PmY/frame0.jpg",
+          "views_original": "493 views · 3y ago",
+          "views": 493,
+          "video_id": "z_JoQ-E-PmY"
+        },
+        {
+          "title": "The Power of SEO | SEO Full Course | Search Engine Optimisation | GMX Mentor",
+          "link": "https://www.youtube.com/shorts/kn_Nr1YgoF4",
+          "thumbnail": "https://i.ytimg.com/vi/kn_Nr1YgoF4/frame0.jpg",
+          "views_original": "2.4K views · 2y ago",
+          "views": 2400,
+          "video_id": "kn_Nr1YgoF4"
+        },
+        {
+          "title": "Learn SEO Course With 100% practical Training - SITHUB | 📍 SEO Roadmap 2025 | Become SEO Specialist",
+          "link": "https://www.youtube.com/shorts/4FQVeBsmpVU",
+          "thumbnail": "https://i.ytimg.com/vi/4FQVeBsmpVU/frame0.jpg",
+          "views_original": "124K views · 1y ago",
+          "views": 124000,
+          "video_id": "4FQVeBsmpVU"
+        },
+        {
+          "title": "SEO Course 2026  Learn Search Engine Optimization & Rank Higher on Google",
+          "link": "https://www.youtube.com/shorts/U7HYzHdzrpI",
+          "thumbnail": "https://i.ytimg.com/vi/U7HYzHdzrpI/frame0.jpg",
+          "views_original": "217 views · 2mo ago",
+          "views": 217,
+          "video_id": "U7HYzHdzrpI"
+        }
+      ]
+    },
+    {
+      "position_on_page": 27,
+      "shorts": [
+        {
+          "title": "SEO Master Guide | The Complete SEO Roadmap | Learn SEO Step by Step",
+          "link": "https://www.youtube.com/shorts/eHAJq-67naE",
+          "thumbnail": "https://i.ytimg.com/vi/eHAJq-67naE/frame0.jpg",
+          "views_original": "514 views · 2mo ago",
+          "views": 514,
+          "video_id": "eHAJq-67naE"
+        },
+        {
+          "title": "SEO Basics Are Not Enough To Rank On Google Anymore…",
+          "link": "https://www.youtube.com/shorts/QhSMsPoNxnU",
+          "thumbnail": "https://i.ytimg.com/vi/QhSMsPoNxnU/frame0.jpg",
+          "views_original": "420K views · 3y ago",
+          "views": 420000,
+          "video_id": "QhSMsPoNxnU"
+        },
+        {
+          "title": "Learn SEO & Social Media Marketing | Boost Your Digital Marketing Skills 🚀",
+          "link": "https://www.youtube.com/shorts/f34wx1qKczY",
+          "thumbnail": "https://i.ytimg.com/vi/f34wx1qKczY/frame0.jpg",
+          "views_original": "8 views · 7h ago",
+          "views": 8,
+          "video_id": "f34wx1qKczY"
+        },
+        {
+          "title": "9 SEO Strategies That Actually Work: Do These SEO Tasks Today",
+          "link": "https://www.youtube.com/shorts/cLmt4xa9VqE",
+          "thumbnail": "https://i.ytimg.com/vi/cLmt4xa9VqE/frame0.jpg",
+          "views_original": "34 views · 2d ago",
+          "views": 34,
+          "video_id": "cLmt4xa9VqE"
+        },
+        {
+          "title": "📈 Master SEO and Boost Your Website Rankings",
+          "link": "https://www.youtube.com/shorts/4pWH8tZXDyA",
+          "thumbnail": "https://i.ytimg.com/vi/4pWH8tZXDyA/frame0.jpg",
+          "views_original": "No views · 4h ago",
+          "views": 4,
+          "video_id": "4pWH8tZXDyA"
+        },
+        {
+          "title": "SEO Episode 01: What is SEO? | Digital Marketing Learning #shorts",
+          "link": "https://www.youtube.com/shorts/UcuWmdPmIfg",
+          "thumbnail": "https://i.ytimg.com/vi/UcuWmdPmIfg/frame0.jpg",
+          "views_original": "98 views · 2d ago",
+          "views": 98,
+          "video_id": "UcuWmdPmIfg"
+        },
+        {
+          "title": "What is SEO ? | SEO Basic | SEO Introduction | Search Engine Optimization",
+          "link": "https://www.youtube.com/shorts/Nrl7ZzvefJU",
+          "thumbnail": "https://i.ytimg.com/vi/Nrl7ZzvefJU/frame0.jpg",
+          "views_original": "8.3K views · 3mo ago",
+          "views": 8300,
+          "video_id": "Nrl7ZzvefJU"
+        },
+        {
+          "title": "Awesome SEO: The Free GitHub Repo That's Basically a Full SEO Course",
+          "link": "https://www.youtube.com/shorts/K3vRmzvvDms",
+          "thumbnail": "https://i.ytimg.com/vi/K3vRmzvvDms/frame0.jpg",
+          "views_original": "198 views · 2mo ago",
+          "views": 198,
+          "video_id": "K3vRmzvvDms"
+        },
+        {
+          "title": "SEO Explained in 1 Minute! 🚀 How Does SEO Work? #shorts",
+          "link": "https://www.youtube.com/shorts/JDA2D2vYPfE",
+          "thumbnail": "https://i.ytimg.com/vi/JDA2D2vYPfE/frame0.jpg",
+          "views_original": "8.7K views · 2w ago",
+          "views": 8700,
+          "video_id": "JDA2D2vYPfE"
+        },
+        {
+          "title": "Want to learn SEO? Don't buy a course, do this instead.. #seo #seospecialist #seocareer #learnseo",
+          "link": "https://www.youtube.com/shorts/qk1GNpwYUN4",
+          "thumbnail": "https://i.ytimg.com/vi/qk1GNpwYUN4/frame0.jpg",
+          "views_original": "380 views · 12d ago",
+          "views": 380,
+          "video_id": "qk1GNpwYUN4"
+        },
+        {
+          "title": "🔥 SEO Explained In One Minute | What Is SEO ? #Shorts #Simplilearn",
+          "link": "https://www.youtube.com/shorts/lYH0rdQW7U0",
+          "thumbnail": "https://i.ytimg.com/vi/lYH0rdQW7U0/frame0.jpg",
+          "views_original": "191K views · 2y ago",
+          "views": 191000,
+          "video_id": "lYH0rdQW7U0"
+        },
+        {
+          "title": "Best SEO Tools For 2025 #SEO #SEOtools #googlerankings",
+          "link": "https://www.youtube.com/shorts/adQhWdS5h90",
+          "thumbnail": "https://i.ytimg.com/vi/adQhWdS5h90/frame0.jpg",
+          "views_original": "398K views · 1y ago",
+          "views": 398000,
+          "video_id": "adQhWdS5h90"
+        },
+        {
+          "title": "Best vs Worst SEO Strategies To Rank #1 On Google FAST 👀",
+          "link": "https://www.youtube.com/shorts/UWnw2CikHJg",
+          "thumbnail": "https://i.ytimg.com/vi/UWnw2CikHJg/frame0.jpg",
+          "views_original": "12K views · 1mo ago",
+          "views": 12000,
+          "video_id": "UWnw2CikHJg"
+        },
+        {
+          "title": "How to do SEO when your website is new:",
+          "link": "https://www.youtube.com/shorts/XKWYFN6DbdY",
+          "thumbnail": "https://i.ytimg.com/vi/XKWYFN6DbdY/frame0.jpg",
+          "views_original": "155K views · 2y ago",
+          "views": 155000,
+          "video_id": "XKWYFN6DbdY"
+        },
+        {
+          "title": "8 SEO workflows to run instead of playing GTA 6 (Google + ChatGPT)",
+          "link": "https://www.youtube.com/shorts/dN7XitcyrwQ",
+          "thumbnail": "https://i.ytimg.com/vi/dN7XitcyrwQ/frame0.jpg",
+          "views_original": "6 views · 2h ago",
+          "views": 6,
+          "video_id": "dN7XitcyrwQ"
+        },
+        {
+          "title": "Let’s Start Learning SEO",
+          "link": "https://www.youtube.com/shorts/jEJ3niQY4NY",
+          "thumbnail": "https://i.ytimg.com/vi/jEJ3niQY4NY/frame0.jpg",
+          "views_original": "102K views · 3y ago",
+          "views": 102000,
+          "video_id": "jEJ3niQY4NY"
+        },
+        {
+          "title": "A Week of SEO Planning in 2 Prompts (ChatGPT + Claude)",
+          "link": "https://www.youtube.com/shorts/GejkqNzmPVw",
+          "thumbnail": "https://i.ytimg.com/vi/GejkqNzmPVw/frame0.jpg",
+          "views_original": "55 views · 1d ago",
+          "views": 55,
+          "video_id": "GejkqNzmPVw"
+        },
+        {
+          "title": "If Google Can't Find You, AI Can't Either #shorts",
+          "link": "https://www.youtube.com/shorts/-PocxTOu8ls",
+          "thumbnail": "https://i.ytimg.com/vi/-PocxTOu8ls/frame0.jpg",
+          "views_original": "170 views · 20h ago",
+          "views": 170,
+          "video_id": "-PocxTOu8ls"
+        },
+        {
+          "title": "🔥Salary of SEO Specialist | SEO Skills for 2026 #Shorts | Simplilearn",
+          "link": "https://www.youtube.com/shorts/2AYjYIJwPQg",
+          "thumbnail": "https://i.ytimg.com/vi/2AYjYIJwPQg/frame0.jpg",
+          "views_original": "1.2M views · 1y ago",
+          "views": 1200000,
+          "video_id": "2AYjYIJwPQg"
+        },
+        {
+          "title": "The AI Tool That Writes and Posts SEO Articles for You",
+          "link": "https://www.youtube.com/shorts/7VOutcVI-H4",
+          "thumbnail": "https://i.ytimg.com/vi/7VOutcVI-H4/frame0.jpg",
+          "views_original": "124 views · 1d ago",
+          "views": 124,
+          "video_id": "7VOutcVI-H4"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Search+Engine+Optimization+Full+Course",
+    "next": "https://www.youtube.com/results?search_query=Search%20Engine%20Optimization%20Full%20Course&sp=SBSCAQt4c1ZUcXpyYXRQc4IBCzdEUk80ckVJSERrggELTVlFNlRfZ2Q3SDCCAQtIZl9mdnpQQzVia4IBC3V6YTlHWDBFMm13ggELNVp6OFZiRml4T0mCASJQTHZKX2RYRlNwZDJ2azZyUTRSdGE1TWhESVJtYWtGYnA2ggELakY3MXB5V2x4eDSCAQtfczJoN1gtYzJqRYIBIlBMalZMWW1ybG1qR2ROeElCSWRhREVIdEk0Z0F4YVlvcTGCAQtFSmo0Q3B6YXdQSYIBIlBMRWlFQXEyVmtVVUpjUnpEUkxTOTBQdGlSUUlEY1ZfN0GCAQtvSS1RdzRyWlYtUYIBIlBMdkpfZFhGU3BkMnVIdEdvSGY4SzA2ZWJyLVRJcmdNMEeCAQtPWVJrSUdhUDgwTYIBC1AtdlBsUTdHbVR3ggELWktabkRPUlIwZHOCAQtEdndTN2NWOUdtUYIBC0pKZmpRaDFnSW4wggELREhUdlBiN0FuTUmyAQYKBAgbEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQt4c1ZUcXpyYXRQc4IBCzdEUk80ckVJSERrggELTVlFNlRfZ2Q3SDCCAQtIZl9mdnpQQzVia4IBC3V6YTlHWDBFMm13ggELNVp6OFZiRml4T0mCASJQTHZKX2RYRlNwZDJ2azZyUTRSdGE1TWhESVJtYWtGYnA2ggELakY3MXB5V2x4eDSCAQtfczJoN1gtYzJqRYIBIlBMalZMWW1ybG1qR2ROeElCSWRhREVIdEk0Z0F4YVlvcTGCAQtFSmo0Q3B6YXdQSYIBIlBMRWlFQXEyVmtVVUpjUnpEUkxTOTBQdGlSUUlEY1ZfN0GCAQtvSS1RdzRyWlYtUYIBIlBMdkpfZFhGU3BkMnVIdEdvSGY4SzA2ZWJyLVRJcmdNMEeCAQtPWVJrSUdhUDgwTYIBC1AtdlBsUTdHbVR3ggELWktabkRPUlIwZHOCAQtEdndTN2NWOUdtUYIBC0pKZmpRaDFnSW4wggELREhUdlBiN0FuTUmyAQYKBAgbEALqAQQIAhAZ"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&search_query=Search+Engine+Optimization+Full+Course",
+    "next": "https://serpapi.com/search.json?engine=youtube&search_query=Search+Engine+Optimization+Full+Course&sp=SBSCAQt4c1ZUcXpyYXRQc4IBCzdEUk80ckVJSERrggELTVlFNlRfZ2Q3SDCCAQtIZl9mdnpQQzVia4IBC3V6YTlHWDBFMm13ggELNVp6OFZiRml4T0mCASJQTHZKX2RYRlNwZDJ2azZyUTRSdGE1TWhESVJtYWtGYnA2ggELakY3MXB5V2x4eDSCAQtfczJoN1gtYzJqRYIBIlBMalZMWW1ybG1qR2ROeElCSWRhREVIdEk0Z0F4YVlvcTGCAQtFSmo0Q3B6YXdQSYIBIlBMRWlFQXEyVmtVVUpjUnpEUkxTOTBQdGlSUUlEY1ZfN0GCAQtvSS1RdzRyWlYtUYIBIlBMdkpfZFhGU3BkMnVIdEdvSGY4SzA2ZWJyLVRJcmdNMEeCAQtPWVJrSUdhUDgwTYIBC1AtdlBsUTdHbVR3ggELWktabkRPUlIwZHOCAQtEdndTN2NWOUdtUYIBC0pKZmpRaDFnSW4wggELREhUdlBiN0FuTUmyAQYKBAgbEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQt4c1ZUcXpyYXRQc4IBCzdEUk80ckVJSERrggELTVlFNlRfZ2Q3SDCCAQtIZl9mdnpQQzVia4IBC3V6YTlHWDBFMm13ggELNVp6OFZiRml4T0mCASJQTHZKX2RYRlNwZDJ2azZyUTRSdGE1TWhESVJtYWtGYnA2ggELakY3MXB5V2x4eDSCAQtfczJoN1gtYzJqRYIBIlBMalZMWW1ybG1qR2ROeElCSWRhREVIdEk0Z0F4YVlvcTGCAQtFSmo0Q3B6YXdQSYIBIlBMRWlFQXEyVmtVVUpjUnpEUkxTOTBQdGlSUUlEY1ZfN0GCAQtvSS1RdzRyWlYtUYIBIlBMdkpfZFhGU3BkMnVIdEdvSGY4SzA2ZWJyLVRJcmdNMEeCAQtPWVJrSUdhUDgwTYIBC1AtdlBsUTdHbVR3ggELWktabkRPUlIwZHOCAQtEdndTN2NWOUdtUYIBC0pKZmpRaDFnSW4wggELREhUdlBiN0FuTUmyAQYKBAgbEALqAQQIAhAZ"
+  }
+}

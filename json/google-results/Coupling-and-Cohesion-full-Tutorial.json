@@ -1,0 +1,435 @@
+{
+  "search_metadata": {
+    "id": "6b17fda167e83331befadb1a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/_8OClaZgy93aYV1TTXKPZgE_kw6HFAPOYzca3Ww6ibI/6b17fda167e83331befadb1a.json",
+    "markdown_endpoint": "https://serpapi.com/searches/_8OClaZgy93aYV1TTXKPZgE_kw6HFAPOYzca3Ww6ibI/6b17fda167e83331befadb1a.md",
+    "created_at": "2026-12-08 12:52:49 UTC",
+    "processed_at": "2026-12-08 12:52:49 UTC",
+    "google_url": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&oq=Coupling+and+Cohesion+Full+Tutorial&hl=hi&gl=in&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIFSW5kaWE",
+    "raw_html_file": "https://serpapi.com/searches/_8OClaZgy93aYV1TTXKPZgE_kw6HFAPOYzca3Ww6ibI/6b17fda167e83331befadb1a.html",
+    "total_time_taken": 0.76
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Coupling and Cohesion Full Tutorial",
+    "location_requested": "India",
+    "location_used": "India",
+    "google_domain": "google.co.in",
+    "hl": "hi",
+    "gl": "in",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Coupling and Cohesion Full Tutorial",
+    "total_results": 131,
+    "time_taken_displayed": 0.19,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Coupling and Cohesion Explained",
+      "link": "https://www.youtube.com/watch?v=7pdrZDqEPIw",
+      "thumbnail": "https://serpapi.com/searches/6b17fda167e83331befadb1a/images/6KcN4GFrQLXGj8Fb0Cdn-1bagX_eJNkLoWEwjfLVjSo.jpg",
+      "channel": "Gui Ferreira",
+      "duration": "11:43",
+      "platform": "YouTube",
+      "date": "2 अप्रैल 2024",
+      "snippet": "Coupling measures module dependency, while cohesion measures internal class fit. Balance them for maintainable, flexible code."
+    },
+    {
+      "position": 2,
+      "title": "Differences between Coupling and Cohesion",
+      "link": "https://www.youtube.com/watch?v=LE8Hh7igSdA",
+      "thumbnail": "https://serpapi.com/searches/6b17fda167e83331befadb1a/images/hbQviKj14S27dN8pu7hP9QsGDUaegpHB-PEJw9nhT6M.jpg",
+      "channel": "CS Engineering Gyan",
+      "duration": "4:01",
+      "platform": "YouTube",
+      "date": "17 अप्रैल 2024",
+      "snippet": "कपलिंग इंटर-मॉड्यूल कनेक्शन है, कोहेजन इंट्रा-मॉड्यूल। लूज कपलिंग और हाई कोहेजन बेहतर सॉफ्टवेयर बनाते हैं।",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcR2sECGS3qyaI0nodrKfa7CgsSSC0AQlPkHZQ"
+    },
+    {
+      "position": 3,
+      "title": "Coupling and Cohesion used in Software Engineering",
+      "link": "https://www.youtube.com/watch?v=V6q1X-B7Ht0",
+      "thumbnail": "https://serpapi.com/searches/6b17fda167e83331befadb1a/images/k1FXOGlIm-QtIb3KQL0bZ8WUzcjgh8Y7-8Sj9CJxYCs.jpg",
+      "channel": "WIT Solapur - Professional Learning Community",
+      "duration": "10:18",
+      "platform": "YouTube",
+      "date": "12 फ़र॰ 2025",
+      "snippet": "Coupling measures module interdependence; cohesion measures elements working together. Low coupling and high cohesion improve software design."
+    }
+  ],
+  "ai_overview": {
+    "page_token": "V2OcCnicjVFdjpswGJR6id7AL9kkQMgmjWRVhmXzt8mG7JImfUHGGHDAGLAJIY97k0p96mF6gN6lUtG2B-jDp9GMRt83-ubte8by9NcHLVGqkLPhsGmaQSxEnNEBEQOWD7FsczKMRCYrknyWoq4IZSEkSSU4BX_5PzYQAYgzyHKQZDBhoL3AESASaoAyKCLtiE2DLU48LZXcGfJmM9cF7_uhH3E14zjM7nwWzixjpdrwzu8EMaMhKKEt6qJLGvdwHvZskVDJRN57rLOs91orUTGcAZ5VAmp4Qm_xYZ820cYo9oJSOr3V65abZeDR29YsD9Yqyatibb8cjcDvn8eNXunLOTpfTvvWKa448F49FhnzUd7UeVEHJa0353x0Lsc7suTRQfWz2lzS1b0TXz315G3taJyIh6q9LZyEX9LRLj2GX933PBJuJ6WzmcuTN10CXhFoI2TGaOuiLwhhZDVoFVtojax92eETslAgLOQuTsh9iLsRyEVAEuxTeYFkRMOJOdWxpt-PjTAAPFZtAU0dyLyCOiBY0VhULZQUd231dU0HFxp2T0m8tdOct5_ql-cJeT6hq7dKuXhcHEq-cRx3bMZu51RQ_y_rYMB-kIp210Ifq5_px9_f_gA3I8xL",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=V2OcCnicjVFdjpswGJR6id7AL9kkQMgmjWRVhmXzt8mG7JImfUHGGHDAGLAJIY97k0p96mF6gN6lUtG2B-jDp9GMRt83-ubte8by9NcHLVGqkLPhsGmaQSxEnNEBEQOWD7FsczKMRCYrknyWoq4IZSEkSSU4BX_5PzYQAYgzyHKQZDBhoL3AESASaoAyKCLtiE2DLU48LZXcGfJmM9cF7_uhH3E14zjM7nwWzixjpdrwzu8EMaMhKKEt6qJLGvdwHvZskVDJRN57rLOs91orUTGcAZ5VAmp4Qm_xYZ820cYo9oJSOr3V65abZeDR29YsD9Yqyatibb8cjcDvn8eNXunLOTpfTvvWKa448F49FhnzUd7UeVEHJa0353x0Lsc7suTRQfWz2lzS1b0TXz315G3taJyIh6q9LZyEX9LRLj2GX933PBJuJ6WzmcuTN10CXhFoI2TGaOuiLwhhZDVoFVtojax92eETslAgLOQuTsh9iLsRyEVAEuxTeYFkRMOJOdWxpt-PjTAAPFZtAU0dyLyCOiBY0VhULZQUd231dU0HFxp2T0m8tdOct5_ql-cJeT6hq7dKuXhcHEq-cRx3bMZu51RQ_y_rYMB-kIp210Ifq5_px9_f_gA3I8xL"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Coupling and Cohesion - Software Engineering",
+      "link": "https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/&usg=AOvVaw3pvQuoSN9QvvsPTBeU09_4",
+      "displayed_link": "https://www.geeksforgeeks.org › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwujUQvjUUujEUvjUUujUUujUUujUUvjUYvjUYvjUYujUUvjUUvjUYwi0MvjUYvjUaDgY7PAAAAEXRSTlMACRRIe7hrNKX_21qN6SD0zVxKFHYAAACqSURBVHgB3Y8FkgMgEASxlcGW_7_2sPPkAUmjXei4t8N7_0RCTETEclZkSZK7HhSbXJbUI43PaiejxHWgzVUFpqRh9R6V0levaD7C0pYS3C9kgAc0uIdUEIx_hRh4As9FQssHg-GHrEWF9kWYb9Z8pceBlYzR4o5bDZ1X2kUy6yvmQK5RmAzVBUKrRYoaTtCY10uGrTKOfEUKqQGg4rdwnpLZ_0zkfskr8gHhwgjM82lwXwAAAABJRU5ErkJggg.png",
+      "date": "24 अप्रैल 2025",
+      "snippet": "Coupling refers to the degree of interdependence between software modules. High coupling means that modules are closely connected and changes in ...",
+      "snippet_highlighted_words": [
+        "Coupling refers to the degree of interdependence between software modules"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What is Coupling and Cohesion?",
+            "link": "https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/#what-is-coupling-and-cohesion"
+          },
+          {
+            "title": "Types of Coupling",
+            "link": "https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/#types-of-coupling"
+          },
+          {
+            "title": "Types of Cohesion",
+            "link": "https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/#types-of-cohesion"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Coupling refers to the degree of interdependence between software modules. High coupling means that modules are closely connected and changes in ...",
+          "source_info_link": "https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwujUQvjUUujEUvjUUujUUujUUujUUvjUYvjUYvjUYujUUvjUUvjUYwi0MvjUYvjUaDgY7PAAAAEXRSTlMACRRIe7hrNKX_21qN6SD0zVxKFHYAAACqSURBVHgB3Y8FkgMgEASxlcGW_7_2sPPkAUmjXei4t8N7_0RCTETEclZkSZK7HhSbXJbUI43PaiejxHWgzVUFpqRh9R6V0levaD7C0pYS3C9kgAc0uIdUEIx_hRh4As9FQssHg-GHrEWF9kWYb9Z8pceBlYzR4o5bDZ1X2kUy6yvmQK5RmAzVBUKrRYoaTtCY10uGrTKOfEUKqQGg4rdwnpLZ_0zkfskr8gHhwgjM82lwXwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=Cl5odHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9zb2Z0d2FyZS1lbmdpbmVlcmluZy9zb2Z0d2FyZS1lbmdpbmVlcmluZy1jb3VwbGluZy1hbmQtY29oZXNpb24vEgQaAggAGpEIEgIIARoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA6wcIABAAGAAgACp4Cghjb3VwbGluZxVU4p9AGgljb3VwbGluZ3MaD-CkleCkn-Ckv-CkguCklxoS4KSV4KSq4KSy4KS_4KSC4KSXGg_gpJXgpKrgpLLgpY3gpLgaEuCkleClieCksuCkv-CkguCklxoS4KSV4KWL4KSa4KS_4KSC4KSXKgoKA2FuZBUAAAAAKrQBCghjb2hlc2lvbhW3Co9AGghjb2hlc2l2ZRoJY29oZXNpw7NuGgljb2jDqXNpb24aFeCkleCksOCli-CkuOCkv-Ckk-CkghoV4KSV4KS54KWH4KS44KS_4KST4KSCGg_gpJXgpYfgpLjgpYDgpKgaEuCkleCli-CkueClh-CktuCkqBoS4KSV4KWL4KS54KWH4KS44KSoGg1pdjtkO2NvaGVzaW9uGg1pdjtkO2NvaGVzaXZlKlsKBGZ1bGwVUORPPhoDYWxsGghjb21wbGV0ZRoFZnVsbHkaBXRvdGFsGgngpKvgpYHgpLIaDGZ1bGx0dXRvcmlhbBoJaXY7ZDtmdWxsGg1pdjtkO2NvbXBsZXRlKv0BCgh0dXRvcmlhbBUh8I0_GgZjb3Vyc2UaB2V4YW1wbGUaBWd1aWRlGgVub3RlcxoJdHV0b3JpYWxzGgV2aWRlbxoLd2Fsa3Rocm91Z2gaGOCkn-ClgeCkn-Cli-CksOCkv-CkheCkshoe4KSf4KWN4KSv4KWC4KSf4KWL4KSw4KS_4KSv4KSyGgxmdWxsdHV0b3JpYWwaDWl2O2Q7dHV0b3JpYWwaC2l2O2Q7Y291cnNlGgxpdjtkO2V4YW1wbGUaCml2O2Q7Z3VpZGUaBmxlc3NvbhoIdHJhaW5pbmcaB3lvdXR1YmUaDGluc3RydWN0aW9ucxoHY291cnNlczJeaHR0cHM6Ly93d3cuZ2Vla3Nmb3JnZWVrcy5vcmcvc29mdHdhcmUtZW5naW5lZXJpbmcvc29mdHdhcmUtZW5naW5lZXJpbmctY291cGxpbmctYW5kLWNvaGVzaW9uLzozPGI-Q291cGxpbmcgYW5kIENvaGVzaW9uPC9iPiAtIFNvZnR3YXJlIEVuZ2luZWVyaW5nQqABPGI-Q291cGxpbmcgcmVmZXJzIHRvIHRoZSBkZWdyZWUgb2YgaW50ZXJkZXBlbmRlbmNlIGJldHdlZW4gc29mdHdhcmUgbW9kdWxlczwvYj4uIEhpZ2ggY291cGxpbmcgbWVhbnMgdGhhdCBtb2R1bGVzIGFyZSBjbG9zZWx5IGNvbm5lY3RlZCBhbmQgY2hhbmdlcyBpbiZuYnNwOy4uLkoDYW5kUgNhbGxSBXZpZGVvIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=Cl5odHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9zb2Z0d2FyZS1lbmdpbmVlcmluZy9zb2Z0d2FyZS1lbmdpbmVlcmluZy1jb3VwbGluZy1hbmQtY29oZXNpb24vEgQaAggAGpEIEgIIARoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA6wcIABAAGAAgACp4Cghjb3VwbGluZxVU4p9AGgljb3VwbGluZ3MaD-CkleCkn-Ckv-CkguCklxoS4KSV4KSq4KSy4KS_4KSC4KSXGg_gpJXgpKrgpLLgpY3gpLgaEuCkleClieCksuCkv-CkguCklxoS4KSV4KWL4KSa4KS_4KSC4KSXKgoKA2FuZBUAAAAAKrQBCghjb2hlc2lvbhW3Co9AGghjb2hlc2l2ZRoJY29oZXNpw7NuGgljb2jDqXNpb24aFeCkleCksOCli-CkuOCkv-Ckk-CkghoV4KSV4KS54KWH4KS44KS_4KST4KSCGg_gpJXgpYfgpLjgpYDgpKgaEuCkleCli-CkueClh-CktuCkqBoS4KSV4KWL4KS54KWH4KS44KSoGg1pdjtkO2NvaGVzaW9uGg1pdjtkO2NvaGVzaXZlKlsKBGZ1bGwVUORPPhoDYWxsGghjb21wbGV0ZRoFZnVsbHkaBXRvdGFsGgngpKvgpYHgpLIaDGZ1bGx0dXRvcmlhbBoJaXY7ZDtmdWxsGg1pdjtkO2NvbXBsZXRlKv0BCgh0dXRvcmlhbBUh8I0_GgZjb3Vyc2UaB2V4YW1wbGUaBWd1aWRlGgVub3RlcxoJdHV0b3JpYWxzGgV2aWRlbxoLd2Fsa3Rocm91Z2gaGOCkn-ClgeCkn-Cli-CksOCkv-CkheCkshoe4KSf4KWN4KSv4KWC4KSf4KWL4KSw4KS_4KSv4KSyGgxmdWxsdHV0b3JpYWwaDWl2O2Q7dHV0b3JpYWwaC2l2O2Q7Y291cnNlGgxpdjtkO2V4YW1wbGUaCml2O2Q7Z3VpZGUaBmxlc3NvbhoIdHJhaW5pbmcaB3lvdXR1YmUaDGluc3RydWN0aW9ucxoHY291cnNlczJeaHR0cHM6Ly93d3cuZ2Vla3Nmb3JnZWVrcy5vcmcvc29mdHdhcmUtZW5naW5lZXJpbmcvc29mdHdhcmUtZW5naW5lZXJpbmctY291cGxpbmctYW5kLWNvaGVzaW9uLzozPGI-Q291cGxpbmcgYW5kIENvaGVzaW9uPC9iPiAtIFNvZnR3YXJlIEVuZ2luZWVyaW5nQqABPGI-Q291cGxpbmcgcmVmZXJzIHRvIHRoZSBkZWdyZWUgb2YgaW50ZXJkZXBlbmRlbmNlIGJldHdlZW4gc29mdHdhcmUgbW9kdWxlczwvYj4uIEhpZ2ggY291cGxpbmcgbWVhbnMgdGhhdCBtb2R1bGVzIGFyZSBjbG9zZWx5IGNvbm5lY3RlZCBhbmQgY2hhbmdlcyBpbiZuYnNwOy4uLkoDYW5kUgNhbGxSBXZpZGVvIgIQAUgAWABoAA",
+      "source": "GeeksforGeeks"
+    },
+    {
+      "position": 2,
+      "title": "Coupling and Cohesion in Software Engineering",
+      "link": "https://www.scaler.com/topics/cohesion-and-coupling-in-software-engineering/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.scaler.com/topics/cohesion-and-coupling-in-software-engineering/&usg=AOvVaw0WIrDNWp8OLmM0utLvwTS7",
+      "displayed_link": "https://www.scaler.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEVHcEwAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8lN1nF3AAAADnRSTlMACXLY_074xDCzHQ-ohbJlNZQAAADNSURBVHgBlc-hDsIwFIXhi0NuYgl-EreQzYBaUz81EiTNCAK1ABoFYnYEgSegxmuQPRSnvR1pJSdVX_40uWQ2isUwhigVUijz_ADjYOaBFwg_wEyQHXkHhihbXnilBgQ3sntqQFC4gKAlFxCcfIj3L15nIZ33vKkFJSpVSaXE5we8v0DiinQACdjwFQwLwDYgOlvICw0d0cNCEliwBQIPSgTuH5MagYZ3GBpoEGjI731_BYxNABAVBmiSzgKvrVfkgswQeMUagVfsAtL7AsvShgzY9YNEAAAAAElFTkSuQmCC.png",
+      "date": "10 अक्टू॰ 2025",
+      "snippet": "Coupling defines the interdependence of modules, while cohesion measures the unity of components. Achieving low coupling and high cohesion ...",
+      "snippet_highlighted_words": [
+        "Coupling defines the interdependence of modules"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Coupling defines the interdependence of modules, while cohesion measures the unity of components. Achieving low coupling and high cohesion ...",
+          "source_info_link": "https://www.scaler.com/topics/cohesion-and-coupling-in-software-engineering/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEVHcEwAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8kAQ8lN1nF3AAAADnRSTlMACXLY_074xDCzHQ-ohbJlNZQAAADNSURBVHgBlc-hDsIwFIXhi0NuYgl-EreQzYBaUz81EiTNCAK1ABoFYnYEgSegxmuQPRSnvR1pJSdVX_40uWQ2isUwhigVUijz_ADjYOaBFwg_wEyQHXkHhihbXnilBgQ3sntqQFC4gKAlFxCcfIj3L15nIZ33vKkFJSpVSaXE5we8v0DiinQACdjwFQwLwDYgOlvICw0d0cNCEliwBQIPSgTuH5MagYZ3GBpoEGjI731_BYxNABAVBmiSzgKvrVfkgswQeMUagVfsAtL7AsvShgzY9YNEAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CkxodHRwczovL3d3dy5zY2FsZXIuY29tL3RvcGljcy9jb2hlc2lvbi1hbmQtY291cGxpbmctaW4tc29mdHdhcmUtZW5naW5lZXJpbmcvEgQaAggAGokIEgIIABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA4wcIABAAGAAgACp4Cghjb3VwbGluZxXqSYdAGgljb3VwbGluZ3MaD-CkleCkn-Ckv-CkguCklxoS4KSV4KSq4KSy4KS_4KSC4KSXGg_gpJXgpKrgpLLgpY3gpLgaEuCkleClieCksuCkv-CkguCklxoS4KSV4KWL4KSa4KS_4KSC4KSXKgoKA2FuZBUAAAAAKrQBCghjb2hlc2lvbhXsXoRAGghjb2hlc2l2ZRoJY29oZXNpw7NuGgljb2jDqXNpb24aFeCkleCksOCli-CkuOCkv-Ckk-CkghoV4KSV4KS54KWH4KS44KS_4KST4KSCGg_gpJXgpYfgpLjgpYDgpKgaEuCkleCli-CkueClh-CktuCkqBoS4KSV4KWL4KS54KWH4KS44KSoGg1pdjtkO2NvaGVzaW9uGg1pdjtkO2NvaGVzaXZlKlsKBGZ1bGwVS3AjPxoDYWxsGghjb21wbGV0ZRoFZnVsbHkaBXRvdGFsGgngpKvgpYHgpLIaDGZ1bGx0dXRvcmlhbBoJaXY7ZDtmdWxsGg1pdjtkO2NvbXBsZXRlKv0BCgh0dXRvcmlhbBXyVGU_GgZjb3Vyc2UaB2V4YW1wbGUaBWd1aWRlGgVub3RlcxoJdHV0b3JpYWxzGgV2aWRlbxoLd2Fsa3Rocm91Z2gaGOCkn-ClgeCkn-Cli-CksOCkv-CkheCkshoe4KSf4KWN4KSv4KWC4KSf4KWL4KSw4KS_4KSv4KSyGgxmdWxsdHV0b3JpYWwaDWl2O2Q7dHV0b3JpYWwaC2l2O2Q7Y291cnNlGgxpdjtkO2V4YW1wbGUaCml2O2Q7Z3VpZGUaBmxlc3NvbhoIdHJhaW5pbmcaB3lvdXR1YmUaDGluc3RydWN0aW9ucxoHY291cnNlczJMaHR0cHM6Ly93d3cuc2NhbGVyLmNvbS90b3BpY3MvY29oZXNpb24tYW5kLWNvdXBsaW5nLWluLXNvZnR3YXJlLWVuZ2luZWVyaW5nLzpDU29mdHdhcmUgRW5naW5lZXJpbmcgfCA8Yj5Db3VwbGluZyBhbmQgQ29oZXNpb248L2I-IC0gU2NhbGVyIFRvcGljc0KaATxiPkNvdXBsaW5nIGRlZmluZXMgdGhlIGludGVyZGVwZW5kZW5jZSBvZiBtb2R1bGVzPC9iPiwgd2hpbGUgY29oZXNpb24gbWVhc3VyZXMgdGhlIHVuaXR5IG9mIGNvbXBvbmVudHMuIEFjaGlldmluZyBsb3cgY291cGxpbmcgYW5kIGhpZ2ggY29oZXNpb24mbmJzcDsuLi5KA2FuZFIFdmlkZW9SA2FsbCICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CkxodHRwczovL3d3dy5zY2FsZXIuY29tL3RvcGljcy9jb2hlc2lvbi1hbmQtY291cGxpbmctaW4tc29mdHdhcmUtZW5naW5lZXJpbmcvEgQaAggAGokIEgIIABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA4wcIABAAGAAgACp4Cghjb3VwbGluZxXqSYdAGgljb3VwbGluZ3MaD-CkleCkn-Ckv-CkguCklxoS4KSV4KSq4KSy4KS_4KSC4KSXGg_gpJXgpKrgpLLgpY3gpLgaEuCkleClieCksuCkv-CkguCklxoS4KSV4KWL4KSa4KS_4KSC4KSXKgoKA2FuZBUAAAAAKrQBCghjb2hlc2lvbhXsXoRAGghjb2hlc2l2ZRoJY29oZXNpw7NuGgljb2jDqXNpb24aFeCkleCksOCli-CkuOCkv-Ckk-CkghoV4KSV4KS54KWH4KS44KS_4KST4KSCGg_gpJXgpYfgpLjgpYDgpKgaEuCkleCli-CkueClh-CktuCkqBoS4KSV4KWL4KS54KWH4KS44KSoGg1pdjtkO2NvaGVzaW9uGg1pdjtkO2NvaGVzaXZlKlsKBGZ1bGwVS3AjPxoDYWxsGghjb21wbGV0ZRoFZnVsbHkaBXRvdGFsGgngpKvgpYHgpLIaDGZ1bGx0dXRvcmlhbBoJaXY7ZDtmdWxsGg1pdjtkO2NvbXBsZXRlKv0BCgh0dXRvcmlhbBXyVGU_GgZjb3Vyc2UaB2V4YW1wbGUaBWd1aWRlGgVub3RlcxoJdHV0b3JpYWxzGgV2aWRlbxoLd2Fsa3Rocm91Z2gaGOCkn-ClgeCkn-Cli-CksOCkv-CkheCkshoe4KSf4KWN4KSv4KWC4KSf4KWL4KSw4KS_4KSv4KSyGgxmdWxsdHV0b3JpYWwaDWl2O2Q7dHV0b3JpYWwaC2l2O2Q7Y291cnNlGgxpdjtkO2V4YW1wbGUaCml2O2Q7Z3VpZGUaBmxlc3NvbhoIdHJhaW5pbmcaB3lvdXR1YmUaDGluc3RydWN0aW9ucxoHY291cnNlczJMaHR0cHM6Ly93d3cuc2NhbGVyLmNvbS90b3BpY3MvY29oZXNpb24tYW5kLWNvdXBsaW5nLWluLXNvZnR3YXJlLWVuZ2luZWVyaW5nLzpDU29mdHdhcmUgRW5naW5lZXJpbmcgfCA8Yj5Db3VwbGluZyBhbmQgQ29oZXNpb248L2I-IC0gU2NhbGVyIFRvcGljc0KaATxiPkNvdXBsaW5nIGRlZmluZXMgdGhlIGludGVyZGVwZW5kZW5jZSBvZiBtb2R1bGVzPC9iPiwgd2hpbGUgY29oZXNpb24gbWVhc3VyZXMgdGhlIHVuaXR5IG9mIGNvbXBvbmVudHMuIEFjaGlldmluZyBsb3cgY291cGxpbmcgYW5kIGhpZ2ggY29oZXNpb24mbmJzcDsuLi5KA2FuZFIFdmlkZW9SA2FsbCICEAFIAFgAaAA",
+      "source": "Scaler"
+    },
+    {
+      "position": 3,
+      "title": "Cohesion and Coupling in Software with Examples",
+      "link": "https://thevaluable.dev/cohesion-coupling-guide-examples/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://thevaluable.dev/cohesion-coupling-guide-examples/&usg=AOvVaw1FnYA4VJX2EexDAvNHXCQ5",
+      "displayed_link": "https://thevaluable.dev › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC6E-JdAAAAFXRSTlMACBAdmoBGsml3_zz0vzYo5dPskYUWoH6CAAAAoklEQVR4AeVQhxHEIAwzPVHosP-sj_H3FaJrrtJJdDMoTQxjnSKtflc-HLs4YYmO4L_WV4jYS5Xg1xLRZhIUG4HqdxnbovcdiKOwylhlc-bJ6uS8A3UaakA_ZUU6xUuqPCKQKDHFU-GKSUllTuYjMyvQLSvQxCkrx3zDsAJTdL9YW9w3vgKRz0XBbisegTu2Eq7_EKyY_QtB4lPOGi45vnvhARQyBllcIfEBAAAAAElFTkSuQmCC.png",
+      "date": "27 मार्च 2022",
+      "snippet": "Let's explore the concepts of cohesion and coupling in depth: why they are so important, and how to concretely apply them.",
+      "snippet_highlighted_words": [
+        "how to concretely apply them"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "The Origins of Cohesion and...",
+            "link": "https://thevaluable.dev/cohesion-coupling-guide-examples/#the-origins-of-cohesion-and-coupling"
+          },
+          {
+            "title": "Modules",
+            "link": "https://thevaluable.dev/cohesion-coupling-guide-examples/#modules"
+          },
+          {
+            "title": "Coupling",
+            "link": "https://thevaluable.dev/cohesion-coupling-guide-examples/#coupling"
+          },
+          {
+            "title": "Coupling With Third Party",
+            "link": "https://thevaluable.dev/cohesion-coupling-guide-examples/#coupling-with-third-party"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Let's explore the concepts of cohesion and coupling in depth: why they are so important, and how to concretely apply them.",
+          "source_info_link": "https://thevaluable.dev/cohesion-coupling-guide-examples/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC6E-JdAAAAFXRSTlMACBAdmoBGsml3_zz0vzYo5dPskYUWoH6CAAAAoklEQVR4AeVQhxHEIAwzPVHosP-sj_H3FaJrrtJJdDMoTQxjnSKtflc-HLs4YYmO4L_WV4jYS5Xg1xLRZhIUG4HqdxnbovcdiKOwylhlc-bJ6uS8A3UaakA_ZUU6xUuqPCKQKDHFU-GKSUllTuYjMyvQLSvQxCkrx3zDsAJTdL9YW9w3vgKRz0XBbisegTu2Eq7_EKyY_QtB4lPOGi45vnvhARQyBllcIfEBAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL3RoZXZhbHVhYmxlLmRldi9jb2hlc2lvbi1jb3VwbGluZy1ndWlkZS1leGFtcGxlcy8SBBoCCAAa2wcSAggAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkC1BwgAEAAYACAAKngKCGNvdXBsaW5nFcIUqEAaCWNvdXBsaW5ncxoP4KSV4KSf4KS_4KSC4KSXGhLgpJXgpKrgpLLgpL_gpILgpJcaD-CkleCkquCksuCljeCkuBoS4KSV4KWJ4KSy4KS_4KSC4KSXGhLgpJXgpYvgpJrgpL_gpILgpJcqCgoDYW5kFQAAAAAqtAEKCGNvaGVzaW9uFQjzo0AaCGNvaGVzaXZlGgljb2hlc2nDs24aCWNvaMOpc2lvbhoV4KSV4KSw4KWL4KS44KS_4KST4KSCGhXgpJXgpLngpYfgpLjgpL_gpJPgpIIaD-CkleClh-CkuOClgOCkqBoS4KSV4KWL4KS54KWH4KS24KSoGhLgpJXgpYvgpLngpYfgpLjgpKgaDWl2O2Q7Y29oZXNpb24aDWl2O2Q7Y29oZXNpdmUqWwoEZnVsbBWd8_89GgNhbGwaCGNvbXBsZXRlGgVmdWxseRoFdG90YWwaCeCkq-ClgeCkshoMZnVsbHR1dG9yaWFsGglpdjtkO2Z1bGwaDWl2O2Q7Y29tcGxldGUq_QEKCHR1dG9yaWFsFQAAAAAaBmNvdXJzZRoHZXhhbXBsZRoFZ3VpZGUaBW5vdGVzGgl0dXRvcmlhbHMaBXZpZGVvGgt3YWxrdGhyb3VnaBoY4KSf4KWB4KSf4KWL4KSw4KS_4KSF4KSyGh7gpJ_gpY3gpK_gpYLgpJ_gpYvgpLDgpL_gpK_gpLIaDGZ1bGx0dXRvcmlhbBoNaXY7ZDt0dXRvcmlhbBoLaXY7ZDtjb3Vyc2UaDGl2O2Q7ZXhhbXBsZRoKaXY7ZDtndWlkZRoGbGVzc29uGgh0cmFpbmluZxoHeW91dHViZRoMaW5zdHJ1Y3Rpb25zGgdjb3Vyc2VzMjlodHRwczovL3RoZXZhbHVhYmxlLmRldi9jb2hlc2lvbi1jb3VwbGluZy1ndWlkZS1leGFtcGxlcy86PTxiPkNvaGVzaW9uPC9iPiBhbmQgPGI-Q291cGxpbmc8L2I-IGluIFNvZnR3YXJlIHdpdGggRXhhbXBsZXNChQFMZXQmIzM5O3MgZXhwbG9yZSB0aGUgY29uY2VwdHMgb2YgY29oZXNpb24gYW5kIGNvdXBsaW5nIGluIGRlcHRoOiB3aHkgdGhleSBhcmUgc28gaW1wb3J0YW50LCBhbmQgPGI-aG93IHRvIGNvbmNyZXRlbHkgYXBwbHkgdGhlbTwvYj4uSgNhbmRSBXZpZGVvUgNhbGwiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CjlodHRwczovL3RoZXZhbHVhYmxlLmRldi9jb2hlc2lvbi1jb3VwbGluZy1ndWlkZS1leGFtcGxlcy8SBBoCCAAa2wcSAggAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkC1BwgAEAAYACAAKngKCGNvdXBsaW5nFcIUqEAaCWNvdXBsaW5ncxoP4KSV4KSf4KS_4KSC4KSXGhLgpJXgpKrgpLLgpL_gpILgpJcaD-CkleCkquCksuCljeCkuBoS4KSV4KWJ4KSy4KS_4KSC4KSXGhLgpJXgpYvgpJrgpL_gpILgpJcqCgoDYW5kFQAAAAAqtAEKCGNvaGVzaW9uFQjzo0AaCGNvaGVzaXZlGgljb2hlc2nDs24aCWNvaMOpc2lvbhoV4KSV4KSw4KWL4KS44KS_4KST4KSCGhXgpJXgpLngpYfgpLjgpL_gpJPgpIIaD-CkleClh-CkuOClgOCkqBoS4KSV4KWL4KS54KWH4KS24KSoGhLgpJXgpYvgpLngpYfgpLjgpKgaDWl2O2Q7Y29oZXNpb24aDWl2O2Q7Y29oZXNpdmUqWwoEZnVsbBWd8_89GgNhbGwaCGNvbXBsZXRlGgVmdWxseRoFdG90YWwaCeCkq-ClgeCkshoMZnVsbHR1dG9yaWFsGglpdjtkO2Z1bGwaDWl2O2Q7Y29tcGxldGUq_QEKCHR1dG9yaWFsFQAAAAAaBmNvdXJzZRoHZXhhbXBsZRoFZ3VpZGUaBW5vdGVzGgl0dXRvcmlhbHMaBXZpZGVvGgt3YWxrdGhyb3VnaBoY4KSf4KWB4KSf4KWL4KSw4KS_4KSF4KSyGh7gpJ_gpY3gpK_gpYLgpJ_gpYvgpLDgpL_gpK_gpLIaDGZ1bGx0dXRvcmlhbBoNaXY7ZDt0dXRvcmlhbBoLaXY7ZDtjb3Vyc2UaDGl2O2Q7ZXhhbXBsZRoKaXY7ZDtndWlkZRoGbGVzc29uGgh0cmFpbmluZxoHeW91dHViZRoMaW5zdHJ1Y3Rpb25zGgdjb3Vyc2VzMjlodHRwczovL3RoZXZhbHVhYmxlLmRldi9jb2hlc2lvbi1jb3VwbGluZy1ndWlkZS1leGFtcGxlcy86PTxiPkNvaGVzaW9uPC9iPiBhbmQgPGI-Q291cGxpbmc8L2I-IGluIFNvZnR3YXJlIHdpdGggRXhhbXBsZXNChQFMZXQmIzM5O3MgZXhwbG9yZSB0aGUgY29uY2VwdHMgb2YgY29oZXNpb24gYW5kIGNvdXBsaW5nIGluIGRlcHRoOiB3aHkgdGhleSBhcmUgc28gaW1wb3J0YW50LCBhbmQgPGI-aG93IHRvIGNvbmNyZXRlbHkgYXBwbHkgdGhlbTwvYj4uSgNhbmRSBXZpZGVvUgNhbGwiAhABSABYAGgA",
+      "source": "The Valuable Dev"
+    },
+    {
+      "position": 4,
+      "title": "Coupling and Cohesion",
+      "link": "https://www.kharagpurcollege.ac.in/studyMaterial/173830Lecture-9-Coupling-cohesion,%202nd%20semester%20by%20Alok%20Haldar.pdf",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.kharagpurcollege.ac.in/studyMaterial/173830Lecture-9-Coupling-cohesion,%202nd%20semester%20by%20Alok%20Haldar.pdf&usg=AOvVaw0kQWCiLBiHqKJDq1R2Q8G9",
+      "displayed_link": "https://www.kharagpurcollege.ac.in › studyMaterial",
+      "snippet": "Coupling and Cohesion. Module Coupling. The coupling is the degree of interdependence between software modules. Two modules that are.",
+      "snippet_highlighted_words": [
+        "Module Coupling"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "पेज": 4
+          },
+          "extensions": [
+            "4 पेज"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Coupling and Cohesion. Module Coupling. The coupling is the degree of interdependence between software modules. Two modules that are.",
+          "source_info_link": "https://www.kharagpurcollege.ac.in/studyMaterial/173830Lecture-9-Coupling-cohesion,%202nd%20semester%20by%20Alok%20Haldar.pdf"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=Cn1odHRwczovL3d3dy5raGFyYWdwdXJjb2xsZWdlLmFjLmluL3N0dWR5TWF0ZXJpYWwvMTczODMwTGVjdHVyZS05LUNvdXBsaW5nLWNvaGVzaW9uLCUyMDJuZCUyMHNlbWVzdGVyJTIwYnklMjBBbG9rJTIwSGFsZGFyLnBkZhIEGgIIABqXCBIAGgAiACoAMgYIARICaW46AEIECAIQI0oAWgByAHoAgkDzBwgAEAAYACAAKngKCGNvdXBsaW5nFVAFnEAaCWNvdXBsaW5ncxoP4KSV4KSf4KS_4KSC4KSXGhLgpJXgpKrgpLLgpL_gpILgpJcaD-CkleCkquCksuCljeCkuBoS4KSV4KWJ4KSy4KS_4KSC4KSXGhLgpJXgpYvgpJrgpL_gpILgpJcqCgoDYW5kFQAAAAAqtAEKCGNvaGVzaW9uFY-HlUAaCGNvaGVzaXZlGgljb2hlc2nDs24aCWNvaMOpc2lvbhoV4KSV4KSw4KWL4KS44KS_4KST4KSCGhXgpJXgpLngpYfgpLjgpL_gpJPgpIIaD-CkleClh-CkuOClgOCkqBoS4KSV4KWL4KS54KWH4KS24KSoGhLgpJXgpYvgpLngpYfgpLjgpKgaDWl2O2Q7Y29oZXNpb24aDWl2O2Q7Y29oZXNpdmUqWwoEZnVsbBUAAAAAGgNhbGwaCGNvbXBsZXRlGgVmdWxseRoFdG90YWwaCeCkq-ClgeCkshoMZnVsbHR1dG9yaWFsGglpdjtkO2Z1bGwaDWl2O2Q7Y29tcGxldGUq_QEKCHR1dG9yaWFsFQAAAAAaBmNvdXJzZRoHZXhhbXBsZRoFZ3VpZGUaBW5vdGVzGgl0dXRvcmlhbHMaBXZpZGVvGgt3YWxrdGhyb3VnaBoY4KSf4KWB4KSf4KWL4KSw4KS_4KSF4KSyGh7gpJ_gpY3gpK_gpYLgpJ_gpYvgpLDgpL_gpK_gpLIaDGZ1bGx0dXRvcmlhbBoNaXY7ZDt0dXRvcmlhbBoLaXY7ZDtjb3Vyc2UaDGl2O2Q7ZXhhbXBsZRoKaXY7ZDtndWlkZRoGbGVzc29uGgh0cmFpbmluZxoHeW91dHViZRoMaW5zdHJ1Y3Rpb25zGgdjb3Vyc2VzMn1odHRwczovL3d3dy5raGFyYWdwdXJjb2xsZWdlLmFjLmluL3N0dWR5TWF0ZXJpYWwvMTczODMwTGVjdHVyZS05LUNvdXBsaW5nLWNvaGVzaW9uLCUyMDJuZCUyMHNlbWVzdGVyJTIwYnklMjBBbG9rJTIwSGFsZGFyLnBkZjowPGI-Q291cGxpbmcgYW5kIENvaGVzaW9uPC9iPiAtIEtoYXJhZ3B1ciBDb2xsZWdlQowBQ291cGxpbmcgYW5kIENvaGVzaW9uLiA8Yj5Nb2R1bGUgQ291cGxpbmc8L2I-LiBUaGUgY291cGxpbmcgaXMgdGhlIGRlZ3JlZSBvZiBpbnRlcmRlcGVuZGVuY2UgYmV0d2VlbiBzb2Z0d2FyZSBtb2R1bGVzLiBUd28gbW9kdWxlcyB0aGF0IGFyZS5KA2FuZFIDYWxsUgV2aWRlbyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=Cn1odHRwczovL3d3dy5raGFyYWdwdXJjb2xsZWdlLmFjLmluL3N0dWR5TWF0ZXJpYWwvMTczODMwTGVjdHVyZS05LUNvdXBsaW5nLWNvaGVzaW9uLCUyMDJuZCUyMHNlbWVzdGVyJTIwYnklMjBBbG9rJTIwSGFsZGFyLnBkZhIEGgIIABqXCBIAGgAiACoAMgYIARICaW46AEIECAIQI0oAWgByAHoAgkDzBwgAEAAYACAAKngKCGNvdXBsaW5nFVAFnEAaCWNvdXBsaW5ncxoP4KSV4KSf4KS_4KSC4KSXGhLgpJXgpKrgpLLgpL_gpILgpJcaD-CkleCkquCksuCljeCkuBoS4KSV4KWJ4KSy4KS_4KSC4KSXGhLgpJXgpYvgpJrgpL_gpILgpJcqCgoDYW5kFQAAAAAqtAEKCGNvaGVzaW9uFY-HlUAaCGNvaGVzaXZlGgljb2hlc2nDs24aCWNvaMOpc2lvbhoV4KSV4KSw4KWL4KS44KS_4KST4KSCGhXgpJXgpLngpYfgpLjgpL_gpJPgpIIaD-CkleClh-CkuOClgOCkqBoS4KSV4KWL4KS54KWH4KS24KSoGhLgpJXgpYvgpLngpYfgpLjgpKgaDWl2O2Q7Y29oZXNpb24aDWl2O2Q7Y29oZXNpdmUqWwoEZnVsbBUAAAAAGgNhbGwaCGNvbXBsZXRlGgVmdWxseRoFdG90YWwaCeCkq-ClgeCkshoMZnVsbHR1dG9yaWFsGglpdjtkO2Z1bGwaDWl2O2Q7Y29tcGxldGUq_QEKCHR1dG9yaWFsFQAAAAAaBmNvdXJzZRoHZXhhbXBsZRoFZ3VpZGUaBW5vdGVzGgl0dXRvcmlhbHMaBXZpZGVvGgt3YWxrdGhyb3VnaBoY4KSf4KWB4KSf4KWL4KSw4KS_4KSF4KSyGh7gpJ_gpY3gpK_gpYLgpJ_gpYvgpLDgpL_gpK_gpLIaDGZ1bGx0dXRvcmlhbBoNaXY7ZDt0dXRvcmlhbBoLaXY7ZDtjb3Vyc2UaDGl2O2Q7ZXhhbXBsZRoKaXY7ZDtndWlkZRoGbGVzc29uGgh0cmFpbmluZxoHeW91dHViZRoMaW5zdHJ1Y3Rpb25zGgdjb3Vyc2VzMn1odHRwczovL3d3dy5raGFyYWdwdXJjb2xsZWdlLmFjLmluL3N0dWR5TWF0ZXJpYWwvMTczODMwTGVjdHVyZS05LUNvdXBsaW5nLWNvaGVzaW9uLCUyMDJuZCUyMHNlbWVzdGVyJTIwYnklMjBBbG9rJTIwSGFsZGFyLnBkZjowPGI-Q291cGxpbmcgYW5kIENvaGVzaW9uPC9iPiAtIEtoYXJhZ3B1ciBDb2xsZWdlQowBQ291cGxpbmcgYW5kIENvaGVzaW9uLiA8Yj5Nb2R1bGUgQ291cGxpbmc8L2I-LiBUaGUgY291cGxpbmcgaXMgdGhlIGRlZ3JlZSBvZiBpbnRlcmRlcGVuZGVuY2UgYmV0d2VlbiBzb2Z0d2FyZSBtb2R1bGVzLiBUd28gbW9kdWxlcyB0aGF0IGFyZS5KA2FuZFIDYWxsUgV2aWRlbyICEAFIAFgAaAA",
+      "source": "Kharagpur College"
+    },
+    {
+      "position": 5,
+      "title": "Coupling and Cohesion",
+      "link": "https://www.rcet.org.in/uploads/academics/regulation2021/rohini_78573935306.pdf",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.rcet.org.in/uploads/academics/regulation2021/rohini_78573935306.pdf&usg=AOvVaw16IcYdqcayWaWRbpZhmdny",
+      "displayed_link": "https://www.rcet.org.in › rohini_78573935306",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAAA0AAAAQCAYAAADNo_U5AAAB6ElEQVR4AWJwL_DBwKJRa1l7N9xUjug_xo9NHoXj37hfLWXisXVhbQcBhZLDghhAEESP4Q8El9jX5Brbtte2bdu2bdu2bdvo3Zq1D-N53TXVM_NZI5kw_jNKz_6snXp_V2j54OY7taQBDsMMii_opJqOAcoo7yZZ-3x6opRA79WT-bZADhVjx3_rp7cAMAmr2dEAIisCr0OI8l07hULSmuiVSTp5JRbTq-geknaPp-cGCQwUNM8iSF-HfumnJBr4l9Do2Ax99Sph0pL75imlqZdEEmqprHGIBXyulNi_Dt2Tictcg5ABQE1xBlU11pNp1RText4JiXCWQULORfbQjYhnXerJIrkLADKxzEE5XWQVVUdPlONr1jPBUlgMCbh0w72JZYK0WyKeDMI5l0mW4tY6yccV4wJARIUJkAxZAK5yB4_a10-e2gJJFY6XwXLUBE5hvlYjOKuY1b_wrZHObqnTpeyFZxKNJKEbWPnhpVyc6R3p2ECMv7SS39p1kQzOd2TCIb4MTOGNbeFULR_9hVEqoMwMJfkqF6aw5UdweVdpoYhw55NFWi93QOmURFrLFMbvNpl92IfMn941UQwyNEs-_MCubOqXb50rZKKdDhs5udawXguMe2L2BSvpvvvUXMJ4UMM9JFkC4GXQmwXKDEYAAAAASUVORK5CYII.png",
+      "snippet": "In software engineering, if a module is functionally independent of other module then it means it has high cohesion and low coupling. Functional independence is ...",
+      "snippet_highlighted_words": [
+        "cohesion",
+        "coupling"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "पेज": 8
+          },
+          "extensions": [
+            "8 पेज"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "In software engineering, if a module is functionally independent of other module then it means it has high cohesion and low coupling. Functional independence is ...",
+          "source_info_link": "https://www.rcet.org.in/uploads/academics/regulation2021/rohini_78573935306.pdf",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAAA0AAAAQCAYAAADNo_U5AAAB6ElEQVR4AWJwL_DBwKJRa1l7N9xUjug_xo9NHoXj37hfLWXisXVhbQcBhZLDghhAEESP4Q8El9jX5Brbtte2bdu2bdu2bdvo3Zq1D-N53TXVM_NZI5kw_jNKz_6snXp_V2j54OY7taQBDsMMii_opJqOAcoo7yZZ-3x6opRA79WT-bZADhVjx3_rp7cAMAmr2dEAIisCr0OI8l07hULSmuiVSTp5JRbTq-geknaPp-cGCQwUNM8iSF-HfumnJBr4l9Do2Ax99Sph0pL75imlqZdEEmqprHGIBXyulNi_Dt2Tictcg5ABQE1xBlU11pNp1RText4JiXCWQULORfbQjYhnXerJIrkLADKxzEE5XWQVVUdPlONr1jPBUlgMCbh0w72JZYK0WyKeDMI5l0mW4tY6yccV4wJARIUJkAxZAK5yB4_a10-e2gJJFY6XwXLUBE5hvlYjOKuY1b_wrZHObqnTpeyFZxKNJKEbWPnhpVyc6R3p2ECMv7SS39p1kQzOd2TCIb4MTOGNbeFULR_9hVEqoMwMJfkqF6aw5UdweVdpoYhw55NFWi93QOmURFrLFMbvNpl92IfMn941UQwyNEs-_MCubOqXb50rZKKdDhs5udawXguMe2L2BSvpvvvUXMJ4UMM9JFkC4GXQmwXKDEYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=Ck9odHRwczovL3d3dy5yY2V0Lm9yZy5pbi91cGxvYWRzL2FjYWRlbWljcy9yZWd1bGF0aW9uMjAyMS9yb2hpbmlfNzg1NzM5MzUzMDYucGRmEgQaAggAGoAIEgAaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQNwHCAAQABgAIAAqeAoIY291cGxpbmcVm0ycQBoJY291cGxpbmdzGg_gpJXgpJ_gpL_gpILgpJcaEuCkleCkquCksuCkv-CkguCklxoP4KSV4KSq4KSy4KWN4KS4GhLgpJXgpYngpLLgpL_gpILgpJcaEuCkleCli-CkmuCkv-CkguCklyoKCgNhbmQVAAAAACq0AQoIY29oZXNpb24VspKRQBoIY29oZXNpdmUaCWNvaGVzacOzbhoJY29ow6lzaW9uGhXgpJXgpLDgpYvgpLjgpL_gpJPgpIIaFeCkleCkueClh-CkuOCkv-Ckk-CkghoP4KSV4KWH4KS44KWA4KSoGhLgpJXgpYvgpLngpYfgpLbgpKgaEuCkleCli-CkueClh-CkuOCkqBoNaXY7ZDtjb2hlc2lvbhoNaXY7ZDtjb2hlc2l2ZSpbCgRmdWxsFQAAAAAaA2FsbBoIY29tcGxldGUaBWZ1bGx5GgV0b3RhbBoJ4KSr4KWB4KSyGgxmdWxsdHV0b3JpYWwaCWl2O2Q7ZnVsbBoNaXY7ZDtjb21wbGV0ZSr9AQoIdHV0b3JpYWwVAAAAABoGY291cnNlGgdleGFtcGxlGgVndWlkZRoFbm90ZXMaCXR1dG9yaWFscxoFdmlkZW8aC3dhbGt0aHJvdWdoGhjgpJ_gpYHgpJ_gpYvgpLDgpL_gpIXgpLIaHuCkn-CljeCkr-ClguCkn-Cli-CksOCkv-Ckr-CkshoMZnVsbHR1dG9yaWFsGg1pdjtkO3R1dG9yaWFsGgtpdjtkO2NvdXJzZRoMaXY7ZDtleGFtcGxlGgppdjtkO2d1aWRlGgZsZXNzb24aCHRyYWluaW5nGgd5b3V0dWJlGgxpbnN0cnVjdGlvbnMaB2NvdXJzZXMyT2h0dHBzOi8vd3d3LnJjZXQub3JnLmluL3VwbG9hZHMvYWNhZGVtaWNzL3JlZ3VsYXRpb24yMDIxL3JvaGluaV83ODU3MzkzNTMwNi5wZGY6HDxiPkNvdXBsaW5nIGFuZCBDb2hlc2lvbjwvYj5CtwFJbiBzb2Z0d2FyZSBlbmdpbmVlcmluZywgaWYgYSBtb2R1bGUgaXMgZnVuY3Rpb25hbGx5IGluZGVwZW5kZW50IG9mIG90aGVyIG1vZHVsZSB0aGVuIGl0IG1lYW5zIGl0IGhhcyBoaWdoIDxiPmNvaGVzaW9uPC9iPiBhbmQgbG93IDxiPmNvdXBsaW5nPC9iPi4gRnVuY3Rpb25hbCBpbmRlcGVuZGVuY2UgaXMmbmJzcDsuLi5KA2FuZFIFdmlkZW9SA2FsbCICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=Ck9odHRwczovL3d3dy5yY2V0Lm9yZy5pbi91cGxvYWRzL2FjYWRlbWljcy9yZWd1bGF0aW9uMjAyMS9yb2hpbmlfNzg1NzM5MzUzMDYucGRmEgQaAggAGoAIEgAaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQNwHCAAQABgAIAAqeAoIY291cGxpbmcVm0ycQBoJY291cGxpbmdzGg_gpJXgpJ_gpL_gpILgpJcaEuCkleCkquCksuCkv-CkguCklxoP4KSV4KSq4KSy4KWN4KS4GhLgpJXgpYngpLLgpL_gpILgpJcaEuCkleCli-CkmuCkv-CkguCklyoKCgNhbmQVAAAAACq0AQoIY29oZXNpb24VspKRQBoIY29oZXNpdmUaCWNvaGVzacOzbhoJY29ow6lzaW9uGhXgpJXgpLDgpYvgpLjgpL_gpJPgpIIaFeCkleCkueClh-CkuOCkv-Ckk-CkghoP4KSV4KWH4KS44KWA4KSoGhLgpJXgpYvgpLngpYfgpLbgpKgaEuCkleCli-CkueClh-CkuOCkqBoNaXY7ZDtjb2hlc2lvbhoNaXY7ZDtjb2hlc2l2ZSpbCgRmdWxsFQAAAAAaA2FsbBoIY29tcGxldGUaBWZ1bGx5GgV0b3RhbBoJ4KSr4KWB4KSyGgxmdWxsdHV0b3JpYWwaCWl2O2Q7ZnVsbBoNaXY7ZDtjb21wbGV0ZSr9AQoIdHV0b3JpYWwVAAAAABoGY291cnNlGgdleGFtcGxlGgVndWlkZRoFbm90ZXMaCXR1dG9yaWFscxoFdmlkZW8aC3dhbGt0aHJvdWdoGhjgpJ_gpYHgpJ_gpYvgpLDgpL_gpIXgpLIaHuCkn-CljeCkr-ClguCkn-Cli-CksOCkv-Ckr-CkshoMZnVsbHR1dG9yaWFsGg1pdjtkO3R1dG9yaWFsGgtpdjtkO2NvdXJzZRoMaXY7ZDtleGFtcGxlGgppdjtkO2d1aWRlGgZsZXNzb24aCHRyYWluaW5nGgd5b3V0dWJlGgxpbnN0cnVjdGlvbnMaB2NvdXJzZXMyT2h0dHBzOi8vd3d3LnJjZXQub3JnLmluL3VwbG9hZHMvYWNhZGVtaWNzL3JlZ3VsYXRpb24yMDIxL3JvaGluaV83ODU3MzkzNTMwNi5wZGY6HDxiPkNvdXBsaW5nIGFuZCBDb2hlc2lvbjwvYj5CtwFJbiBzb2Z0d2FyZSBlbmdpbmVlcmluZywgaWYgYSBtb2R1bGUgaXMgZnVuY3Rpb25hbGx5IGluZGVwZW5kZW50IG9mIG90aGVyIG1vZHVsZSB0aGVuIGl0IG1lYW5zIGl0IGhhcyBoaWdoIDxiPmNvaGVzaW9uPC9iPiBhbmQgbG93IDxiPmNvdXBsaW5nPC9iPi4gRnVuY3Rpb25hbCBpbmRlcGVuZGVuY2UgaXMmbmJzcDsuLi5KA2FuZFIFdmlkZW9SA2FsbCICEAFIAFgAaAA",
+      "source": "Rohini College"
+    },
+    {
+      "position": 6,
+      "title": "Cohesion and Coupling in Software Engineering",
+      "link": "https://www.naukri.com/code360/library/coupling-and-cohesion",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.naukri.com/code360/library/coupling-and-cohesion&usg=AOvVaw0vatj9Urfs55dAmKm8_Igp",
+      "displayed_link": "https://www.naukri.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAV1BMVEVHcEwlXfUmXfUmXfUmXfUmXfUkXfYmXfUmXfUlXfUgWvUTVfUmXfVMdferv_uZsvomXfUmXfU5afbo7v7___-_z_wCT_Vkh_iIpPr09_93mPnO2_3b5P7AFwkrAAAAEnRSTlMALGyPqi8N8f9v__-3____u88DVMtmAAAA_klEQVR4AY3TBZbEIBAEUIJW3D33P-fCME0n6_WU96MtgpNJpbWSRnyJVQ7vOGWflgMoypJc3m-rgtVNC0pnk_XhPIzTNC-kPWkXTuU6TdO4oFyKl1bRJF4p_J3tsmzjGjUPZvFGbOuy7dNUR4T1qEC6HJ4YlUdHhjkQoxPCgDAaIzIhyYY92jxwKdQTm7osCJXQhHUgMAH6juNBRJj-pD6PbRvuqtIHYTi2tvWvZJQiA2X1Ns8rq-EiAJu389ro6B7lK9rzvMb9Xj6LlLIdxz2hjSOSsrSpfDQq1UP3-DsdjwnrEbHnIepYyzUUvgpGkazhvvw_Q80xcR0ykfIB4a4aDiZ6iyIAAAAASUVORK5CYII.png",
+      "date": "20 अप्रैल 2024",
+      "snippet": "Coupling is the degree to which two modules are interrelated. Cohesion is the degree to which elements of a particular module are ...",
+      "snippet_highlighted_words": [
+        "Coupling is the degree to which two modules are interrelated"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Coupling is the degree to which two modules are interrelated. Cohesion is the degree to which elements of a particular module are ...",
+          "source_info_link": "https://www.naukri.com/code360/library/coupling-and-cohesion",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAV1BMVEVHcEwlXfUmXfUmXfUmXfUmXfUkXfYmXfUmXfUlXfUgWvUTVfUmXfVMdferv_uZsvomXfUmXfU5afbo7v7___-_z_wCT_Vkh_iIpPr09_93mPnO2_3b5P7AFwkrAAAAEnRSTlMALGyPqi8N8f9v__-3____u88DVMtmAAAA_klEQVR4AY3TBZbEIBAEUIJW3D33P-fCME0n6_WU96MtgpNJpbWSRnyJVQ7vOGWflgMoypJc3m-rgtVNC0pnk_XhPIzTNC-kPWkXTuU6TdO4oFyKl1bRJF4p_J3tsmzjGjUPZvFGbOuy7dNUR4T1qEC6HJ4YlUdHhjkQoxPCgDAaIzIhyYY92jxwKdQTm7osCJXQhHUgMAH6juNBRJj-pD6PbRvuqtIHYTi2tvWvZJQiA2X1Ns8rq-EiAJu389ro6B7lK9rzvMb9Xj6LlLIdxz2hjSOSsrSpfDQq1UP3-DsdjwnrEbHnIepYyzUUvgpGkazhvvw_Q80xcR0ykfIB4a4aDiZ6iyIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CjxodHRwczovL3d3dy5uYXVrcmkuY29tL2NvZGUzNjAvbGlicmFyeS9jb3VwbGluZy1hbmQtY29oZXNpb24SBBoCCAAa9QcSAggAGgAiACoAMgYIARICaW46AEIECAIQI0oAWgByAHoAgkDPBwgAEAAYACAAKngKCGNvdXBsaW5nFSFZrkAaCWNvdXBsaW5ncxoP4KSV4KSf4KS_4KSC4KSXGhLgpJXgpKrgpLLgpL_gpILgpJcaD-CkleCkquCksuCljeCkuBoS4KSV4KWJ4KSy4KS_4KSC4KSXGhLgpJXgpYvgpJrgpL_gpILgpJcqCgoDYW5kFQAAAAAqtAEKCGNvaGVzaW9uFWWeqkAaCGNvaGVzaXZlGgljb2hlc2nDs24aCWNvaMOpc2lvbhoV4KSV4KSw4KWL4KS44KS_4KST4KSCGhXgpJXgpLngpYfgpLjgpL_gpJPgpIIaD-CkleClh-CkuOClgOCkqBoS4KSV4KWL4KS54KWH4KS24KSoGhLgpJXgpYvgpLngpYfgpLjgpKgaDWl2O2Q7Y29oZXNpb24aDWl2O2Q7Y29oZXNpdmUqWwoEZnVsbBUAAAAAGgNhbGwaCGNvbXBsZXRlGgVmdWxseRoFdG90YWwaCeCkq-ClgeCkshoMZnVsbHR1dG9yaWFsGglpdjtkO2Z1bGwaDWl2O2Q7Y29tcGxldGUq_QEKCHR1dG9yaWFsFQAAAAAaBmNvdXJzZRoHZXhhbXBsZRoFZ3VpZGUaBW5vdGVzGgl0dXRvcmlhbHMaBXZpZGVvGgt3YWxrdGhyb3VnaBoY4KSf4KWB4KSf4KWL4KSw4KS_4KSF4KSyGh7gpJ_gpY3gpK_gpYLgpJ_gpYvgpLDgpL_gpK_gpLIaDGZ1bGx0dXRvcmlhbBoNaXY7ZDt0dXRvcmlhbBoLaXY7ZDtjb3Vyc2UaDGl2O2Q7ZXhhbXBsZRoKaXY7ZDtndWlkZRoGbGVzc29uGgh0cmFpbmluZxoHeW91dHViZRoMaW5zdHJ1Y3Rpb25zGgdjb3Vyc2VzMjxodHRwczovL3d3dy5uYXVrcmkuY29tL2NvZGUzNjAvbGlicmFyeS9jb3VwbGluZy1hbmQtY29oZXNpb246SDxiPkNvaGVzaW9uPC9iPiBhbmQgPGI-Q291cGxpbmc8L2I-IGluIFNvZnR3YXJlIEVuZ2luZWVyaW5nIC0gTmF1a3JpLmNvbUKRATxiPkNvdXBsaW5nIGlzIHRoZSBkZWdyZWUgdG8gd2hpY2ggdHdvIG1vZHVsZXMgYXJlIGludGVycmVsYXRlZDwvYj4uIENvaGVzaW9uIGlzIHRoZSBkZWdyZWUgdG8gd2hpY2ggZWxlbWVudHMgb2YgYSBwYXJ0aWN1bGFyIG1vZHVsZSBhcmUmbmJzcDsuLi5KA2FuZFIFdmlkZW9SA2FsbCICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CjxodHRwczovL3d3dy5uYXVrcmkuY29tL2NvZGUzNjAvbGlicmFyeS9jb3VwbGluZy1hbmQtY29oZXNpb24SBBoCCAAa9QcSAggAGgAiACoAMgYIARICaW46AEIECAIQI0oAWgByAHoAgkDPBwgAEAAYACAAKngKCGNvdXBsaW5nFSFZrkAaCWNvdXBsaW5ncxoP4KSV4KSf4KS_4KSC4KSXGhLgpJXgpKrgpLLgpL_gpILgpJcaD-CkleCkquCksuCljeCkuBoS4KSV4KWJ4KSy4KS_4KSC4KSXGhLgpJXgpYvgpJrgpL_gpILgpJcqCgoDYW5kFQAAAAAqtAEKCGNvaGVzaW9uFWWeqkAaCGNvaGVzaXZlGgljb2hlc2nDs24aCWNvaMOpc2lvbhoV4KSV4KSw4KWL4KS44KS_4KST4KSCGhXgpJXgpLngpYfgpLjgpL_gpJPgpIIaD-CkleClh-CkuOClgOCkqBoS4KSV4KWL4KS54KWH4KS24KSoGhLgpJXgpYvgpLngpYfgpLjgpKgaDWl2O2Q7Y29oZXNpb24aDWl2O2Q7Y29oZXNpdmUqWwoEZnVsbBUAAAAAGgNhbGwaCGNvbXBsZXRlGgVmdWxseRoFdG90YWwaCeCkq-ClgeCkshoMZnVsbHR1dG9yaWFsGglpdjtkO2Z1bGwaDWl2O2Q7Y29tcGxldGUq_QEKCHR1dG9yaWFsFQAAAAAaBmNvdXJzZRoHZXhhbXBsZRoFZ3VpZGUaBW5vdGVzGgl0dXRvcmlhbHMaBXZpZGVvGgt3YWxrdGhyb3VnaBoY4KSf4KWB4KSf4KWL4KSw4KS_4KSF4KSyGh7gpJ_gpY3gpK_gpYLgpJ_gpYvgpLDgpL_gpK_gpLIaDGZ1bGx0dXRvcmlhbBoNaXY7ZDt0dXRvcmlhbBoLaXY7ZDtjb3Vyc2UaDGl2O2Q7ZXhhbXBsZRoKaXY7ZDtndWlkZRoGbGVzc29uGgh0cmFpbmluZxoHeW91dHViZRoMaW5zdHJ1Y3Rpb25zGgdjb3Vyc2VzMjxodHRwczovL3d3dy5uYXVrcmkuY29tL2NvZGUzNjAvbGlicmFyeS9jb3VwbGluZy1hbmQtY29oZXNpb246SDxiPkNvaGVzaW9uPC9iPiBhbmQgPGI-Q291cGxpbmc8L2I-IGluIFNvZnR3YXJlIEVuZ2luZWVyaW5nIC0gTmF1a3JpLmNvbUKRATxiPkNvdXBsaW5nIGlzIHRoZSBkZWdyZWUgdG8gd2hpY2ggdHdvIG1vZHVsZXMgYXJlIGludGVycmVsYXRlZDwvYj4uIENvaGVzaW9uIGlzIHRoZSBkZWdyZWUgdG8gd2hpY2ggZWxlbWVudHMgb2YgYSBwYXJ0aWN1bGFyIG1vZHVsZSBhcmUmbmJzcDsuLi5KA2FuZFIFdmlkZW9SA2FsbCICEAFIAFgAaAA",
+      "source": "Naukri.com"
+    },
+    {
+      "position": 7,
+      "title": "Cohesion vs Coupling in Software Design Patterns - Medium",
+      "link": "https://anuragbisht12.medium.com/cohesion-vs-coupling-in-software-design-patterns-5154f6db4148",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://anuragbisht12.medium.com/cohesion-vs-coupling-in-software-design-patterns-5154f6db4148&usg=AOvVaw0zUebJT9fLQ_UsiVZPT1BR",
+      "displayed_link": "3 वर्ष पहले",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABoaGihoaF7e3vY2Nj___-IiIi4uLjn5-eRkZHAwMBSUlLMzMyrq6soKCgGBgZDQ0P19fVk5p_sAAAABnRSTlMATMj7_53kV_qKAAAA1klEQVR4AXzQBQKDMAADwAIB6oL9_6lLbb4FS3u4EGIYJ3xkGgfBzPiRmdfhZwYx_sZRTL9xEviTisvKoEWyL08IpbU2DVkVntFyxtXqWe0rBk7FUp19xxCJCYzcGi4qddwTdWdTR0WrJTqekbgBp0JBqR0eCEdlWQpytD2jIUo4VOTnbNsDQXTeV4z5s48n3KgXOr7eFjtxa3jwvBdE4sc0xMXPfsGF444mP6OhWsBcS-nlxydqxWVb93xofd3YpHLEbzmQI27Dl0zwJjC8SRNvosabHQBLtxLm1NJXrAAAAABJRU5ErkJggg.png",
+      "snippet": "Functional Cohesion: This occurs when the elements of a module are grouped together because they all contribute to a single, well-defined task.",
+      "snippet_highlighted_words": [
+        "Cohesion"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Functional Cohesion: This occurs when the elements of a module are grouped together because they all contribute to a single, well-defined task.",
+          "source_info_link": "https://anuragbisht12.medium.com/cohesion-vs-coupling-in-software-design-patterns-5154f6db4148",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABoaGihoaF7e3vY2Nj___-IiIi4uLjn5-eRkZHAwMBSUlLMzMyrq6soKCgGBgZDQ0P19fVk5p_sAAAABnRSTlMATMj7_53kV_qKAAAA1klEQVR4AXzQBQKDMAADwAIB6oL9_6lLbb4FS3u4EGIYJ3xkGgfBzPiRmdfhZwYx_sZRTL9xEviTisvKoEWyL08IpbU2DVkVntFyxtXqWe0rBk7FUp19xxCJCYzcGi4qddwTdWdTR0WrJTqekbgBp0JBqR0eCEdlWQpytD2jIUo4VOTnbNsDQXTeV4z5s48n3KgXOr7eFjtxa3jwvBdE4sc0xMXPfsGF444mP6OhWsBcS-nlxydqxWVb93xofd3YpHLEbzmQI27Dl0zwJjC8SRNvosabHQBLtxLm1NJXrAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=Cl5odHRwczovL2FudXJhZ2Jpc2h0MTIubWVkaXVtLmNvbS9jb2hlc2lvbi12cy1jb3VwbGluZy1pbi1zb2Z0d2FyZS1kZXNpZ24tcGF0dGVybnMtNTE1NGY2ZGI0MTQ4EgQaAggAGp0IEgIIABoCCAEiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkD1BwgAEAAYACAAKngKCGNvdXBsaW5nFXzkGUAaCWNvdXBsaW5ncxoP4KSV4KSf4KS_4KSC4KSXGhLgpJXgpKrgpLLgpL_gpILgpJcaD-CkleCkquCksuCljeCkuBoS4KSV4KWJ4KSy4KS_4KSC4KSXGhLgpJXgpYvgpJrgpL_gpILgpJcqCgoDYW5kFQAAAAAqtAEKCGNvaGVzaW9uFdK8N0AaCGNvaGVzaXZlGgljb2hlc2nDs24aCWNvaMOpc2lvbhoV4KSV4KSw4KWL4KS44KS_4KST4KSCGhXgpJXgpLngpYfgpLjgpL_gpJPgpIIaD-CkleClh-CkuOClgOCkqBoS4KSV4KWL4KS54KWH4KS24KSoGhLgpJXgpYvgpLngpYfgpLjgpKgaDWl2O2Q7Y29oZXNpb24aDWl2O2Q7Y29oZXNpdmUqWwoEZnVsbBVcrso9GgNhbGwaCGNvbXBsZXRlGgVmdWxseRoFdG90YWwaCeCkq-ClgeCkshoMZnVsbHR1dG9yaWFsGglpdjtkO2Z1bGwaDWl2O2Q7Y29tcGxldGUq_QEKCHR1dG9yaWFsFQAAAAAaBmNvdXJzZRoHZXhhbXBsZRoFZ3VpZGUaBW5vdGVzGgl0dXRvcmlhbHMaBXZpZGVvGgt3YWxrdGhyb3VnaBoY4KSf4KWB4KSf4KWL4KSw4KS_4KSF4KSyGh7gpJ_gpY3gpK_gpYLgpJ_gpYvgpLDgpL_gpK_gpLIaDGZ1bGx0dXRvcmlhbBoNaXY7ZDt0dXRvcmlhbBoLaXY7ZDtjb3Vyc2UaDGl2O2Q7ZXhhbXBsZRoKaXY7ZDtndWlkZRoGbGVzc29uGgh0cmFpbmluZxoHeW91dHViZRoMaW5zdHJ1Y3Rpb25zGgdjb3Vyc2VzMl5odHRwczovL2FudXJhZ2Jpc2h0MTIubWVkaXVtLmNvbS9jb2hlc2lvbi12cy1jb3VwbGluZy1pbi1zb2Z0d2FyZS1kZXNpZ24tcGF0dGVybnMtNTE1NGY2ZGI0MTQ4Okc8Yj5Db2hlc2lvbjwvYj4gdnMgPGI-Q291cGxpbmc8L2I-IGluIFNvZnR3YXJlIERlc2lnbiBQYXR0ZXJucyAtIE1lZGl1bUKWAUZ1bmN0aW9uYWwgPGI-Q29oZXNpb248L2I-OiBUaGlzIG9jY3VycyB3aGVuIHRoZSBlbGVtZW50cyBvZiBhIG1vZHVsZSBhcmUgZ3JvdXBlZCB0b2dldGhlciBiZWNhdXNlIHRoZXkgYWxsIGNvbnRyaWJ1dGUgdG8gYSBzaW5nbGUsIHdlbGwtZGVmaW5lZCB0YXNrLkoDYW5kUgV2aWRlb1IDYWxsIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=Cl5odHRwczovL2FudXJhZ2Jpc2h0MTIubWVkaXVtLmNvbS9jb2hlc2lvbi12cy1jb3VwbGluZy1pbi1zb2Z0d2FyZS1kZXNpZ24tcGF0dGVybnMtNTE1NGY2ZGI0MTQ4EgQaAggAGp0IEgIIABoCCAEiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkD1BwgAEAAYACAAKngKCGNvdXBsaW5nFXzkGUAaCWNvdXBsaW5ncxoP4KSV4KSf4KS_4KSC4KSXGhLgpJXgpKrgpLLgpL_gpILgpJcaD-CkleCkquCksuCljeCkuBoS4KSV4KWJ4KSy4KS_4KSC4KSXGhLgpJXgpYvgpJrgpL_gpILgpJcqCgoDYW5kFQAAAAAqtAEKCGNvaGVzaW9uFdK8N0AaCGNvaGVzaXZlGgljb2hlc2nDs24aCWNvaMOpc2lvbhoV4KSV4KSw4KWL4KS44KS_4KST4KSCGhXgpJXgpLngpYfgpLjgpL_gpJPgpIIaD-CkleClh-CkuOClgOCkqBoS4KSV4KWL4KS54KWH4KS24KSoGhLgpJXgpYvgpLngpYfgpLjgpKgaDWl2O2Q7Y29oZXNpb24aDWl2O2Q7Y29oZXNpdmUqWwoEZnVsbBVcrso9GgNhbGwaCGNvbXBsZXRlGgVmdWxseRoFdG90YWwaCeCkq-ClgeCkshoMZnVsbHR1dG9yaWFsGglpdjtkO2Z1bGwaDWl2O2Q7Y29tcGxldGUq_QEKCHR1dG9yaWFsFQAAAAAaBmNvdXJzZRoHZXhhbXBsZRoFZ3VpZGUaBW5vdGVzGgl0dXRvcmlhbHMaBXZpZGVvGgt3YWxrdGhyb3VnaBoY4KSf4KWB4KSf4KWL4KSw4KS_4KSF4KSyGh7gpJ_gpY3gpK_gpYLgpJ_gpYvgpLDgpL_gpK_gpLIaDGZ1bGx0dXRvcmlhbBoNaXY7ZDt0dXRvcmlhbBoLaXY7ZDtjb3Vyc2UaDGl2O2Q7ZXhhbXBsZRoKaXY7ZDtndWlkZRoGbGVzc29uGgh0cmFpbmluZxoHeW91dHViZRoMaW5zdHJ1Y3Rpb25zGgdjb3Vyc2VzMl5odHRwczovL2FudXJhZ2Jpc2h0MTIubWVkaXVtLmNvbS9jb2hlc2lvbi12cy1jb3VwbGluZy1pbi1zb2Z0d2FyZS1kZXNpZ24tcGF0dGVybnMtNTE1NGY2ZGI0MTQ4Okc8Yj5Db2hlc2lvbjwvYj4gdnMgPGI-Q291cGxpbmc8L2I-IGluIFNvZnR3YXJlIERlc2lnbiBQYXR0ZXJucyAtIE1lZGl1bUKWAUZ1bmN0aW9uYWwgPGI-Q29oZXNpb248L2I-OiBUaGlzIG9jY3VycyB3aGVuIHRoZSBlbGVtZW50cyBvZiBhIG1vZHVsZSBhcmUgZ3JvdXBlZCB0b2dldGhlciBiZWNhdXNlIHRoZXkgYWxsIGNvbnRyaWJ1dGUgdG8gYSBzaW5nbGUsIHdlbGwtZGVmaW5lZCB0YXNrLkoDYW5kUgV2aWRlb1IDYWxsIgIQAUgAWABoAA",
+      "source": "Medium · Anurag Bisht"
+    },
+    {
+      "position": 8,
+      "title": "Coupling and cohesion | PPT",
+      "link": "https://www.slideshare.net/slideshow/coupling-and-cohesion-168925647/168925647",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.slideshare.net/slideshow/coupling-and-cohesion-168925647/168925647&usg=AOvVaw1JRUyatmQJd57I2zwj1ipS",
+      "displayed_link": "https://www.slideshare.net › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEz_qlX_qlX_qlX_qlX_qlX_qlX_qlX_qlX_qlX_q1X_rVXwoFWye1X_sFV1VVYJG1YcJFbWkFUpKVYxLlZHOlardlXkbWvEAAAACnRSTlMAM4fD7P9gF-A-1qVdbgAAANFJREFUeAF8klUChSAUBaljS6r7XyoNL5nfgdukQRkXgOCMkk8mgYaY3tS84I1l7m7FF-vANTvjJzlyzbftnZg3uqm64-xEG2uuPUilTUXbDRChdzTproqJEpSwHHPbpDIu0iUjPOez1t4qcTfJiYgOIZ1WUoY65WOqFCR_1OG5kgjsXaJL90MK9J-JJ6Y4clheZbCJK9R27EgFsS5d4pahL0QYoVVWbokCTePbD20aTYoy-N2ejVBLZqor6-uqCst42eMzyXbgxqc5Pmo_HNkBALQOFyMeJu0yAAAAAElFTkSuQmCC.png",
+      "snippet": "Coupling is the concept of inter module. 2 Cohesion represents the relationship within module. Coupling represents the relationships between modules. 3 ...",
+      "snippet_highlighted_words": [
+        "Coupling is the concept of inter module"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Coupling is the concept of inter module. 2 Cohesion represents the relationship within module. Coupling represents the relationships between modules. 3 ...",
+          "source_info_link": "https://www.slideshare.net/slideshow/coupling-and-cohesion-168925647/168925647",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEz_qlX_qlX_qlX_qlX_qlX_qlX_qlX_qlX_qlX_q1X_rVXwoFWye1X_sFV1VVYJG1YcJFbWkFUpKVYxLlZHOlardlXkbWvEAAAACnRSTlMAM4fD7P9gF-A-1qVdbgAAANFJREFUeAF8klUChSAUBaljS6r7XyoNL5nfgdukQRkXgOCMkk8mgYaY3tS84I1l7m7FF-vANTvjJzlyzbftnZg3uqm64-xEG2uuPUilTUXbDRChdzTproqJEpSwHHPbpDIu0iUjPOez1t4qcTfJiYgOIZ1WUoY65WOqFCR_1OG5kgjsXaJL90MK9J-JJ6Y4clheZbCJK9R27EgFsS5d4pahL0QYoVVWbokCTePbD20aTYoy-N2ejVBLZqor6-uqCst42eMzyXbgxqc5Pmo_HNkBALQOFyMeJu0yAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=Ck5odHRwczovL3d3dy5zbGlkZXNoYXJlLm5ldC9zbGlkZXNob3cvY291cGxpbmctYW5kLWNvaGVzaW9uLTE2ODkyNTY0Ny8xNjg5MjU2NDcSBBoCCAAagggSABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA3gcIABAAGAAgACp4Cghjb3VwbGluZxWqt5FAGgljb3VwbGluZ3MaD-CkleCkn-Ckv-CkguCklxoS4KSV4KSq4KSy4KS_4KSC4KSXGg_gpJXgpKrgpLLgpY3gpLgaEuCkleClieCksuCkv-CkguCklxoS4KSV4KWL4KSa4KS_4KSC4KSXKgoKA2FuZBUAAAAAKrQBCghjb2hlc2lvbhUIVJRAGghjb2hlc2l2ZRoJY29oZXNpw7NuGgljb2jDqXNpb24aFeCkleCksOCli-CkuOCkv-Ckk-CkghoV4KSV4KS54KWH4KS44KS_4KST4KSCGg_gpJXgpYfgpLjgpYDgpKgaEuCkleCli-CkueClh-CktuCkqBoS4KSV4KWL4KS54KWH4KS44KSoGg1pdjtkO2NvaGVzaW9uGg1pdjtkO2NvaGVzaXZlKlsKBGZ1bGwVAAAAABoDYWxsGghjb21wbGV0ZRoFZnVsbHkaBXRvdGFsGgngpKvgpYHgpLIaDGZ1bGx0dXRvcmlhbBoJaXY7ZDtmdWxsGg1pdjtkO2NvbXBsZXRlKv0BCgh0dXRvcmlhbBUAAAAAGgZjb3Vyc2UaB2V4YW1wbGUaBWd1aWRlGgVub3RlcxoJdHV0b3JpYWxzGgV2aWRlbxoLd2Fsa3Rocm91Z2gaGOCkn-ClgeCkn-Cli-CksOCkv-CkheCkshoe4KSf4KWN4KSv4KWC4KSf4KWL4KSw4KS_4KSv4KSyGgxmdWxsdHV0b3JpYWwaDWl2O2Q7dHV0b3JpYWwaC2l2O2Q7Y291cnNlGgxpdjtkO2V4YW1wbGUaCml2O2Q7Z3VpZGUaBmxlc3NvbhoIdHJhaW5pbmcaB3lvdXR1YmUaDGluc3RydWN0aW9ucxoHY291cnNlczJOaHR0cHM6Ly93d3cuc2xpZGVzaGFyZS5uZXQvc2xpZGVzaG93L2NvdXBsaW5nLWFuZC1jb2hlc2lvbi0xNjg5MjU2NDcvMTY4OTI1NjQ3Oi88Yj5Db3VwbGluZyBhbmQgY29oZXNpb248L2I-IHwgUFBUIC0gU2xpZGVzaGFyZUKnATxiPkNvdXBsaW5nIGlzIHRoZSBjb25jZXB0IG9mIGludGVyIG1vZHVsZTwvYj4uIDIgQ29oZXNpb24gcmVwcmVzZW50cyB0aGUgcmVsYXRpb25zaGlwIHdpdGhpbiBtb2R1bGUuIENvdXBsaW5nIHJlcHJlc2VudHMgdGhlIHJlbGF0aW9uc2hpcHMgYmV0d2VlbiBtb2R1bGVzLiAzJm5ic3A7Li4uSgNhbmRSBXZpZGVvUgNhbGwiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=Ck5odHRwczovL3d3dy5zbGlkZXNoYXJlLm5ldC9zbGlkZXNob3cvY291cGxpbmctYW5kLWNvaGVzaW9uLTE2ODkyNTY0Ny8xNjg5MjU2NDcSBBoCCAAagggSABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA3gcIABAAGAAgACp4Cghjb3VwbGluZxWqt5FAGgljb3VwbGluZ3MaD-CkleCkn-Ckv-CkguCklxoS4KSV4KSq4KSy4KS_4KSC4KSXGg_gpJXgpKrgpLLgpY3gpLgaEuCkleClieCksuCkv-CkguCklxoS4KSV4KWL4KSa4KS_4KSC4KSXKgoKA2FuZBUAAAAAKrQBCghjb2hlc2lvbhUIVJRAGghjb2hlc2l2ZRoJY29oZXNpw7NuGgljb2jDqXNpb24aFeCkleCksOCli-CkuOCkv-Ckk-CkghoV4KSV4KS54KWH4KS44KS_4KST4KSCGg_gpJXgpYfgpLjgpYDgpKgaEuCkleCli-CkueClh-CktuCkqBoS4KSV4KWL4KS54KWH4KS44KSoGg1pdjtkO2NvaGVzaW9uGg1pdjtkO2NvaGVzaXZlKlsKBGZ1bGwVAAAAABoDYWxsGghjb21wbGV0ZRoFZnVsbHkaBXRvdGFsGgngpKvgpYHgpLIaDGZ1bGx0dXRvcmlhbBoJaXY7ZDtmdWxsGg1pdjtkO2NvbXBsZXRlKv0BCgh0dXRvcmlhbBUAAAAAGgZjb3Vyc2UaB2V4YW1wbGUaBWd1aWRlGgVub3RlcxoJdHV0b3JpYWxzGgV2aWRlbxoLd2Fsa3Rocm91Z2gaGOCkn-ClgeCkn-Cli-CksOCkv-CkheCkshoe4KSf4KWN4KSv4KWC4KSf4KWL4KSw4KS_4KSv4KSyGgxmdWxsdHV0b3JpYWwaDWl2O2Q7dHV0b3JpYWwaC2l2O2Q7Y291cnNlGgxpdjtkO2V4YW1wbGUaCml2O2Q7Z3VpZGUaBmxlc3NvbhoIdHJhaW5pbmcaB3lvdXR1YmUaDGluc3RydWN0aW9ucxoHY291cnNlczJOaHR0cHM6Ly93d3cuc2xpZGVzaGFyZS5uZXQvc2xpZGVzaG93L2NvdXBsaW5nLWFuZC1jb2hlc2lvbi0xNjg5MjU2NDcvMTY4OTI1NjQ3Oi88Yj5Db3VwbGluZyBhbmQgY29oZXNpb248L2I-IHwgUFBUIC0gU2xpZGVzaGFyZUKnATxiPkNvdXBsaW5nIGlzIHRoZSBjb25jZXB0IG9mIGludGVyIG1vZHVsZTwvYj4uIDIgQ29oZXNpb24gcmVwcmVzZW50cyB0aGUgcmVsYXRpb25zaGlwIHdpdGhpbiBtb2R1bGUuIENvdXBsaW5nIHJlcHJlc2VudHMgdGhlIHJlbGF0aW9uc2hpcHMgYmV0d2VlbiBtb2R1bGVzLiAzJm5ic3A7Li4uSgNhbmRSBXZpZGVvUgNhbGwiAhABSABYAGgA",
+      "source": "Slideshare"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Coupling and cohesion diagram",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&q=Coupling+and+cohesion+diagram&sa=X&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ1QJ6BAgiEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+cohesion+diagram"
+    },
+    {
+      "block_position": 1,
+      "query": "What is coupling and cohesion in software Engineering",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&q=What+is+coupling+and+cohesion+in+software+Engineering&sa=X&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=What+is+coupling+and+cohesion+in+software+Engineering"
+    },
+    {
+      "block_position": 1,
+      "query": "Coupling and cohesion types",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&q=Coupling+and+cohesion+types&sa=X&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+cohesion+types"
+    },
+    {
+      "block_position": 1,
+      "query": "Types of cohesion in software engineering",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&q=Types+of+cohesion+in+software+engineering&sa=X&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Types+of+cohesion+in+software+engineering"
+    },
+    {
+      "block_position": 1,
+      "query": "Coupling in software engineering",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&q=Coupling+in+software+engineering&sa=X&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+in+software+engineering"
+    },
+    {
+      "block_position": 1,
+      "query": "Types of coupling in software Engineering",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&q=Types+of+coupling+in+software+Engineering&sa=X&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ1QJ6BAgqEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Types+of+coupling+in+software+Engineering"
+    },
+    {
+      "block_position": 1,
+      "query": "Cohesion vs coupling in software Engineering",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&q=Cohesion+vs+coupling+in+software+Engineering&sa=X&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ1QJ6BAgkEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Cohesion+vs+coupling+in+software+Engineering"
+    },
+    {
+      "block_position": 1,
+      "query": "Low coupling high cohesion",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&q=Low+coupling+high+cohesion&sa=X&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ1QJ6BAgjEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Low+coupling+high+cohesion"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&ei=of0Xa42iHYmkqtsP2szCiQQ&start=10&sa=N&sstk=AYl2yk_L1LJa_Lm5UzBmaHkxLtFz8O6HPUEdSC3ejSkyAVT-DWIIW-3xXKz7ABU8DSk7rVxSA17q8cvAkxgFL13uzEDnhyyIAykmZQ&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ8NMDegQIOhAW",
+    "other_pages": {
+      "2": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&ei=of0Xa42iHYmkqtsP2szCiQQ&start=10&sa=N&sstk=AYl2yk_L1LJa_Lm5UzBmaHkxLtFz8O6HPUEdSC3ejSkyAVT-DWIIW-3xXKz7ABU8DSk7rVxSA17q8cvAkxgFL13uzEDnhyyIAykmZQ&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ8tMDegQIOhAE",
+      "3": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&ei=of0Xa42iHYmkqtsP2szCiQQ&start=20&sa=N&sstk=AYl2yk_L1LJa_Lm5UzBmaHkxLtFz8O6HPUEdSC3ejSkyAVT-DWIIW-3xXKz7ABU8DSk7rVxSA17q8cvAkxgFL13uzEDnhyyIAykmZQ&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ8tMDegQIOhAG",
+      "4": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&ei=of0Xa42iHYmkqtsP2szCiQQ&start=30&sa=N&sstk=AYl2yk_L1LJa_Lm5UzBmaHkxLtFz8O6HPUEdSC3ejSkyAVT-DWIIW-3xXKz7ABU8DSk7rVxSA17q8cvAkxgFL13uzEDnhyyIAykmZQ&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ8tMDegQIOhAI",
+      "5": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&ei=of0Xa42iHYmkqtsP2szCiQQ&start=40&sa=N&sstk=AYl2yk_L1LJa_Lm5UzBmaHkxLtFz8O6HPUEdSC3ejSkyAVT-DWIIW-3xXKz7ABU8DSk7rVxSA17q8cvAkxgFL13uzEDnhyyIAykmZQ&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ8tMDegQIOhAK",
+      "6": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&ei=of0Xa42iHYmkqtsP2szCiQQ&start=50&sa=N&sstk=AYl2yk_L1LJa_Lm5UzBmaHkxLtFz8O6HPUEdSC3ejSkyAVT-DWIIW-3xXKz7ABU8DSk7rVxSA17q8cvAkxgFL13uzEDnhyyIAykmZQ&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ8tMDegQIOhAM",
+      "7": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&ei=of0Xa42iHYmkqtsP2szCiQQ&start=60&sa=N&sstk=AYl2yk_L1LJa_Lm5UzBmaHkxLtFz8O6HPUEdSC3ejSkyAVT-DWIIW-3xXKz7ABU8DSk7rVxSA17q8cvAkxgFL13uzEDnhyyIAykmZQ&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ8tMDegQIOhAO",
+      "8": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&ei=of0Xa42iHYmkqtsP2szCiQQ&start=70&sa=N&sstk=AYl2yk_L1LJa_Lm5UzBmaHkxLtFz8O6HPUEdSC3ejSkyAVT-DWIIW-3xXKz7ABU8DSk7rVxSA17q8cvAkxgFL13uzEDnhyyIAykmZQ&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ8tMDegQIOhAQ",
+      "9": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&ei=of0Xa42iHYmkqtsP2szCiQQ&start=80&sa=N&sstk=AYl2yk_L1LJa_Lm5UzBmaHkxLtFz8O6HPUEdSC3ejSkyAVT-DWIIW-3xXKz7ABU8DSk7rVxSA17q8cvAkxgFL13uzEDnhyyIAykmZQ&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ8tMDegQIOhAS",
+      "10": "https://www.google.co.in/search?q=Coupling+and+Cohesion+Full+Tutorial&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDhvbHOBCLBqsx-Ad-K7dc8cPy77CQ:1796734369491&ei=of0Xa42iHYmkqtsP2szCiQQ&start=90&sa=N&sstk=AYl2yk_L1LJa_Lm5UzBmaHkxLtFz8O6HPUEdSC3ejSkyAVT-DWIIW-3xXKz7ABU8DSk7rVxSA17q8cvAkxgFL13uzEDnhyyIAykmZQ&ved=2ahUKEwjN9uSO7cOYAxUJkmoFHVqmMEEQ8tMDegQIOhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Coupling+and+Cohesion+Full+Tutorial&start=90"
+    }
+  }
+}

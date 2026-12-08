@@ -1,0 +1,689 @@
+{
+  "search_metadata": {
+    "id": "6b17ff455423e16b22bcc60b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/NYJh9_qd7Hn7pTsaKZ0mncWmAL67SPkdKjcjPoGbOWA/6b17ff455423e16b22bcc60b.json",
+    "markdown_endpoint": "https://serpapi.com/searches/NYJh9_qd7Hn7pTsaKZ0mncWmAL67SPkdKjcjPoGbOWA/6b17ff455423e16b22bcc60b.md",
+    "created_at": "2026-12-08 12:59:49 UTC",
+    "processed_at": "2026-12-08 12:59:49 UTC",
+    "google_url": "https://www.google.co.in/search?q=Software+Development+Process&oq=Software+Development+Process&hl=hi&gl=in&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIFSW5kaWE",
+    "raw_html_file": "https://serpapi.com/searches/NYJh9_qd7Hn7pTsaKZ0mncWmAL67SPkdKjcjPoGbOWA/6b17ff455423e16b22bcc60b.html",
+    "total_time_taken": 2.83
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Software Development Process",
+    "location_requested": "India",
+    "location_used": "India",
+    "google_domain": "google.co.in",
+    "hl": "hi",
+    "gl": "in",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Software Development Process",
+    "total_results": 132,
+    "time_taken_displayed": 0.18,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "knowledge_graph": {
+    "title": "सॉफ्टवेयर विकास प्रक्रिया (Software development process)",
+    "entity_type": "kp3_verticals",
+    "kgmid": "/m/011lb2p3",
+    "knowledge_graph_search_link": "https://www.google.co.in/search?kgmid=/m/011lb2p3&hl=hi-IN&q=%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE+%28Software+development+process%29",
+    "serpapi_knowledge_graph_search_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi-IN&kgmid=%2Fm%2F011lb2p3&location=India&q=%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE+%28Software+development+process%29",
+    "header_images": [
+      {
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsv5F2BjiXaK7d22aB54abaaZD3nEHSEuU6CzuJkheEHvMRH4n2VUt5mP5XIxE1qAkNnK6PWUXydvvXJZWgMpCefXS0nnWB7Q_hUFfzhVW&s=10",
+        "source": "https://www.geeksforgeeks.org/software-engineering/software-development-process/"
+      },
+      {
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkan31sqAi4zDjCVHLGGL_hr25dvmQzYBwMQX8X87qpiBanB3qHrdfJ7--gkzY7FBgBJJLcS5wztVClz-_6PW6H1evQRPQiQ0gFPKF7eAGNA&s=10",
+        "source": "https://saigontechnology.com/blog/6-stages-for-software-development-procedure-you-need-to-know/"
+      },
+      {
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5xjzzaXp8CGBWUHYs2t73JiJmWx5gH1mwlZiwJ6y1_-Pztgr1MUZ0jX_wDOSFmejzYxmRXVD67JcfxUzTp5rWngxsnC8ERTlb00LT_O56&s=10",
+        "source": "https://www.sphinx-solution.com/blog/software-development-process-the-complete-guide/"
+      },
+      {
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHirbAZu6zxAtpYPOujIlubTdVPA_kincNrr8S35HI5QnqepPKYhPqi4IU-aW9PMdiTW92_HJX3zU1lqKLW_Zly7Kwph62chutXYcgbXDKYQ&s=10",
+        "source": "https://relevant.software/blog/software-development-process/"
+      }
+    ],
+    "description": "सॉफ्टवेयर डेवलपमेंट प्रक्रिया किसी सॉफ्टवेयर उत्पाद के विकास में अधिरोपित एक संरचना है। इसके पर्यायवाची शब्द सॉफ्टवेयर जीवन चक्र और सॉफ्टवेयर प्रक्रिया हैं। ऐसी प्रक्रियाओं के लिए कई मॉडल हैं। इनमें से प्रत्येक प्रक्रिया के दौरान होने वाले विभिन्न प्रकार के कार्यों या गतिविधियों तक पहुंच का वर्णन करते हैं।",
+    "description_highlighted_words": [],
+    "source": {
+      "name": "विकिपीडिया",
+      "link": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0_%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE"
+    }
+  },
+  "related_questions": [
+    {
+      "question": "What are the 7 stages of software development?",
+      "type": "ai_overview",
+      "page_token": "vUUGyHicHdDRjZswAABQdYpucJ-JA3UqIkVVCT4ukYDa2Ab75wSGALGBJLgHuc_O0q8O0wG6TCv1jfB-_DTdoP98WFprr9NuvZ7nedWMY2PqlRpX3bAupseg1qowpiyU3m0_bzdfzmqPvh_9w-3oY0aQMJURvZnTDLllyAB2vJH08S19abs45FvZL4-MS1E_M1hfIigoKdjLc44Backl3irk3YqNCTA1PMkgzjQEWAuHhw1UoXeIAT9IIzGhbScD7MYbb6yDqufOMons0yPh1aMM4Sl6lw7p7bcSmLTqJ8suGorMRArZhAHi8pzjbPADDE6SgoXFTgMwaLs08A9Yz06-OdqSfoV08F3UVmn-3grBvb5E9hTp5c6QwTmwEaaEpGTsMGuTCDGXuCMonNiVubxgp7EUXReJppnrVihEEtojiPHTWb3t3af_n_vXc2931_vY_FL3urB19VrY3_rjX_QPT52JWA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=vUUGyHicHdDRjZswAABQdYpucJ-JA3UqIkVVCT4ukYDa2Ab75wSGALGBJLgHuc_O0q8O0wG6TCv1jfB-_DTdoP98WFprr9NuvZ7nedWMY2PqlRpX3bAupseg1qowpiyU3m0_bzdfzmqPvh_9w-3oY0aQMJURvZnTDLllyAB2vJH08S19abs45FvZL4-MS1E_M1hfIigoKdjLc44Backl3irk3YqNCTA1PMkgzjQEWAuHhw1UoXeIAT9IIzGhbScD7MYbb6yDqufOMons0yPh1aMM4Sl6lw7p7bcSmLTqJ8suGorMRArZhAHi8pzjbPADDE6SgoXFTgMwaLs08A9Yz06-OdqSfoV08F3UVmn-3grBvb5E9hTp5c6QwTmwEaaEpGTsMGuTCDGXuCMonNiVubxgp7EUXReJppnrVihEEtojiPHTWb3t3af_n_vXc2931_vY_FL3urB19VrY3_rjX_QPT52JWA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaWExaE1SbXQzY0Uxa1N6VlZXVkl3UmxGaFpHWmxPSGxGVjNKTGVqSXlYM1JXZWpKWlkyaE5iRTVuUjNVdFNVNXlMVlpWVnpobGJUbFlkemRHZFRaME5rdFdibEUyYWsxa2JXVXRjRWxZYjBGWFVFZHJSMVEzUzFGM1VSSVhVbDg0V0dGZlpteExTVEpNYTFCSlVGOUxURUUwVVVrYUlrRklUakJGTjBWd1NVbExhVlowT0d0b2NXOUJSMFpYYjNad2VWZGlZV3hhTlZFIiwiZmN2IjoiMyIsImVpIjoiUl84WGFfZmxLSTJMa1BJUF9LTEE0UUkiLCJxYyI6IkNoeHpiMlowZDJGeVpTQmtaWFpsYkc5d2JXVnVkQ0J3Y205alpYTnpFQUI5bVB3d1B3IiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgNyBzdGFnZXMgb2Ygc29mdHdhcmUgZGV2ZWxvcG1lbnQ/IiwibGsiOiJHaTEzYUdGMElHRnlaU0IwYUdVZ055QnpkR0ZuWlhNZ2IyWWdjMjltZEhkaGNtVWdaR1YyWld4dmNHMWxiblEiLCJicyI6ImM1V09NUXZDTUJCR2NiM0pPYWpjcG9LdFVGREhESFowRTNHVTBGek5VTDNRQzgzZk4zVVFoQ0oydnZmdWUyQWd2em9UMExTRXdSRWVVSUs1a3lEWEtGeUgyQjhzZGRTd2Y5QXo2R0tyc2pqR2dCdGtYeE83SkpEX3NaQ3JUUndoZ0laNXlTbmdYSjZPNkV4SHVFZHVVNWgzUmtoMHNWQXoyd05pbTJvQWdBdXNQb1ZEQy1oYnJramV2OVpxR2Y5anA1TVgiLCJpZCI6ImZjX1JfOFhhX2ZsS0kyTGtQSVBfS0xBNFFJXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaWExaE1SbXQzY0Uxa1N6VlZXVkl3UmxGaFpHWmxPSGxGVjNKTGVqSXlYM1JXZWpKWlkyaE5iRTVuUjNVdFNVNXlMVlpWVnpobGJUbFlkemRHZFRaME5rdFdibEUyYWsxa2JXVXRjRWxZYjBGWFVFZHJSMVEzUzFGM1VSSVhVbDg0V0dGZlpteExTVEpNYTFCSlVGOUxURUUwVVVrYUlrRklUakJGTjBWd1NVbExhVlowT0d0b2NXOUJSMFpYYjNad2VWZGlZV3hhTlZFIiwiZmN2IjoiMyIsImVpIjoiUl84WGFfZmxLSTJMa1BJUF9LTEE0UUkiLCJxYyI6IkNoeHpiMlowZDJGeVpTQmtaWFpsYkc5d2JXVnVkQ0J3Y205alpYTnpFQUI5bVB3d1B3IiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgNyBzdGFnZXMgb2Ygc29mdHdhcmUgZGV2ZWxvcG1lbnQ%2FIiwibGsiOiJHaTEzYUdGMElHRnlaU0IwYUdVZ055QnpkR0ZuWlhNZ2IyWWdjMjltZEhkaGNtVWdaR1YyWld4dmNHMWxiblEiLCJicyI6ImM1V09NUXZDTUJCR2NiM0pPYWpjcG9LdFVGREhESFowRTNHVTBGek5VTDNRQzgzZk4zVVFoQ0oydnZmdWUyQWd2em9UMExTRXdSRWVVSUs1a3lEWEtGeUgyQjhzZGRTd2Y5QXo2R0tyc2pqR2dCdGtYeE83SkpEX3NaQ3JUUndoZ0laNXlTbmdYSjZPNkV4SHVFZHVVNWgzUmtoMHNWQXoyd05pbTJvQWdBdXNQb1ZEQy1oYnJramV2OVpxR2Y5anA1TVgiLCJpZCI6ImZjX1JfOFhhX2ZsS0kyTGtQSVBfS0xBNFFJXzUifQ%3D%3D"
+    },
+    {
+      "question": "What are the 5 steps of software development?",
+      "type": "ai_overview",
+      "page_token": "QixUvnicHdBdbtowHABw7RS7QR8hH6XTkNAkiN0Cc5jt2InzUjl2IJB_PkbdJeRxZ9nTDrMD7DLttBP8pN_PX3Bu678fxsq5_mU5nw_DMDt13QnKmelm53auX26tmRsNUGhTLx8-PfhfjmaFXrfrzfftmgqGFFhQKZzjdNxnnhriCFN5gZYFDMoo56Txv30VvSswTAmKM9OMEw_t1kZsR8N4axMsuNffWBDLzBvGAu8C-yg3CSb3h4ROyWW30E9xaGqGizbf6wAHGvUH4mFBovjKI8ZZJhbUP4VUdq6IsMq8_Im3YpGkvhQTaCvojYDdK9mDkpJqBEeL5SFv8tfM8ysWoEBDTonnUiPGEFWWZ1OllPzcFMjtSD1eBQKaeY7QhP0DuzMV1YEgEXLENqRlt7R2lxKjBa9doGA95sCAoao2DYsFvTuaH6vw7v_n6vnYuGV_7U6_zbXUrrTP2v2pP76hd1TaixI",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=QixUvnicHdBdbtowHABw7RS7QR8hH6XTkNAkiN0Cc5jt2InzUjl2IJB_PkbdJeRxZ9nTDrMD7DLttBP8pN_PX3Bu678fxsq5_mU5nw_DMDt13QnKmelm53auX26tmRsNUGhTLx8-PfhfjmaFXrfrzfftmgqGFFhQKZzjdNxnnhriCFN5gZYFDMoo56Txv30VvSswTAmKM9OMEw_t1kZsR8N4axMsuNffWBDLzBvGAu8C-yg3CSb3h4ROyWW30E9xaGqGizbf6wAHGvUH4mFBovjKI8ZZJhbUP4VUdq6IsMq8_Im3YpGkvhQTaCvojYDdK9mDkpJqBEeL5SFv8tfM8ysWoEBDTonnUiPGEFWWZ1OllPzcFMjtSD1eBQKaeY7QhP0DuzMV1YEgEXLENqRlt7R2lxKjBa9doGA95sCAoao2DYsFvTuaH6vw7v_n6vnYuGV_7U6_zbXUrrTP2v2pP76hd1TaixI",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaWExaE1SbXQzY0Uxa1N6VlZXVkl3UmxGaFpHWmxPSGxGVjNKTGVqSXlYM1JXZWpKWlkyaE5iRTVuUjNVdFNVNXlMVlpWVnpobGJUbFlkemRHZFRaME5rdFdibEUyYWsxa2JXVXRjRWxZYjBGWFVFZHJSMVEzUzFGM1VSSVhVbDg0V0dGZlpteExTVEpNYTFCSlVGOUxURUUwVVVrYUlrRklUakJGTjBWd1NVbExhVlowT0d0b2NXOUJSMFpYYjNad2VWZGlZV3hhTlZFIiwiZmN2IjoiMyIsImVpIjoiUl84WGFfZmxLSTJMa1BJUF9LTEE0UUkiLCJxYyI6IkNoeHpiMlowZDJGeVpTQmtaWFpsYkc5d2JXVnVkQ0J3Y205alpYTnpFQUI5bVB3d1B3IiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgNSBzdGVwcyBvZiBzb2Z0d2FyZSBkZXZlbG9wbWVudD8iLCJsayI6IkdpeDNhR0YwSUdGeVpTQjBhR1VnTlNCemRHVndjeUJ2WmlCemIyWjBkMkZ5WlNCa1pYWmxiRzl3YldWdWRBIiwiYnMiOiJjNVdPTVF2Q01CQkdjYjNKT2FqY3BvS3RVRkRIREhaMEUzR1UwRnpOVUwzUUM4M2ZOM1VRaENKMnZ2ZnVlMkFndnpvVDBMU0V3UkVlVUlLNWt5RFhLRnlIMkI4c2RkU3dmOUF6NkdLcnNqakdnQnRrWHhPN0pKRF9zWkNyVFJ3aGdJWjV5U25nWEo2TzZFeEh1RWR1VTVoM1JraDBzVkF6MndOaW0yb0FnQXVzUG9WREMtaGJya2pldjlacUdmOWpwNU1YIiwiaWQiOiJmY19SXzhYYV9mbEtJMkxrUElQX0tMQTRRSV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaWExaE1SbXQzY0Uxa1N6VlZXVkl3UmxGaFpHWmxPSGxGVjNKTGVqSXlYM1JXZWpKWlkyaE5iRTVuUjNVdFNVNXlMVlpWVnpobGJUbFlkemRHZFRaME5rdFdibEUyYWsxa2JXVXRjRWxZYjBGWFVFZHJSMVEzUzFGM1VSSVhVbDg0V0dGZlpteExTVEpNYTFCSlVGOUxURUUwVVVrYUlrRklUakJGTjBWd1NVbExhVlowT0d0b2NXOUJSMFpYYjNad2VWZGlZV3hhTlZFIiwiZmN2IjoiMyIsImVpIjoiUl84WGFfZmxLSTJMa1BJUF9LTEE0UUkiLCJxYyI6IkNoeHpiMlowZDJGeVpTQmtaWFpsYkc5d2JXVnVkQ0J3Y205alpYTnpFQUI5bVB3d1B3IiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgNSBzdGVwcyBvZiBzb2Z0d2FyZSBkZXZlbG9wbWVudD8iLCJsayI6IkdpeDNhR0YwSUdGeVpTQjBhR1VnTlNCemRHVndjeUJ2WmlCemIyWjBkMkZ5WlNCa1pYWmxiRzl3YldWdWRBIiwiYnMiOiJjNVdPTVF2Q01CQkdjYjNKT2FqY3BvS3RVRkRIREhaMEUzR1UwRnpOVUwzUUM4M2ZOM1VRaENKMnZ2ZnVlMkFndnpvVDBMU0V3UkVlVUlLNWt5RFhLRnlIMkI4c2RkU3dmOUF6NkdLcnNqakdnQnRrWHhPN0pKRF9zWkNyVFJ3aGdJWjV5U25nWEo2TzZFeEh1RWR1VTVoM1JraDBzVkF6MndOaW0yb0FnQXVzUG9WREMtaGJya2pldjlacUdmOWpwNU1YIiwiaWQiOiJmY19SXzhYYV9mbEtJMkxrUElQX0tMQTRRSV81In0%3D"
+    },
+    {
+      "question": "Does SDLC have 6 or 7 phases?",
+      "type": "ai_overview",
+      "page_token": "ZWNlDXicHdBdTsIwAADgeApv4CP7BZWEGArrsIQRuq5leyFduzHS7gc23eDRs_jkYTyAl9HE7wjfx6c-VernLim6rmmnhtH3_ehY10edjUQ9OlUGb6-VMATXOuVCTSePE-slFzOv7cGi7sEuwl6spY5ZkAdl46a2XBMTuQGJrru9VMLHZ1bBbbqwzlTDC_WbPfbQsLF7R9jmsF1izQlkiWc53MeMRsk69WM3LGFNbDngJTxl8BlEyhtSAteMUI4JylO7WOKqaAM_UcKEZ6bnbriaO6mD94lu7C1FHVuBUl4tL1LBENjWOFT0NbHoLWNPt6iah9BC-RYWxd5O2tBUV-J3u5CCPDQHEECI_BMCoef2mEhI2IBTgmJi0pu4gTcZUYeUY8ijTYcZXkgTgYdcvM-ch_-x2SEvu2lzqY9f4pLxLpMH3n2r-1_vD0_dfzE",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ZWNlDXicHdBdTsIwAADgeApv4CP7BZWEGArrsIQRuq5leyFduzHS7gc23eDRs_jkYTyAl9HE7wjfx6c-VernLim6rmmnhtH3_ehY10edjUQ9OlUGb6-VMATXOuVCTSePE-slFzOv7cGi7sEuwl6spY5ZkAdl46a2XBMTuQGJrru9VMLHZ1bBbbqwzlTDC_WbPfbQsLF7R9jmsF1izQlkiWc53MeMRsk69WM3LGFNbDngJTxl8BlEyhtSAteMUI4JylO7WOKqaAM_UcKEZ6bnbriaO6mD94lu7C1FHVuBUl4tL1LBENjWOFT0NbHoLWNPt6iah9BC-RYWxd5O2tBUV-J3u5CCPDQHEECI_BMCoef2mEhI2IBTgmJi0pu4gTcZUYeUY8ijTYcZXkgTgYdcvM-ch_-x2SEvu2lzqY9f4pLxLpMH3n2r-1_vD0_dfzE",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaWExaE1SbXQzY0Uxa1N6VlZXVkl3UmxGaFpHWmxPSGxGVjNKTGVqSXlYM1JXZWpKWlkyaE5iRTVuUjNVdFNVNXlMVlpWVnpobGJUbFlkemRHZFRaME5rdFdibEUyYWsxa2JXVXRjRWxZYjBGWFVFZHJSMVEzUzFGM1VSSVhVbDg0V0dGZlpteExTVEpNYTFCSlVGOUxURUUwVVVrYUlrRklUakJGTjBWd1NVbExhVlowT0d0b2NXOUJSMFpYYjNad2VWZGlZV3hhTlZFIiwiZmN2IjoiMyIsImVpIjoiUl84WGFfZmxLSTJMa1BJUF9LTEE0UUkiLCJxYyI6IkNoeHpiMlowZDJGeVpTQmtaWFpsYkc5d2JXVnVkQ0J3Y205alpYTnpFQUI5bVB3d1B3IiwicXVlc3Rpb24iOiJEb2VzIFNETEMgaGF2ZSA2IG9yIDcgcGhhc2VzPyIsImxrIjoiR2h4a2IyVnpJSE5rYkdNZ2FHRjJaU0EySUc5eUlEY2djR2hoYzJWeiIsImJzIjoiYzVXT01RdkNNQkJHY2IzSk9hamNwb0t0VUZESERIWjBFM0dVMEZ6TlVMM1FDODNmTjNVUWhDSjJ2dmZ1ZTJBZ3Z6b1QwTFNFd1JFZVVJSzVreURYS0Z5SDJCOHNkZFN3ZjlBejZHS3JzampHZ0J0a1h4TzdKSkRfc1pDclRSd2hnSVo1eVNuZ1hKNk82RXhIdUVkdVU1aDNSa2gwc1ZBejJ3TmltMm9BZ0F1c1BvVkRDLWhicmtqZXY5WnFHZjlqcDVNWCIsImlkIjoiZmNfUl84WGFfZmxLSTJMa1BJUF9LTEE0UUlfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaWExaE1SbXQzY0Uxa1N6VlZXVkl3UmxGaFpHWmxPSGxGVjNKTGVqSXlYM1JXZWpKWlkyaE5iRTVuUjNVdFNVNXlMVlpWVnpobGJUbFlkemRHZFRaME5rdFdibEUyYWsxa2JXVXRjRWxZYjBGWFVFZHJSMVEzUzFGM1VSSVhVbDg0V0dGZlpteExTVEpNYTFCSlVGOUxURUUwVVVrYUlrRklUakJGTjBWd1NVbExhVlowT0d0b2NXOUJSMFpYYjNad2VWZGlZV3hhTlZFIiwiZmN2IjoiMyIsImVpIjoiUl84WGFfZmxLSTJMa1BJUF9LTEE0UUkiLCJxYyI6IkNoeHpiMlowZDJGeVpTQmtaWFpsYkc5d2JXVnVkQ0J3Y205alpYTnpFQUI5bVB3d1B3IiwicXVlc3Rpb24iOiJEb2VzIFNETEMgaGF2ZSA2IG9yIDcgcGhhc2VzPyIsImxrIjoiR2h4a2IyVnpJSE5rYkdNZ2FHRjJaU0EySUc5eUlEY2djR2hoYzJWeiIsImJzIjoiYzVXT01RdkNNQkJHY2IzSk9hamNwb0t0VUZESERIWjBFM0dVMEZ6TlVMM1FDODNmTjNVUWhDSjJ2dmZ1ZTJBZ3Z6b1QwTFNFd1JFZVVJSzVreURYS0Z5SDJCOHNkZFN3ZjlBejZHS3JzampHZ0J0a1h4TzdKSkRfc1pDclRSd2hnSVo1eVNuZ1hKNk82RXhIdUVkdVU1aDNSa2gwc1ZBejJ3TmltMm9BZ0F1c1BvVkRDLWhicmtqZXY5WnFHZjlqcDVNWCIsImlkIjoiZmNfUl84WGFfZmxLSTJMa1BJUF9LTEE0UUlfNSJ9"
+    },
+    {
+      "question": "What are software development processes?",
+      "type": "ai_overview",
+      "page_token": "PvocO3icHdBNctowAEDh6SlygyzBxpgWZphM3ciApzK1LEvYm4wtGQz6M0SJBcuepaseJgfIZdJMt2_3vd9_5FGL9y-us7Z_XozHwzCMDsYcZDtiZnTU4_r5qtmY1VI2NROL2deZ_7BnS_CyiX6cN1FWIFBKLimWcOfHgK7iFwSMRWsZIFXhghiX6_KKJ4mkJ5Jxr8-auD_VNEUsNlc-CR1Rnw30uhVIcOBUKiSmZF4z_9sUe5uw1CKodvFr6jmMAilKWdH8lkat7Bwh3VAQBHnRb5CC0-0K_eQqzTDo16XyV1wjAyfVr2bV2UZ5IfIjkwYkpTo5wcImDeUGB_LMTixgyoUUzM98HWnQ8Xx368qSzFUDbAKFuxRAZjvPwgwjlCNzzIpuC0Hx6Yxv-PG7S5XcMh_tM5GAhkRnFs9nDYbTPJBhNdzv2esyuP__c_m0V3bRX8zhL7u0tW35U23fxN0H-AdhiozE",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=PvocO3icHdBNctowAEDh6SlygyzBxpgWZphM3ciApzK1LEvYm4wtGQz6M0SJBcuepaseJgfIZdJMt2_3vd9_5FGL9y-us7Z_XozHwzCMDsYcZDtiZnTU4_r5qtmY1VI2NROL2deZ_7BnS_CyiX6cN1FWIFBKLimWcOfHgK7iFwSMRWsZIFXhghiX6_KKJ4mkJ5Jxr8-auD_VNEUsNlc-CR1Rnw30uhVIcOBUKiSmZF4z_9sUe5uw1CKodvFr6jmMAilKWdH8lkat7Bwh3VAQBHnRb5CC0-0K_eQqzTDo16XyV1wjAyfVr2bV2UZ5IfIjkwYkpTo5wcImDeUGB_LMTixgyoUUzM98HWnQ8Xx368qSzFUDbAKFuxRAZjvPwgwjlCNzzIpuC0Hx6Yxv-PG7S5XcMh_tM5GAhkRnFs9nDYbTPJBhNdzv2esyuP__c_m0V3bRX8zhL7u0tW35U23fxN0H-AdhiozE",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaWExaE1SbXQzY0Uxa1N6VlZXVkl3UmxGaFpHWmxPSGxGVjNKTGVqSXlYM1JXZWpKWlkyaE5iRTVuUjNVdFNVNXlMVlpWVnpobGJUbFlkemRHZFRaME5rdFdibEUyYWsxa2JXVXRjRWxZYjBGWFVFZHJSMVEzUzFGM1VSSVhVbDg0V0dGZlpteExTVEpNYTFCSlVGOUxURUUwVVVrYUlrRklUakJGTjBWd1NVbExhVlowT0d0b2NXOUJSMFpYYjNad2VWZGlZV3hhTlZFIiwiZmN2IjoiMyIsImVpIjoiUl84WGFfZmxLSTJMa1BJUF9LTEE0UUkiLCJxYyI6IkNoeHpiMlowZDJGeVpTQmtaWFpsYkc5d2JXVnVkQ0J3Y205alpYTnpFQUI5bVB3d1B3IiwicXVlc3Rpb24iOiJXaGF0IGFyZSBzb2Z0d2FyZSBkZXZlbG9wbWVudCBwcm9jZXNzZXM/IiwibGsiOiJjNU5TTDg5SUxGRklMRXBWS001UEt5a0hNVkpTeTFKejhndHlVX05LRkFxSzhwTlRpNHRUaXdFIiwiYnMiOiJjNVdPTVF2Q01CQkdjYjNKT2FqY3BvS3RVRkRIREhaMEUzR1UwRnpOVUwzUUM4M2ZOM1VRaENKMnZ2ZnVlMkFndnpvVDBMU0V3UkVlVUlLNWt5RFhLRnlIMkI4c2RkU3dmOUF6NkdLcnNqakdnQnRrWHhPN0pKRF9zWkNyVFJ3aGdJWjV5U25nWEo2TzZFeEh1RWR1VTVoM1JraDBzVkF6MndOaW0yb0FnQXVzUG9WREMtaGJya2pldjlacUdmOWpwNU1YIiwiaWQiOiJmY19SXzhYYV9mbEtJMkxrUElQX0tMQTRRSV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaWExaE1SbXQzY0Uxa1N6VlZXVkl3UmxGaFpHWmxPSGxGVjNKTGVqSXlYM1JXZWpKWlkyaE5iRTVuUjNVdFNVNXlMVlpWVnpobGJUbFlkemRHZFRaME5rdFdibEUyYWsxa2JXVXRjRWxZYjBGWFVFZHJSMVEzUzFGM1VSSVhVbDg0V0dGZlpteExTVEpNYTFCSlVGOUxURUUwVVVrYUlrRklUakJGTjBWd1NVbExhVlowT0d0b2NXOUJSMFpYYjNad2VWZGlZV3hhTlZFIiwiZmN2IjoiMyIsImVpIjoiUl84WGFfZmxLSTJMa1BJUF9LTEE0UUkiLCJxYyI6IkNoeHpiMlowZDJGeVpTQmtaWFpsYkc5d2JXVnVkQ0J3Y205alpYTnpFQUI5bVB3d1B3IiwicXVlc3Rpb24iOiJXaGF0IGFyZSBzb2Z0d2FyZSBkZXZlbG9wbWVudCBwcm9jZXNzZXM%2FIiwibGsiOiJjNU5TTDg5SUxGRklMRXBWS001UEt5a0hNVkpTeTFKejhndHlVX05LRkFxSzhwTlRpNHRUaXdFIiwiYnMiOiJjNVdPTVF2Q01CQkdjYjNKT2FqY3BvS3RVRkRIREhaMEUzR1UwRnpOVUwzUUM4M2ZOM1VRaENKMnZ2ZnVlMkFndnpvVDBMU0V3UkVlVUlLNWt5RFhLRnlIMkI4c2RkU3dmOUF6NkdLcnNqakdnQnRrWHhPN0pKRF9zWkNyVFJ3aGdJWjV5U25nWEo2TzZFeEh1RWR1VTVoM1JraDBzVkF6MndOaW0yb0FnQXVzUG9WREMtaGJya2pldjlacUdmOWpwNU1YIiwiaWQiOiJmY19SXzhYYV9mbEtJMkxrUElQX0tMQTRRSV81In0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "The software development process—often called the Software Development Life Cycle (SDLC)—is [यहां से हाइलाइट हो रहा है] a structured series of steps teams use to plan, build, test, and maintain software [यहां तक हाइलाइट हो रहा है] . Breaking the work into clear stages keeps projects on track, catches bugs early, and helps teams deliver reliable products.",
+        "snippet_highlighted_words": [
+          "[यहां से हाइलाइट हो रहा है] a structured series of steps teams use to plan, build, test, and maintain software [यहां तक हाइलाइट हो रहा है]"
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Core Stages"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Planning & Requirement Analysis: Define goals, scope, budget, and what users or stakeholders actually need the software to do."
+          },
+          {
+            "snippet": "Design: Map out the system architecture, database structure, and user interface before writing heavy code."
+          },
+          {
+            "snippet": "Implementation (Coding): Write and integrate the actual code based on the design specs."
+          },
+          {
+            "snippet": "Testing: Check for bugs, security gaps, and performance issues to make sure everything works as expected."
+          },
+          {
+            "snippet": "Deployment: Release the software to users in a live production environment."
+          },
+          {
+            "snippet": "Maintenance: Fix post-launch bugs, apply updates, and add improvements based on user feedback.",
+            "reference_indexes": [
+              1,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Common Approaches (Methodologies)"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "How teams move through these stages depends on the project:",
+        "reference_indexes": [
+          2,
+          3
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Agile: Builds software in short, repeatable cycles (sprints) with frequent feedback and room to adapt."
+          },
+          {
+            "snippet": "Waterfall: Moves linearly from one stage to the next; works best when requirements are fixed upfront."
+          },
+          {
+            "snippet": "Iterative / Spiral: Refines the product across repeated versions or risk-focused loops, catching problems early.",
+            "reference_indexes": [
+              3,
+              5,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "You can read a detailed breakdown in IBM's software development guide or explore process models on Wikipedia's software development process overview.",
+        "snippet_links": [
+          {
+            "text": "IBM's software development guide",
+            "link": "https://www.ibm.com/think/topics/software-development"
+          },
+          {
+            "text": "Wikipedia's software development process overview",
+            "link": "https://en.wikipedia.org/wiki/Software_development_process"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          2
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Software development process - Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Software_development_process",
+        "snippet": "# · A software development process prescribes a process for developing software. It typically divides an overall effort into smaller steps or sub-processes that ar...",
+        "source": "Wikipedia",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://en.wikipedia.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 1,
+        "title": "Software Development Life Cycle | Microsoft Power Automate",
+        "link": "https://www.microsoft.com/en-us/power-platform/topics/phases-of-the-software-development-lifecycle",
+        "snippet": "# Frequently asked questions * 01/ What are the main phases of SDLC? The seven key phases of the software development life cycle (SDLC) include: Planning. Set clea...",
+        "source": "Microsoft",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.microsoft.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNXSIuH0rKrl2PMYfcGq09W6MglGTThuo0g1PB4aKDmNKax9DBuftyMBro9mnqy8FT-uQ4MiKkczZBAqAiTE9gnyeU6piGmeoLOnaA9JMHL-FVq5xdNfhlzRDu6h4CLWf_89gg9WRa59cA48EOE3Vnmsw"
+      },
+      {
+        "index": 2,
+        "title": "What Is Software Development? | IBM",
+        "link": "https://www.ibm.com/think/topics/software-development",
+        "snippet": "# What is software development? * The software development life cycle (SDLC) is a step-by-step process that development teams use to create high-quality, cost-effe...",
+        "source": "IBM",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.ibm.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFn_b9DGXiFXPRf5JQ8VUtUt9JGuS9TZSBWWSTqp8-IfGRT2T_Sw16Ks6biYWMxmiVzc2fQQ_i7jyobBwldYubfweq5zg9vkS3zN_CVBAvjbfh5Whn5Q4l6EP161TSa4bEgrg5SdcxmORcsNhy0eBnn10"
+      },
+      {
+        "index": 3,
+        "title": "Software Development Process & Methodologies",
+        "link": "https://www.youtube.com/watch?v=IBMsY9TstJ0",
+        "snippet": "but creating software isn't random it follows a structured process to ensure it works correctly. let's find out how every software starts with a problem developers...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUId7d_QCe98X54MKFGEoSap05rxaWOU4mNyQDLPPzsc1wPa-7qwf2Z7xt9iX-202uSyOfR8ykHSZzzOdjbrZg3td6jMX7f2qhiORqUilPIMffod7XaRDDlDlijCucQ01e_Fe6K_6N2QhBQr1HyQ7MIQU"
+      },
+      {
+        "index": 4,
+        "title": "6 basic steps of software development process | PPTX - Slideshare",
+        "link": "https://www.slideshare.net/slideshow/6-basic-steps-of-software-development-process/25481977",
+        "snippet": "The document outlines the six basic stages of the software development life cycle: 1) Requirement gathering and analysis, 2) System analysis, 3) System design, 4) ...",
+        "source": "Slideshare",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.slideshare.net&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNu9IBooQHOR1aKxzZZDUq7AjPSfp8voPl9V7kVVfKdU8ukie-bb7EhnszlfGkYbCziEXb9Z-G-aZxYPTbHUk_fDWuOJ1IZTjgKlvgc0suorTpVGFk9W10lTzKvJyN9j6YwPzAOLSr70sOU1L0MN_B1FA"
+      },
+      {
+        "index": 5,
+        "title": "6 Stages for Software Development Procedure You Need to Know - Saigon Technology",
+        "link": "https://saigontechnology.com/blog/6-stages-for-software-development-procedure-you-need-to-know/",
+        "snippet": "Software Development Lifecycle (SDLC): 6 stages including Gathering & Analysis of Requirement, Design, Coding/Implementation, Testing, Deployment Stage, and Mainte...",
+        "source": "Saigon Technology",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://saigontechnology.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh5BS0HDqj3XTbJydPSxjP-mKWHyvwAUT4Y2VvPagiL18AJwqrnr3wDTH8GgyNLg7a-0BWNQT_3Z7n8efUP7DmsQcEyldk74tl-Krxh7aJVig7eRFSRwr7xiiVHFMzwq9V6yy49-uvcaCE3FEGMzrcAKo"
+      },
+      {
+        "index": 6,
+        "title": "Software Development Life Cycle: 7 Key Phases",
+        "link": "https://www.harness.io/blog/software-development-life-cycle-phases",
+        "snippet": "# FAQ * What is the Software Development Life Cycle (SDLC)? The Software Development Life Cycle (SDLC) is a structured process used to develop high-quality softwar...",
+        "source": "Harness",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.harness.io&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjDKYJzV-_M0x8hp-yj4nvONzBgd6CNvDbsvUX-y9GnPtaFvMZMy5Xi8D_iOj83sVgIVHlchthPUmPJvL6HdJXN9Yg0EfONW2jkTWFjKDqP5RS4MAt-vLCXrBCL09K9LYMJy46rf9OiJ5O-aujxZ1tpS0"
+      },
+      {
+        "index": 7,
+        "title": "What is Software Development?",
+        "link": "https://www.youtube.com/watch?t=1&v=Xk14_i4QWQ8",
+        "snippet": "The initial phase is planning and requirement analysis, where the software's purpose, scope, and functionality are defined, and developers gather requirements from...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBc2Pme8DwmLKawQfs34T64Kwm6-Wm2Mg8d1F4Z7xkD3fVJWCVLlpJgrFJ2xTNkscRyccQ6NW20yPOxY-x04KnRUrrnwU4IzwuS3cQsjMVkB3CEwFw2lbthQUpqGsfi_-Jv0L-RzLFEqpDnDaYeY4kK00"
+      },
+      {
+        "index": 8,
+        "title": "Software Development Process - GeeksforGeeks",
+        "link": "https://www.geeksforgeeks.org/software-engineering/software-development-process/",
+        "snippet": "Software Development Process: Communication, Requirement Gathering, Feasibility Study, System Analysis, Software Design, Coding, Testing, Integration, Implementati...",
+        "source": "GeeksforGeeks",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.geeksforgeeks.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRkk4zAsWl-ux7qUnRJDL7EKoHQLu11MNvGf_bx3BcEvbTSDyTh1iccsZPIx_d_9leNL-Z2xDc-6oq6O14Smhwsd4pOrSPfo1lKDDVpSZHZ56Tx6Qa4gw6zktQYAbnww5dNP6C5BzDCw05ZHJazU5bNd0"
+      },
+      {
+        "index": 9,
+        "title": "The 5 Stages of the Agile Software Development Lifecycle - Mendix",
+        "link": "https://www.mendix.com/blog/agile-software-development-lifecycle-stages/",
+        "snippet": "Frequently Asked Questions * Ideation: Define goals, requirements, and scope. * Development: Build the first iteration with incremental steps. * Testing: Ensure fu...",
+        "source": "Mendix",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.mendix.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTA-bFgW9-Mxz8vq5_g76jvRkVw7hr28I4QINoif0nUiZYKlbkNMxO0ORzb5MKhm9w288tj-RS8s_3FSUjzQG9PZCS9CIfvMKXmStTJ0lDX2U2Aca7_V4Vs5YftOBdE16FkKocxCel-NZik4pzk8sxoWFE"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Software Development Process",
+      "link": "https://www.geeksforgeeks.org/software-engineering/software-development-process/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.geeksforgeeks.org/software-engineering/software-development-process/&usg=AOvVaw1PzuZJuhr4xDEaz7wJlBz1",
+      "displayed_link": "https://www.geeksforgeeks.org › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwujUQvjUUujEUvjUUujUUujUUujUUvjUYvjUYvjUYujUUvjUUvjUYwi0MvjUYvjUaDgY7PAAAAEXRSTlMACRRIe7hrNKX_21qN6SD0zVxKFHYAAACqSURBVHgB3Y8FkgMgEASxlcGW_7_2sPPkAUmjXei4t8N7_0RCTETEclZkSZK7HhSbXJbUI43PaiejxHWgzVUFpqRh9R6V0levaD7C0pYS3C9kgAc0uIdUEIx_hRh4As9FQssHg-GHrEWF9kWYb9Z8pceBlYzR4o5bDZ1X2kUy6yvmQK5RmAzVBUKrRYoaTtCY10uGrTKOfEUKqQGg4rdwnpLZ_0zkfskr8gHhwgjM82lwXwAAAABJRU5ErkJggg.png",
+      "date": "23 जुल॰ 2025",
+      "snippet": "Software Development Process · 1. Communication · 2. Requirement Gathering · 3. Feasibility Study · 4. System Analysis(A planning phase) · 5.",
+      "snippet_highlighted_words": [
+        "1. Communication"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Software Development Process · 1. Communication · 2. Requirement Gathering · 3. Feasibility Study · 4. System Analysis(A planning phase) · 5.",
+          "source_info_link": "https://www.geeksforgeeks.org/software-engineering/software-development-process/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwujUQvjUUujEUvjUUujUUujUUujUUvjUYvjUYvjUYujUUvjUUvjUYwi0MvjUYvjUaDgY7PAAAAEXRSTlMACRRIe7hrNKX_21qN6SD0zVxKFHYAAACqSURBVHgB3Y8FkgMgEASxlcGW_7_2sPPkAUmjXei4t8N7_0RCTETEclZkSZK7HhSbXJbUI43PaiejxHWgzVUFpqRh9R6V0levaD7C0pYS3C9kgAc0uIdUEIx_hRh4As9FQssHg-GHrEWF9kWYb9Z8pceBlYzR4o5bDZ1X2kUy6yvmQK5RmAzVBUKrRYoaTtCY10uGrTKOfEUKqQGg4rdwnpLZ_0zkfskr8gHhwgjM82lwXwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=ClBodHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9zb2Z0d2FyZS1lbmdpbmVlcmluZy9zb2Z0d2FyZS1kZXZlbG9wbWVudC1wcm9jZXNzLxIEGgIIABrGBhICCAEaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQKAGCAAQABgAIAAqbwoIc29mdHdhcmUV56TpQBoLcHJvZ3JhbW1pbmcaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVkZXZlbG9wbWVudBoNaXY7ZDtzb2Z0d2FyZRoQaXY7ZDtwcm9ncmFtbWluZyrYAQoLZGV2ZWxvcG1lbnQVGGrXQBoDZGV2GgpkZXZlbG9wZXJzGgtwcm9ncmFtbWluZxob4KSh4KWH4KS14KSy4KSq4KSu4KWH4KSC4KSfGg_gpLXgpL_gpJXgpL7gpLgaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaEmRldmVsb3BtZW50cHJvY2VzcxoQaXY7ZDtkZXZlbG9wbWVudBoIaXY7ZDtkZXYaD2l2O2Q7ZGV2ZWxvcGVycxoQaXY7ZDtlbmdpbmVlcmluZxoQaXY7ZDtwcm9ncmFtbWluZyqIAQoHcHJvY2VzcxWve9JAGglwcm9jZXNzZXMaCnByb2Nlc3NpbmcaG-CkquCljeCksOCkleCljeCksOCkv-Ckr-CkvhoV4KSq4KWN4KSw4KWL4KS44KWH4KS4GhJkZXZlbG9wbWVudHByb2Nlc3MaDGl2O2Q7cHJvY2VzcxoLaXY7ZDttZXRob2QyUGh0dHBzOi8vd3d3LmdlZWtzZm9yZ2Vla3Mub3JnL3NvZnR3YXJlLWVuZ2luZWVyaW5nL3NvZnR3YXJlLWRldmVsb3BtZW50LXByb2Nlc3MvOjM8Yj5Tb2Z0d2FyZSBEZXZlbG9wbWVudCBQcm9jZXNzPC9iPiAtIEdlZWtzZm9yR2Vla3NCtwFTb2Z0d2FyZSBEZXZlbG9wbWVudCBQcm9jZXNzICZtaWRkb3Q7IDxiPjEuIENvbW11bmljYXRpb248L2I-ICZtaWRkb3Q7IDIuIFJlcXVpcmVtZW50IEdhdGhlcmluZyAmbWlkZG90OyAzLiBGZWFzaWJpbGl0eSBTdHVkeSAmbWlkZG90OyA0LiBTeXN0ZW0gQW5hbHlzaXMoQSBwbGFubmluZyBwaGFzZSkgJm1pZGRvdDsgNS4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=ClBodHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9zb2Z0d2FyZS1lbmdpbmVlcmluZy9zb2Z0d2FyZS1kZXZlbG9wbWVudC1wcm9jZXNzLxIEGgIIABrGBhICCAEaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQKAGCAAQABgAIAAqbwoIc29mdHdhcmUV56TpQBoLcHJvZ3JhbW1pbmcaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVkZXZlbG9wbWVudBoNaXY7ZDtzb2Z0d2FyZRoQaXY7ZDtwcm9ncmFtbWluZyrYAQoLZGV2ZWxvcG1lbnQVGGrXQBoDZGV2GgpkZXZlbG9wZXJzGgtwcm9ncmFtbWluZxob4KSh4KWH4KS14KSy4KSq4KSu4KWH4KSC4KSfGg_gpLXgpL_gpJXgpL7gpLgaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaEmRldmVsb3BtZW50cHJvY2VzcxoQaXY7ZDtkZXZlbG9wbWVudBoIaXY7ZDtkZXYaD2l2O2Q7ZGV2ZWxvcGVycxoQaXY7ZDtlbmdpbmVlcmluZxoQaXY7ZDtwcm9ncmFtbWluZyqIAQoHcHJvY2VzcxWve9JAGglwcm9jZXNzZXMaCnByb2Nlc3NpbmcaG-CkquCljeCksOCkleCljeCksOCkv-Ckr-CkvhoV4KSq4KWN4KSw4KWL4KS44KWH4KS4GhJkZXZlbG9wbWVudHByb2Nlc3MaDGl2O2Q7cHJvY2VzcxoLaXY7ZDttZXRob2QyUGh0dHBzOi8vd3d3LmdlZWtzZm9yZ2Vla3Mub3JnL3NvZnR3YXJlLWVuZ2luZWVyaW5nL3NvZnR3YXJlLWRldmVsb3BtZW50LXByb2Nlc3MvOjM8Yj5Tb2Z0d2FyZSBEZXZlbG9wbWVudCBQcm9jZXNzPC9iPiAtIEdlZWtzZm9yR2Vla3NCtwFTb2Z0d2FyZSBEZXZlbG9wbWVudCBQcm9jZXNzICZtaWRkb3Q7IDxiPjEuIENvbW11bmljYXRpb248L2I-ICZtaWRkb3Q7IDIuIFJlcXVpcmVtZW50IEdhdGhlcmluZyAmbWlkZG90OyAzLiBGZWFzaWJpbGl0eSBTdHVkeSAmbWlkZG90OyA0LiBTeXN0ZW0gQW5hbHlzaXMoQSBwbGFubmluZyBwaGFzZSkgJm1pZGRvdDsgNS4iAhABSABYAGgA",
+      "source": "GeeksforGeeks"
+    },
+    {
+      "position": 2,
+      "title": "Software development process",
+      "link": "https://en.wikipedia.org/wiki/Software_development_process",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://en.wikipedia.org/wiki/Software_development_process&usg=AOvVaw0IWIQHWZ9L9WiLC2GMHHAr",
+      "displayed_link": "https://en.wikipedia.org › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png",
+      "snippet": "A software development process prescribes a process for developing software. It typically divides an overall effort into smaller steps or sub-processes that are ...",
+      "snippet_highlighted_words": [
+        "bes a process for developing software"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Methodology",
+            "link": "https://en.wikipedia.org/wiki/Software_development_process#Methodology"
+          },
+          {
+            "title": "History",
+            "link": "https://en.wikipedia.org/wiki/Software_development_process#History"
+          },
+          {
+            "title": "Examples",
+            "link": "https://en.wikipedia.org/wiki/Software_development_process#Examples"
+          },
+          {
+            "title": "Process meta-models",
+            "link": "https://en.wikipedia.org/wiki/Software_development_process#Process_meta-models"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "A software development process prescribes a process for developing software. It typically divides an overall effort into smaller steps or sub-processes that are ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/Software_development_process",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CjpodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9Tb2Z0d2FyZV9kZXZlbG9wbWVudF9wcm9jZXNzEgQaAggAGqUGEgIIARoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA_wUIABAAGAAgACpvCghzb2Z0d2FyZRVHnatAGgtwcm9ncmFtbWluZxob4KS44KWJ4KSr4KWN4KSf4KS14KWH4KSv4KSwGhNzb2Z0d2FyZWRldmVsb3BtZW50Gg1pdjtkO3NvZnR3YXJlGhBpdjtkO3Byb2dyYW1taW5nKtgBCgtkZXZlbG9wbWVudBWI3qhAGgNkZXYaCmRldmVsb3BlcnMaC3Byb2dyYW1taW5nGhvgpKHgpYfgpLXgpLLgpKrgpK7gpYfgpILgpJ8aD-CkteCkv-CkleCkvuCkuBoTc29mdHdhcmVkZXZlbG9wbWVudBoSZGV2ZWxvcG1lbnRwcm9jZXNzGhBpdjtkO2RldmVsb3BtZW50GghpdjtkO2RldhoPaXY7ZDtkZXZlbG9wZXJzGhBpdjtkO2VuZ2luZWVyaW5nGhBpdjtkO3Byb2dyYW1taW5nKogBCgdwcm9jZXNzFWChqEAaCXByb2Nlc3NlcxoKcHJvY2Vzc2luZxob4KSq4KWN4KSw4KSV4KWN4KSw4KS_4KSv4KS-GhXgpKrgpY3gpLDgpYvgpLjgpYfgpLgaEmRldmVsb3BtZW50cHJvY2VzcxoMaXY7ZDtwcm9jZXNzGgtpdjtkO21ldGhvZDI6aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU29mdHdhcmVfZGV2ZWxvcG1lbnRfcHJvY2VzczovPGI-U29mdHdhcmUgZGV2ZWxvcG1lbnQgcHJvY2VzczwvYj4gLSBXaWtpcGVkaWFCsAFBIHNvZnR3YXJlIGRldmVsb3BtZW50IHByb2Nlc3MgcHJlc2NyaTxiPmJlcyBhIHByb2Nlc3MgZm9yIGRldmVsb3Bpbmcgc29mdHdhcmU8L2I-LiBJdCB0eXBpY2FsbHkgZGl2aWRlcyBhbiBvdmVyYWxsIGVmZm9ydCBpbnRvIHNtYWxsZXIgc3RlcHMgb3Igc3ViLXByb2Nlc3NlcyB0aGF0IGFyZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CjpodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9Tb2Z0d2FyZV9kZXZlbG9wbWVudF9wcm9jZXNzEgQaAggAGqUGEgIIARoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA_wUIABAAGAAgACpvCghzb2Z0d2FyZRVHnatAGgtwcm9ncmFtbWluZxob4KS44KWJ4KSr4KWN4KSf4KS14KWH4KSv4KSwGhNzb2Z0d2FyZWRldmVsb3BtZW50Gg1pdjtkO3NvZnR3YXJlGhBpdjtkO3Byb2dyYW1taW5nKtgBCgtkZXZlbG9wbWVudBWI3qhAGgNkZXYaCmRldmVsb3BlcnMaC3Byb2dyYW1taW5nGhvgpKHgpYfgpLXgpLLgpKrgpK7gpYfgpILgpJ8aD-CkteCkv-CkleCkvuCkuBoTc29mdHdhcmVkZXZlbG9wbWVudBoSZGV2ZWxvcG1lbnRwcm9jZXNzGhBpdjtkO2RldmVsb3BtZW50GghpdjtkO2RldhoPaXY7ZDtkZXZlbG9wZXJzGhBpdjtkO2VuZ2luZWVyaW5nGhBpdjtkO3Byb2dyYW1taW5nKogBCgdwcm9jZXNzFWChqEAaCXByb2Nlc3NlcxoKcHJvY2Vzc2luZxob4KSq4KWN4KSw4KSV4KWN4KSw4KS_4KSv4KS-GhXgpKrgpY3gpLDgpYvgpLjgpYfgpLgaEmRldmVsb3BtZW50cHJvY2VzcxoMaXY7ZDtwcm9jZXNzGgtpdjtkO21ldGhvZDI6aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU29mdHdhcmVfZGV2ZWxvcG1lbnRfcHJvY2VzczovPGI-U29mdHdhcmUgZGV2ZWxvcG1lbnQgcHJvY2VzczwvYj4gLSBXaWtpcGVkaWFCsAFBIHNvZnR3YXJlIGRldmVsb3BtZW50IHByb2Nlc3MgcHJlc2NyaTxiPmJlcyBhIHByb2Nlc3MgZm9yIGRldmVsb3Bpbmcgc29mdHdhcmU8L2I-LiBJdCB0eXBpY2FsbHkgZGl2aWRlcyBhbiBvdmVyYWxsIGVmZm9ydCBpbnRvIHNtYWxsZXIgc3RlcHMgb3Igc3ViLXByb2Nlc3NlcyB0aGF0IGFyZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 3,
+      "title": "What Is Software Development?",
+      "link": "https://www.ibm.com/think/topics/software-development",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.ibm.com/think/topics/software-development&usg=AOvVaw25ylEiUj03EL_X4RMI7RWq",
+      "displayed_link": "https://www.ibm.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEWHjZZHcEyHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZb1o-AuAAAADnRSTlP-AAoZ6YuxMkJgxZx00nACI7QAAAEASURBVCiRjZLrdsQgCISHizeM7_-6BbRNN92zp_yICZ_BYRD0IfAvOIHKRFyB-YQTdcKIDLP-0AMZlahABIWogl___AgnZtlly3yWTSEmRGJb2KMVccS81zd9jgWs8d6ECp1TQ9kDer0rhIbkK6vfUJaw2s6YMi-5oSi44Zw20Bgq37ABAa1mGDp5om3YoTWgnghY4-nQmZSA3YW4lB6wSO5pUf_AjA1DR8NSpnfQB7X2aBOWkVEOjPHr8nVpSj7RKZMubcAuc1e8T8nwPt0tu5Yjf4Ezku1ejpxOMkzYThrSFcG2kV-m4ocO5rG9-TOypqFGb_Z6qXsp_ff3xxv_BVLvB4QqKcy9AAAAAElFTkSuQmCC.png",
+      "snippet": "Software development refers to a set of computer science activities dedicated to the process of creating, designing, deploying and supporting software.",
+      "snippet_highlighted_words": [
+        "creating, designing, deploying and supporting software"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Software development refers to a set of computer science activities dedicated to the process of creating, designing, deploying and supporting software.",
+          "source_info_link": "https://www.ibm.com/think/topics/software-development",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEWHjZZHcEyHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZb1o-AuAAAADnRSTlP-AAoZ6YuxMkJgxZx00nACI7QAAAEASURBVCiRjZLrdsQgCISHizeM7_-6BbRNN92zp_yICZ_BYRD0IfAvOIHKRFyB-YQTdcKIDLP-0AMZlahABIWogl___AgnZtlly3yWTSEmRGJb2KMVccS81zd9jgWs8d6ECp1TQ9kDer0rhIbkK6vfUJaw2s6YMi-5oSi44Zw20Bgq37ABAa1mGDp5om3YoTWgnghY4-nQmZSA3YW4lB6wSO5pUf_AjA1DR8NSpnfQB7X2aBOWkVEOjPHr8nVpSj7RKZMubcAuc1e8T8nwPt0tu5Yjf4Ezku1ejpxOMkzYThrSFcG2kV-m4ocO5rG9-TOypqFGb_Z6qXsp_ff3xxv_BVLvB4QqKcy9AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CjVodHRwczovL3d3dy5pYm0uY29tL3RoaW5rL3RvcGljcy9zb2Z0d2FyZS1kZXZlbG9wbWVudBIEGgIIABqJBhICCAEaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQOMFCAAQABgAIAAqbwoIc29mdHdhcmUVTOq3QBoLcHJvZ3JhbW1pbmcaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVkZXZlbG9wbWVudBoNaXY7ZDtzb2Z0d2FyZRoQaXY7ZDtwcm9ncmFtbWluZyrYAQoLZGV2ZWxvcG1lbnQVMoypQBoDZGV2GgpkZXZlbG9wZXJzGgtwcm9ncmFtbWluZxob4KSh4KWH4KS14KSy4KSq4KSu4KWH4KSC4KSfGg_gpLXgpL_gpJXgpL7gpLgaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaEmRldmVsb3BtZW50cHJvY2VzcxoQaXY7ZDtkZXZlbG9wbWVudBoIaXY7ZDtkZXYaD2l2O2Q7ZGV2ZWxvcGVycxoQaXY7ZDtlbmdpbmVlcmluZxoQaXY7ZDtwcm9ncmFtbWluZyqIAQoHcHJvY2VzcxXQ9Mw_Gglwcm9jZXNzZXMaCnByb2Nlc3NpbmcaG-CkquCljeCksOCkleCljeCksOCkv-Ckr-CkvhoV4KSq4KWN4KSw4KWL4KS44KWH4KS4GhJkZXZlbG9wbWVudHByb2Nlc3MaDGl2O2Q7cHJvY2VzcxoLaXY7ZDttZXRob2QyNWh0dHBzOi8vd3d3LmlibS5jb20vdGhpbmsvdG9waWNzL3NvZnR3YXJlLWRldmVsb3BtZW50OipXaGF0IElzIDxiPlNvZnR3YXJlIERldmVsb3BtZW50PC9iPj8gfCBJQk1CngFTb2Z0d2FyZSBkZXZlbG9wbWVudCByZWZlcnMgdG8gYSBzZXQgb2YgY29tcHV0ZXIgc2NpZW5jZSBhY3Rpdml0aWVzIGRlZGljYXRlZCB0byB0aGUgcHJvY2VzcyBvZiA8Yj5jcmVhdGluZywgZGVzaWduaW5nLCBkZXBsb3lpbmcgYW5kIHN1cHBvcnRpbmcgc29mdHdhcmU8L2I-LiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CjVodHRwczovL3d3dy5pYm0uY29tL3RoaW5rL3RvcGljcy9zb2Z0d2FyZS1kZXZlbG9wbWVudBIEGgIIABqJBhICCAEaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQOMFCAAQABgAIAAqbwoIc29mdHdhcmUVTOq3QBoLcHJvZ3JhbW1pbmcaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVkZXZlbG9wbWVudBoNaXY7ZDtzb2Z0d2FyZRoQaXY7ZDtwcm9ncmFtbWluZyrYAQoLZGV2ZWxvcG1lbnQVMoypQBoDZGV2GgpkZXZlbG9wZXJzGgtwcm9ncmFtbWluZxob4KSh4KWH4KS14KSy4KSq4KSu4KWH4KSC4KSfGg_gpLXgpL_gpJXgpL7gpLgaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaEmRldmVsb3BtZW50cHJvY2VzcxoQaXY7ZDtkZXZlbG9wbWVudBoIaXY7ZDtkZXYaD2l2O2Q7ZGV2ZWxvcGVycxoQaXY7ZDtlbmdpbmVlcmluZxoQaXY7ZDtwcm9ncmFtbWluZyqIAQoHcHJvY2VzcxXQ9Mw_Gglwcm9jZXNzZXMaCnByb2Nlc3NpbmcaG-CkquCljeCksOCkleCljeCksOCkv-Ckr-CkvhoV4KSq4KWN4KSw4KWL4KS44KWH4KS4GhJkZXZlbG9wbWVudHByb2Nlc3MaDGl2O2Q7cHJvY2VzcxoLaXY7ZDttZXRob2QyNWh0dHBzOi8vd3d3LmlibS5jb20vdGhpbmsvdG9waWNzL3NvZnR3YXJlLWRldmVsb3BtZW50OipXaGF0IElzIDxiPlNvZnR3YXJlIERldmVsb3BtZW50PC9iPj8gfCBJQk1CngFTb2Z0d2FyZSBkZXZlbG9wbWVudCByZWZlcnMgdG8gYSBzZXQgb2YgY29tcHV0ZXIgc2NpZW5jZSBhY3Rpdml0aWVzIGRlZGljYXRlZCB0byB0aGUgcHJvY2VzcyBvZiA8Yj5jcmVhdGluZywgZGVzaWduaW5nLCBkZXBsb3lpbmcgYW5kIHN1cHBvcnRpbmcgc29mdHdhcmU8L2I-LiICEAFIAFgAaAA",
+      "source": "IBM"
+    },
+    {
+      "position": 4,
+      "title": "The Seven Phases of the Software Development Life Cycle",
+      "link": "https://www.harness.io/blog/software-development-life-cycle-phases",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.harness.io/blog/software-development-life-cycle-phases&usg=AOvVaw274VKXWNhK8xvmKaPnI36R",
+      "displayed_link": "https://www.harness.io › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEwAreQAreQAreQAreQAreQAreQAreQAreQAreQAreQAreQAreQAreQAreQAreTCZjbRAAAAD3RSTlMAuiLZYuk4UcV8pwKY-RChKo4pAAAAxklEQVQokX3SWxKDIAwF0GAkURTZ_26leSgI03w44FFzQwvwFodccD9gVlvR4olh8Vr_2Khi2wE8UbW6OJZBxYKuv6r9og7BfV_PIrr2qWS-aMpP5Mz-6AZJVN9btG_FaDnT8w5Z5h0ue-ZV-k3EEp_qNbWHS7qpKxTEdoYoG9Jm-nV4c4pGvZtU1YKpTHbV3nL3tH6iiP45O0zPEnzTHbXnDJ25nvAM0Vj_M-HHXPepucaUJ9ZmHq3RidWSg8jjv9aKaGm3NxfrFOhXg290AAAAAElFTkSuQmCC.png",
+      "date": "13 दिस॰ 2023",
+      "snippet": "The seven phases of the SDLC are: Planning, Requirements Analysis, Design, Coding, Testing, Deployment, and Maintenance. Each phase has specific ...",
+      "snippet_highlighted_words": [
+        "Planning, Requirements Analysis, Design, Coding, Testing, Deployment, and Maintenance"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The seven phases of the SDLC are: Planning, Requirements Analysis, Design, Coding, Testing, Deployment, and Maintenance. Each phase has specific ...",
+          "source_info_link": "https://www.harness.io/blog/software-development-life-cycle-phases",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEwAreQAreQAreQAreQAreQAreQAreQAreQAreQAreQAreQAreQAreQAreQAreTCZjbRAAAAD3RSTlMAuiLZYuk4UcV8pwKY-RChKo4pAAAAxklEQVQokX3SWxKDIAwF0GAkURTZ_26leSgI03w44FFzQwvwFodccD9gVlvR4olh8Vr_2Khi2wE8UbW6OJZBxYKuv6r9og7BfV_PIrr2qWS-aMpP5Mz-6AZJVN9btG_FaDnT8w5Z5h0ue-ZV-k3EEp_qNbWHS7qpKxTEdoYoG9Jm-nV4c4pGvZtU1YKpTHbV3nL3tH6iiP45O0zPEnzTHbXnDJ25nvAM0Vj_M-HHXPepucaUJ9ZmHq3RidWSg8jjv9aKaGm3NxfrFOhXg290AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CkJodHRwczovL3d3dy5oYXJuZXNzLmlvL2Jsb2cvc29mdHdhcmUtZGV2ZWxvcG1lbnQtbGlmZS1jeWNsZS1waGFzZXMSBBoCCAAarAYSAggAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkCGBggAEAAYACAAKm8KCHNvZnR3YXJlFQDulkAaC3Byb2dyYW1taW5nGhvgpLjgpYngpKvgpY3gpJ_gpLXgpYfgpK_gpLAaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaDWl2O2Q7c29mdHdhcmUaEGl2O2Q7cHJvZ3JhbW1pbmcq2AEKC2RldmVsb3BtZW50FYrQgkAaA2RldhoKZGV2ZWxvcGVycxoLcHJvZ3JhbW1pbmcaG-CkoeClh-CkteCksuCkquCkruClh-CkguCknxoP4KS14KS_4KSV4KS-4KS4GhNzb2Z0d2FyZWRldmVsb3BtZW50GhJkZXZlbG9wbWVudHByb2Nlc3MaEGl2O2Q7ZGV2ZWxvcG1lbnQaCGl2O2Q7ZGV2Gg9pdjtkO2RldmVsb3BlcnMaEGl2O2Q7ZW5naW5lZXJpbmcaEGl2O2Q7cHJvZ3JhbW1pbmcqiAEKB3Byb2Nlc3MVqNd3PxoJcHJvY2Vzc2VzGgpwcm9jZXNzaW5nGhvgpKrgpY3gpLDgpJXgpY3gpLDgpL_gpK_gpL4aFeCkquCljeCksOCli-CkuOClh-CkuBoSZGV2ZWxvcG1lbnRwcm9jZXNzGgxpdjtkO3Byb2Nlc3MaC2l2O2Q7bWV0aG9kMkJodHRwczovL3d3dy5oYXJuZXNzLmlvL2Jsb2cvc29mdHdhcmUtZGV2ZWxvcG1lbnQtbGlmZS1jeWNsZS1waGFzZXM6PjxiPlNvZnR3YXJlIERldmVsb3BtZW50PC9iPiBMaWZlIEN5Y2xlOiA3IEtleSBQaGFzZXMgLSBIYXJuZXNzQqABVGhlIHNldmVuIHBoYXNlcyBvZiB0aGUgU0RMQyBhcmU6IDxiPlBsYW5uaW5nLCBSZXF1aXJlbWVudHMgQW5hbHlzaXMsIERlc2lnbiwgQ29kaW5nLCBUZXN0aW5nLCBEZXBsb3ltZW50LCBhbmQgTWFpbnRlbmFuY2U8L2I-LiBFYWNoIHBoYXNlIGhhcyBzcGVjaWZpYyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CkJodHRwczovL3d3dy5oYXJuZXNzLmlvL2Jsb2cvc29mdHdhcmUtZGV2ZWxvcG1lbnQtbGlmZS1jeWNsZS1waGFzZXMSBBoCCAAarAYSAggAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkCGBggAEAAYACAAKm8KCHNvZnR3YXJlFQDulkAaC3Byb2dyYW1taW5nGhvgpLjgpYngpKvgpY3gpJ_gpLXgpYfgpK_gpLAaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaDWl2O2Q7c29mdHdhcmUaEGl2O2Q7cHJvZ3JhbW1pbmcq2AEKC2RldmVsb3BtZW50FYrQgkAaA2RldhoKZGV2ZWxvcGVycxoLcHJvZ3JhbW1pbmcaG-CkoeClh-CkteCksuCkquCkruClh-CkguCknxoP4KS14KS_4KSV4KS-4KS4GhNzb2Z0d2FyZWRldmVsb3BtZW50GhJkZXZlbG9wbWVudHByb2Nlc3MaEGl2O2Q7ZGV2ZWxvcG1lbnQaCGl2O2Q7ZGV2Gg9pdjtkO2RldmVsb3BlcnMaEGl2O2Q7ZW5naW5lZXJpbmcaEGl2O2Q7cHJvZ3JhbW1pbmcqiAEKB3Byb2Nlc3MVqNd3PxoJcHJvY2Vzc2VzGgpwcm9jZXNzaW5nGhvgpKrgpY3gpLDgpJXgpY3gpLDgpL_gpK_gpL4aFeCkquCljeCksOCli-CkuOClh-CkuBoSZGV2ZWxvcG1lbnRwcm9jZXNzGgxpdjtkO3Byb2Nlc3MaC2l2O2Q7bWV0aG9kMkJodHRwczovL3d3dy5oYXJuZXNzLmlvL2Jsb2cvc29mdHdhcmUtZGV2ZWxvcG1lbnQtbGlmZS1jeWNsZS1waGFzZXM6PjxiPlNvZnR3YXJlIERldmVsb3BtZW50PC9iPiBMaWZlIEN5Y2xlOiA3IEtleSBQaGFzZXMgLSBIYXJuZXNzQqABVGhlIHNldmVuIHBoYXNlcyBvZiB0aGUgU0RMQyBhcmU6IDxiPlBsYW5uaW5nLCBSZXF1aXJlbWVudHMgQW5hbHlzaXMsIERlc2lnbiwgQ29kaW5nLCBUZXN0aW5nLCBEZXBsb3ltZW50LCBhbmQgTWFpbnRlbmFuY2U8L2I-LiBFYWNoIHBoYXNlIGhhcyBzcGVjaWZpYyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Harness"
+    },
+    {
+      "position": 5,
+      "title": "Software Development Life Cycle | Microsoft Power Automate",
+      "link": "https://www.microsoft.com/en-us/power-platform/topics/phases-of-the-software-development-lifecycle",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.microsoft.com/en-us/power-platform/topics/phases-of-the-software-development-lifecycle&usg=AOvVaw0e_AFFIl1PWqr1kAAR6-T7",
+      "displayed_link": "https://www.microsoft.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAABnRSTlMAAAAAAABupgeRAAAAWklEQVR4AWP4FKBEJPrip8wABrV7GOp3EYtGhgWjFoxaMGrBqAXf_OSIRD995CEWVO9hqN1FLBoOYNlnotF3iI7_O4lHQOVL3hONPo9agB2NWjBqwagFoxYAAB2zMZ7bQW2tAAAAAElFTkSuQmCC.png",
+      "snippet": "Phases of the software development life cycle include planning, analysis, design, development, testing, deployment, and ongoing maintenance. Organizations use ...",
+      "snippet_highlighted_words": [
+        "planning, analysis, design, development, testing, deployment, and ongoing maintenance"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Phases of the software development life cycle include planning, analysis, design, development, testing, deployment, and ongoing maintenance. Organizations use ...",
+          "source_info_link": "https://www.microsoft.com/en-us/power-platform/topics/phases-of-the-software-development-lifecycle",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAABnRSTlMAAAAAAABupgeRAAAAWklEQVR4AWP4FKBEJPrip8wABrV7GOp3EYtGhgWjFoxaMGrBqAXf_OSIRD995CEWVO9hqN1FLBoOYNlnotF3iI7_O4lHQOVL3hONPo9agB2NWjBqwagFoxYAAB2zMZ7bQW2tAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CmJodHRwczovL3d3dy5taWNyb3NvZnQuY29tL2VuLXVzL3Bvd2VyLXBsYXRmb3JtL3RvcGljcy9waGFzZXMtb2YtdGhlLXNvZnR3YXJlLWRldmVsb3BtZW50LWxpZmVjeWNsZRIEGgIIABrdBhICCAAaACIAKgAyBggCEgJpbjoAQgQIAhAjSgBaAHIAegCCQLcGCAAQABgAIAAqbwoIc29mdHdhcmUVGje-QBoLcHJvZ3JhbW1pbmcaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVkZXZlbG9wbWVudBoNaXY7ZDtzb2Z0d2FyZRoQaXY7ZDtwcm9ncmFtbWluZyrYAQoLZGV2ZWxvcG1lbnQVh_vAQBoDZGV2GgpkZXZlbG9wZXJzGgtwcm9ncmFtbWluZxob4KSh4KWH4KS14KSy4KSq4KSu4KWH4KSC4KSfGg_gpLXgpL_gpJXgpL7gpLgaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaEmRldmVsb3BtZW50cHJvY2VzcxoQaXY7ZDtkZXZlbG9wbWVudBoIaXY7ZDtkZXYaD2l2O2Q7ZGV2ZWxvcGVycxoQaXY7ZDtlbmdpbmVlcmluZxoQaXY7ZDtwcm9ncmFtbWluZyqIAQoHcHJvY2VzcxWjXgZAGglwcm9jZXNzZXMaCnByb2Nlc3NpbmcaG-CkquCljeCksOCkleCljeCksOCkv-Ckr-CkvhoV4KSq4KWN4KSw4KWL4KS44KWH4KS4GhJkZXZlbG9wbWVudHByb2Nlc3MaDGl2O2Q7cHJvY2VzcxoLaXY7ZDttZXRob2QyYmh0dHBzOi8vd3d3Lm1pY3Jvc29mdC5jb20vZW4tdXMvcG93ZXItcGxhdGZvcm0vdG9waWNzL3BoYXNlcy1vZi10aGUtc29mdHdhcmUtZGV2ZWxvcG1lbnQtbGlmZWN5Y2xlOkE8Yj5Tb2Z0d2FyZSBEZXZlbG9wbWVudDwvYj4gTGlmZSBDeWNsZSB8IE1pY3Jvc29mdCBQb3dlciBBdXRvbWF0ZUKuAVBoYXNlcyBvZiB0aGUgc29mdHdhcmUgZGV2ZWxvcG1lbnQgbGlmZSBjeWNsZSBpbmNsdWRlIDxiPnBsYW5uaW5nLCBhbmFseXNpcywgZGVzaWduLCBkZXZlbG9wbWVudCwgdGVzdGluZywgZGVwbG95bWVudCwgYW5kIG9uZ29pbmcgbWFpbnRlbmFuY2U8L2I-LiBPcmdhbml6YXRpb25zIHVzZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CmJodHRwczovL3d3dy5taWNyb3NvZnQuY29tL2VuLXVzL3Bvd2VyLXBsYXRmb3JtL3RvcGljcy9waGFzZXMtb2YtdGhlLXNvZnR3YXJlLWRldmVsb3BtZW50LWxpZmVjeWNsZRIEGgIIABrdBhICCAAaACIAKgAyBggCEgJpbjoAQgQIAhAjSgBaAHIAegCCQLcGCAAQABgAIAAqbwoIc29mdHdhcmUVGje-QBoLcHJvZ3JhbW1pbmcaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVkZXZlbG9wbWVudBoNaXY7ZDtzb2Z0d2FyZRoQaXY7ZDtwcm9ncmFtbWluZyrYAQoLZGV2ZWxvcG1lbnQVh_vAQBoDZGV2GgpkZXZlbG9wZXJzGgtwcm9ncmFtbWluZxob4KSh4KWH4KS14KSy4KSq4KSu4KWH4KSC4KSfGg_gpLXgpL_gpJXgpL7gpLgaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaEmRldmVsb3BtZW50cHJvY2VzcxoQaXY7ZDtkZXZlbG9wbWVudBoIaXY7ZDtkZXYaD2l2O2Q7ZGV2ZWxvcGVycxoQaXY7ZDtlbmdpbmVlcmluZxoQaXY7ZDtwcm9ncmFtbWluZyqIAQoHcHJvY2VzcxWjXgZAGglwcm9jZXNzZXMaCnByb2Nlc3NpbmcaG-CkquCljeCksOCkleCljeCksOCkv-Ckr-CkvhoV4KSq4KWN4KSw4KWL4KS44KWH4KS4GhJkZXZlbG9wbWVudHByb2Nlc3MaDGl2O2Q7cHJvY2VzcxoLaXY7ZDttZXRob2QyYmh0dHBzOi8vd3d3Lm1pY3Jvc29mdC5jb20vZW4tdXMvcG93ZXItcGxhdGZvcm0vdG9waWNzL3BoYXNlcy1vZi10aGUtc29mdHdhcmUtZGV2ZWxvcG1lbnQtbGlmZWN5Y2xlOkE8Yj5Tb2Z0d2FyZSBEZXZlbG9wbWVudDwvYj4gTGlmZSBDeWNsZSB8IE1pY3Jvc29mdCBQb3dlciBBdXRvbWF0ZUKuAVBoYXNlcyBvZiB0aGUgc29mdHdhcmUgZGV2ZWxvcG1lbnQgbGlmZSBjeWNsZSBpbmNsdWRlIDxiPnBsYW5uaW5nLCBhbmFseXNpcywgZGVzaWduLCBkZXZlbG9wbWVudCwgdGVzdGluZywgZGVwbG95bWVudCwgYW5kIG9uZ29pbmcgbWFpbnRlbmFuY2U8L2I-LiBPcmdhbml6YXRpb25zIHVzZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Microsoft"
+    },
+    {
+      "position": 6,
+      "title": "Software Development Process Tutorial",
+      "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ",
+      "displayed_link": "3.7 हज़ार+ व्यू",
+      "date": "3 वर्ष पहले",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUBsKVRqt1x8mhm0uhrJaBuWS7bSbsN_HHw5aGsTUi8Pb3Qzg27br9KQ&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "The software development process involves planning, implementation, testing, and deployment/maintenance, with approaches like waterfall and agile.",
+      "duration": "5:29",
+      "key_moments": [
+        {
+          "time": "00:35",
+          "title": "Definition of a Software Development Process",
+          "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ&t=35"
+        },
+        {
+          "time": "00:45",
+          "title": "What Is the Software Development Plan",
+          "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ&t=45"
+        },
+        {
+          "time": "01:14",
+          "title": "Step 1 Planning",
+          "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ&t=74"
+        },
+        {
+          "time": "01:30",
+          "title": "Planning",
+          "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ&t=90"
+        },
+        {
+          "time": "02:06",
+          "title": "Implementation",
+          "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ&t=126"
+        },
+        {
+          "time": "02:42",
+          "title": "Software Testing",
+          "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ&t=162"
+        },
+        {
+          "time": "02:59",
+          "title": "Deployment and Maintenance",
+          "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ&t=179"
+        },
+        {
+          "time": "03:31",
+          "title": "Types of Software Development Approaches",
+          "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ&t=211"
+        },
+        {
+          "time": "03:36",
+          "title": "Waterfall Approach",
+          "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ&t=216"
+        },
+        {
+          "time": "04:32",
+          "title": "Software Metrics",
+          "link": "https://www.youtube.com/watch?v=B0GtVUf4zoQ&t=272"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The software development process involves planning, implementation, testing, and deployment/maintenance, with approaches like waterfall and agile.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUIwR3RWVWY0em9REiEKFQoECDBIAgoECEhIAgoCCD8KAwiAARIECgIIWhoCCAAaFhIAGgAiACoAMgA6AEIASgBaAHIAegAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUIwR3RWVWY0em9REiEKFQoECDBIAgoECEhIAgoCCD8KAwiAARIECgIIWhoCCAAaFhIAGgAiACoAMgA6AEIASgBaAHIAegAiAhABSABYAGgA",
+      "source": "YouTube · AcqNotes"
+    },
+    {
+      "position": 7,
+      "title": "6 basic steps of software development process | PPTX",
+      "link": "https://www.slideshare.net/slideshow/6-basic-steps-of-software-development-process/25481977",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.slideshare.net/slideshow/6-basic-steps-of-software-development-process/25481977&usg=AOvVaw3a8eAeJ0U_Um7-nMtzat4Q",
+      "displayed_link": "https://www.slideshare.net › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEz_qlX_qlX_qlX_qlX_qlX_qlX_qlX_qlX_qlX_q1X_rVXwoFWye1X_sFV1VVYJG1YcJFbWkFUpKVYxLlZHOlardlXkbWvEAAAACnRSTlMAM4fD7P9gF-A-1qVdbgAAANFJREFUeAF8klUChSAUBaljS6r7XyoNL5nfgdukQRkXgOCMkk8mgYaY3tS84I1l7m7FF-vANTvjJzlyzbftnZg3uqm64-xEG2uuPUilTUXbDRChdzTproqJEpSwHHPbpDIu0iUjPOez1t4qcTfJiYgOIZ1WUoY65WOqFCR_1OG5kgjsXaJL90MK9J-JJ6Y4clheZbCJK9R27EgFsS5d4pahL0QYoVVWbokCTePbD20aTYoy-N2ejVBLZqor6-uqCst42eMzyXbgxqc5Pmo_HNkBALQOFyMeJu0yAAAAAElFTkSuQmCC.png",
+      "snippet": "The document outlines the six basic stages of the software development life cycle: 1) Requirement gathering and analysis, 2) System analysis, ...",
+      "snippet_highlighted_words": [
+        "six basic stages of the software development life cycle"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The document outlines the six basic stages of the software development life cycle: 1) Requirement gathering and analysis, 2) System analysis, ...",
+          "source_info_link": "https://www.slideshare.net/slideshow/6-basic-steps-of-software-development-process/25481977",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEz_qlX_qlX_qlX_qlX_qlX_qlX_qlX_qlX_qlX_q1X_rVXwoFWye1X_sFV1VVYJG1YcJFbWkFUpKVYxLlZHOlardlXkbWvEAAAACnRSTlMAM4fD7P9gF-A-1qVdbgAAANFJREFUeAF8klUChSAUBaljS6r7XyoNL5nfgdukQRkXgOCMkk8mgYaY3tS84I1l7m7FF-vANTvjJzlyzbftnZg3uqm64-xEG2uuPUilTUXbDRChdzTproqJEpSwHHPbpDIu0iUjPOez1t4qcTfJiYgOIZ1WUoY65WOqFCR_1OG5kgjsXaJL90MK9J-JJ6Y4clheZbCJK9R27EgFsS5d4pahL0QYoVVWbokCTePbD20aTYoy-N2ejVBLZqor6-uqCst42eMzyXbgxqc5Pmo_HNkBALQOFyMeJu0yAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CltodHRwczovL3d3dy5zbGlkZXNoYXJlLm5ldC9zbGlkZXNob3cvNi1iYXNpYy1zdGVwcy1vZi1zb2Z0d2FyZS1kZXZlbG9wbWVudC1wcm9jZXNzLzI1NDgxOTc3EgQaAggAGr0GEgAaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQJkGCAAQABgAIAAqbwoIc29mdHdhcmUVrwa3QBoLcHJvZ3JhbW1pbmcaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVkZXZlbG9wbWVudBoNaXY7ZDtzb2Z0d2FyZRoQaXY7ZDtwcm9ncmFtbWluZyrYAQoLZGV2ZWxvcG1lbnQVGZmwQBoDZGV2GgpkZXZlbG9wZXJzGgtwcm9ncmFtbWluZxob4KSh4KWH4KS14KSy4KSq4KSu4KWH4KSC4KSfGg_gpLXgpL_gpJXgpL7gpLgaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaEmRldmVsb3BtZW50cHJvY2VzcxoQaXY7ZDtkZXZlbG9wbWVudBoIaXY7ZDtkZXYaD2l2O2Q7ZGV2ZWxvcGVycxoQaXY7ZDtlbmdpbmVlcmluZxoQaXY7ZDtwcm9ncmFtbWluZyqIAQoHcHJvY2VzcxWKmaRAGglwcm9jZXNzZXMaCnByb2Nlc3NpbmcaG-CkquCljeCksOCkleCljeCksOCkv-Ckr-CkvhoV4KSq4KWN4KSw4KWL4KS44KWH4KS4GhJkZXZlbG9wbWVudHByb2Nlc3MaDGl2O2Q7cHJvY2VzcxoLaXY7ZDttZXRob2QyW2h0dHBzOi8vd3d3LnNsaWRlc2hhcmUubmV0L3NsaWRlc2hvdy82LWJhc2ljLXN0ZXBzLW9mLXNvZnR3YXJlLWRldmVsb3BtZW50LXByb2Nlc3MvMjU0ODE5Nzc6OzYgYmFzaWMgc3RlcHMgb2YgPGI-c29mdHdhcmUgZGV2ZWxvcG1lbnQgcHJvY2VzczwvYj4gfCBQUFRYQp0BVGhlIGRvY3VtZW50IG91dGxpbmVzIHRoZSA8Yj5zaXggYmFzaWMgc3RhZ2VzIG9mIHRoZSBzb2Z0d2FyZSBkZXZlbG9wbWVudCBsaWZlIGN5Y2xlPC9iPjogMSkgUmVxdWlyZW1lbnQgZ2F0aGVyaW5nIGFuZCBhbmFseXNpcywgMikgU3lzdGVtIGFuYWx5c2lzLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CltodHRwczovL3d3dy5zbGlkZXNoYXJlLm5ldC9zbGlkZXNob3cvNi1iYXNpYy1zdGVwcy1vZi1zb2Z0d2FyZS1kZXZlbG9wbWVudC1wcm9jZXNzLzI1NDgxOTc3EgQaAggAGr0GEgAaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQJkGCAAQABgAIAAqbwoIc29mdHdhcmUVrwa3QBoLcHJvZ3JhbW1pbmcaG-CkuOClieCkq-CljeCkn-CkteClh-Ckr-CksBoTc29mdHdhcmVkZXZlbG9wbWVudBoNaXY7ZDtzb2Z0d2FyZRoQaXY7ZDtwcm9ncmFtbWluZyrYAQoLZGV2ZWxvcG1lbnQVGZmwQBoDZGV2GgpkZXZlbG9wZXJzGgtwcm9ncmFtbWluZxob4KSh4KWH4KS14KSy4KSq4KSu4KWH4KSC4KSfGg_gpLXgpL_gpJXgpL7gpLgaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaEmRldmVsb3BtZW50cHJvY2VzcxoQaXY7ZDtkZXZlbG9wbWVudBoIaXY7ZDtkZXYaD2l2O2Q7ZGV2ZWxvcGVycxoQaXY7ZDtlbmdpbmVlcmluZxoQaXY7ZDtwcm9ncmFtbWluZyqIAQoHcHJvY2VzcxWKmaRAGglwcm9jZXNzZXMaCnByb2Nlc3NpbmcaG-CkquCljeCksOCkleCljeCksOCkv-Ckr-CkvhoV4KSq4KWN4KSw4KWL4KS44KWH4KS4GhJkZXZlbG9wbWVudHByb2Nlc3MaDGl2O2Q7cHJvY2VzcxoLaXY7ZDttZXRob2QyW2h0dHBzOi8vd3d3LnNsaWRlc2hhcmUubmV0L3NsaWRlc2hvdy82LWJhc2ljLXN0ZXBzLW9mLXNvZnR3YXJlLWRldmVsb3BtZW50LXByb2Nlc3MvMjU0ODE5Nzc6OzYgYmFzaWMgc3RlcHMgb2YgPGI-c29mdHdhcmUgZGV2ZWxvcG1lbnQgcHJvY2VzczwvYj4gfCBQUFRYQp0BVGhlIGRvY3VtZW50IG91dGxpbmVzIHRoZSA8Yj5zaXggYmFzaWMgc3RhZ2VzIG9mIHRoZSBzb2Z0d2FyZSBkZXZlbG9wbWVudCBsaWZlIGN5Y2xlPC9iPjogMSkgUmVxdWlyZW1lbnQgZ2F0aGVyaW5nIGFuZCBhbmFseXNpcywgMikgU3lzdGVtIGFuYWx5c2lzLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Slideshare"
+    },
+    {
+      "position": 8,
+      "title": "Software Development Process: 7 Phases Explained For ...",
+      "link": "https://monday.com/blog/rnd/software-development-process/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://monday.com/blog/rnd/software-development-process/&usg=AOvVaw0u736TNj61eJq7wSm18pZo",
+      "displayed_link": "https://monday.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAmVBMVEX_____9_n8h578YIH9kab___7_4pD_1lL_3nz_-_D7Hln7E1T7NGX_0TL_ygD_zAD__fb8fJb7J137BlH-wc3_5Jr_5qD-0dn7AEr9vMj_-ej_yAD7I1v-2eD8Z4f_00X_6a7c9ed326Vv2Z_H79n_zyfT8-EAxV8AynKt6Mf_9t5O0479sL7_4Ysuzn_7UHaM4LJf15fw-_Y2mDOhAAAAz0lEQVR4AdyOBRLCQBAEJ-45iDsO8eT_ryN7OPyALjnpqt7FHyKIkgxCUTXdwCemZVo2XRyXue7qw60tz_P8AAhdxpgbvbs48UimyHJGMnyXXrG4wgIcRuTZmxMp6iUBIop-VkseNSsYOSMcvGHzqC9g8xuVrfs221tUxW5_OH5EJRjcsRPOl7q-NCAkk-QS1bnMW3Q18Zro94DGowMwkruAEH3PsyYAUU4WwHxZZAdOlSSTQBc9z69TBbvUUF1dzwgWI4xQhgDME0ZAqaEGAHFIExlKUxjkAAAAAElFTkSuQmCC.png",
+      "date": "30 नव॰ 2025",
+      "snippet": "7 key phases of modern software development · Step 1: requirements analysis and gathering · Step 2: strategic planning and feasibility · Step 3: ...",
+      "snippet_highlighted_words": [
+        "7 key phases of modern software development"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "7 key phases of modern software development · Step 1: requirements analysis and gathering · Step 2: strategic planning and feasibility · Step 3: ...",
+          "source_info_link": "https://monday.com/blog/rnd/software-development-process/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAmVBMVEX_____9_n8h578YIH9kab___7_4pD_1lL_3nz_-_D7Hln7E1T7NGX_0TL_ygD_zAD__fb8fJb7J137BlH-wc3_5Jr_5qD-0dn7AEr9vMj_-ej_yAD7I1v-2eD8Z4f_00X_6a7c9ed326Vv2Z_H79n_zyfT8-EAxV8AynKt6Mf_9t5O0479sL7_4Ysuzn_7UHaM4LJf15fw-_Y2mDOhAAAAz0lEQVR4AdyOBRLCQBAEJ-45iDsO8eT_ryN7OPyALjnpqt7FHyKIkgxCUTXdwCemZVo2XRyXue7qw60tz_P8AAhdxpgbvbs48UimyHJGMnyXXrG4wgIcRuTZmxMp6iUBIop-VkseNSsYOSMcvGHzqC9g8xuVrfs221tUxW5_OH5EJRjcsRPOl7q-NCAkk-QS1bnMW3Q18Zro94DGowMwkruAEH3PsyYAUU4WwHxZZAdOlSSTQBc9z69TBbvUUF1dzwgWI4xQhgDME0ZAqaEGAHFIExlKUxjkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL21vbmRheS5jb20vYmxvZy9ybmQvc29mdHdhcmUtZGV2ZWxvcG1lbnQtcHJvY2Vzcy8SBBoCCAAaugYSAggAGgAiACoAMgYIAhICaW46AEIECAIQI0oAWgByAHoAgkCUBggAEAAYACAAKm8KCHNvZnR3YXJlFRIXzUAaC3Byb2dyYW1taW5nGhvgpLjgpYngpKvgpY3gpJ_gpLXgpYfgpK_gpLAaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaDWl2O2Q7c29mdHdhcmUaEGl2O2Q7cHJvZ3JhbW1pbmcq2AEKC2RldmVsb3BtZW50FSiO0kAaA2RldhoKZGV2ZWxvcGVycxoLcHJvZ3JhbW1pbmcaG-CkoeClh-CkteCksuCkquCkruClh-CkguCknxoP4KS14KS_4KSV4KS-4KS4GhNzb2Z0d2FyZWRldmVsb3BtZW50GhJkZXZlbG9wbWVudHByb2Nlc3MaEGl2O2Q7ZGV2ZWxvcG1lbnQaCGl2O2Q7ZGV2Gg9pdjtkO2RldmVsb3BlcnMaEGl2O2Q7ZW5naW5lZXJpbmcaEGl2O2Q7cHJvZ3JhbW1pbmcqiAEKB3Byb2Nlc3MVLNDBQBoJcHJvY2Vzc2VzGgpwcm9jZXNzaW5nGhvgpKrgpY3gpLDgpJXgpY3gpLDgpL_gpK_gpL4aFeCkquCljeCksOCli-CkuOClh-CkuBoSZGV2ZWxvcG1lbnRwcm9jZXNzGgxpdjtkO3Byb2Nlc3MaC2l2O2Q7bWV0aG9kMjlodHRwczovL21vbmRheS5jb20vYmxvZy9ybmQvc29mdHdhcmUtZGV2ZWxvcG1lbnQtcHJvY2Vzcy86QDxiPlNvZnR3YXJlIERldmVsb3BtZW50IFByb2Nlc3M8L2I-OiA3IFBoYXNlcyBFeHBsYWluZWQgRm9yIDIwMjdCtQE8Yj43IGtleSBwaGFzZXMgb2YgbW9kZXJuIHNvZnR3YXJlIGRldmVsb3BtZW50PC9iPiAmbWlkZG90OyBTdGVwIDE6IHJlcXVpcmVtZW50cyBhbmFseXNpcyBhbmQgZ2F0aGVyaW5nICZtaWRkb3Q7IFN0ZXAgMjogc3RyYXRlZ2ljIHBsYW5uaW5nIGFuZCBmZWFzaWJpbGl0eSAmbWlkZG90OyBTdGVwIDM6Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CjlodHRwczovL21vbmRheS5jb20vYmxvZy9ybmQvc29mdHdhcmUtZGV2ZWxvcG1lbnQtcHJvY2Vzcy8SBBoCCAAaugYSAggAGgAiACoAMgYIAhICaW46AEIECAIQI0oAWgByAHoAgkCUBggAEAAYACAAKm8KCHNvZnR3YXJlFRIXzUAaC3Byb2dyYW1taW5nGhvgpLjgpYngpKvgpY3gpJ_gpLXgpYfgpK_gpLAaE3NvZnR3YXJlZGV2ZWxvcG1lbnQaDWl2O2Q7c29mdHdhcmUaEGl2O2Q7cHJvZ3JhbW1pbmcq2AEKC2RldmVsb3BtZW50FSiO0kAaA2RldhoKZGV2ZWxvcGVycxoLcHJvZ3JhbW1pbmcaG-CkoeClh-CkteCksuCkquCkruClh-CkguCknxoP4KS14KS_4KSV4KS-4KS4GhNzb2Z0d2FyZWRldmVsb3BtZW50GhJkZXZlbG9wbWVudHByb2Nlc3MaEGl2O2Q7ZGV2ZWxvcG1lbnQaCGl2O2Q7ZGV2Gg9pdjtkO2RldmVsb3BlcnMaEGl2O2Q7ZW5naW5lZXJpbmcaEGl2O2Q7cHJvZ3JhbW1pbmcqiAEKB3Byb2Nlc3MVLNDBQBoJcHJvY2Vzc2VzGgpwcm9jZXNzaW5nGhvgpKrgpY3gpLDgpJXgpY3gpLDgpL_gpK_gpL4aFeCkquCljeCksOCli-CkuOClh-CkuBoSZGV2ZWxvcG1lbnRwcm9jZXNzGgxpdjtkO3Byb2Nlc3MaC2l2O2Q7bWV0aG9kMjlodHRwczovL21vbmRheS5jb20vYmxvZy9ybmQvc29mdHdhcmUtZGV2ZWxvcG1lbnQtcHJvY2Vzcy86QDxiPlNvZnR3YXJlIERldmVsb3BtZW50IFByb2Nlc3M8L2I-OiA3IFBoYXNlcyBFeHBsYWluZWQgRm9yIDIwMjdCtQE8Yj43IGtleSBwaGFzZXMgb2YgbW9kZXJuIHNvZnR3YXJlIGRldmVsb3BtZW50PC9iPiAmbWlkZG90OyBTdGVwIDE6IHJlcXVpcmVtZW50cyBhbmFseXNpcyBhbmQgZ2F0aGVyaW5nICZtaWRkb3Q7IFN0ZXAgMjogc3RyYXRlZ2ljIHBsYW5uaW5nIGFuZCBmZWFzaWJpbGl0eSAmbWlkZG90OyBTdGVwIDM6Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Monday.com"
+    },
+    {
+      "position": 9,
+      "title": "Software Development Process",
+      "link": "https://acqnotes.com/acqnote/careerfields/software-development-process",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://acqnotes.com/acqnote/careerfields/software-development-process&usg=AOvVaw0JmKpI51rle_MKzeFRWIMP",
+      "displayed_link": "https://acqnotes.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAARVBMVEXx8fH_____AAABAg_-DAwCBB0DBisEBzkFCUgGC1YHC08HDWQID3L5-fm_v78JEYEID24LE5AQFqWkpbsVGrs9QbwYHMcnUIidAAAAcElEQVR4AWXPxQHEMBAEwZ0xMzv_UG_puGxRvyQxoIMkFolxLqsXL6xroE5a0DRQTYKwba21icKuQ29_0DAMsN_0w6BhBKZpwjj7p2HBorDOi30atg_zRsEejlggwlNd8zHP83nGVe8XPb9Lnv-e_wBPuQgKsjU4hQAAAABJRU5ErkJggg.png",
+      "date": "14 फ़र॰ 2024",
+      "snippet": "Software Development Lifecycle (SDLC) Process Steps · Step 1: Planning · Step 2: Implementing · Step 3: Testing · Step 4: Deployment and ...",
+      "snippet_highlighted_words": [
+        "Software Development Lifecycle (SDLC) Process Steps"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Software Development Lifecycle (SDLC) Process Steps · Step 1: Planning · Step 2: Implementing · Step 3: Testing · Step 4: Deployment and ...",
+          "source_info_link": "https://acqnotes.com/acqnote/careerfields/software-development-process",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAARVBMVEXx8fH_____AAABAg_-DAwCBB0DBisEBzkFCUgGC1YHC08HDWQID3L5-fm_v78JEYEID24LE5AQFqWkpbsVGrs9QbwYHMcnUIidAAAAcElEQVR4AWXPxQHEMBAEwZ0xMzv_UG_puGxRvyQxoIMkFolxLqsXL6xroE5a0DRQTYKwba21icKuQ29_0DAMsN_0w6BhBKZpwjj7p2HBorDOi30atg_zRsEejlggwlNd8zHP83nGVe8XPb9Lnv-e_wBPuQgKsjU4hQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CkZodHRwczovL2FjcW5vdGVzLmNvbS9hY3Fub3RlL2NhcmVlcmZpZWxkcy9zb2Z0d2FyZS1kZXZlbG9wbWVudC1wcm9jZXNzEgQaAggAGrQGEgIIARoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJAjgYIABAAGAAgACpvCghzb2Z0d2FyZRWJ395AGgtwcm9ncmFtbWluZxob4KS44KWJ4KSr4KWN4KSf4KS14KWH4KSv4KSwGhNzb2Z0d2FyZWRldmVsb3BtZW50Gg1pdjtkO3NvZnR3YXJlGhBpdjtkO3Byb2dyYW1taW5nKtgBCgtkZXZlbG9wbWVudBXDX95AGgNkZXYaCmRldmVsb3BlcnMaC3Byb2dyYW1taW5nGhvgpKHgpYfgpLXgpLLgpKrgpK7gpYfgpILgpJ8aD-CkteCkv-CkleCkvuCkuBoTc29mdHdhcmVkZXZlbG9wbWVudBoSZGV2ZWxvcG1lbnRwcm9jZXNzGhBpdjtkO2RldmVsb3BtZW50GghpdjtkO2RldhoPaXY7ZDtkZXZlbG9wZXJzGhBpdjtkO2VuZ2luZWVyaW5nGhBpdjtkO3Byb2dyYW1taW5nKogBCgdwcm9jZXNzFQa8ykAaCXByb2Nlc3NlcxoKcHJvY2Vzc2luZxob4KSq4KWN4KSw4KSV4KWN4KSw4KS_4KSv4KS-GhXgpKrgpY3gpLDgpYvgpLjgpYfgpLgaEmRldmVsb3BtZW50cHJvY2VzcxoMaXY7ZDtwcm9jZXNzGgtpdjtkO21ldGhvZDJGaHR0cHM6Ly9hY3Fub3Rlcy5jb20vYWNxbm90ZS9jYXJlZXJmaWVsZHMvc29mdHdhcmUtZGV2ZWxvcG1lbnQtcHJvY2VzczouPGI-U29mdHdhcmUgRGV2ZWxvcG1lbnQgUHJvY2VzczwvYj4gLSBBY3FOb3Rlc0K0ATxiPlNvZnR3YXJlIERldmVsb3BtZW50IExpZmVjeWNsZSAoU0RMQykgUHJvY2VzcyBTdGVwczwvYj4gJm1pZGRvdDsgU3RlcCAxOiBQbGFubmluZyAmbWlkZG90OyBTdGVwIDI6IEltcGxlbWVudGluZyAmbWlkZG90OyBTdGVwIDM6IFRlc3RpbmcgJm1pZGRvdDsgU3RlcCA0OiBEZXBsb3ltZW50IGFuZCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CkZodHRwczovL2FjcW5vdGVzLmNvbS9hY3Fub3RlL2NhcmVlcmZpZWxkcy9zb2Z0d2FyZS1kZXZlbG9wbWVudC1wcm9jZXNzEgQaAggAGrQGEgIIARoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJAjgYIABAAGAAgACpvCghzb2Z0d2FyZRWJ395AGgtwcm9ncmFtbWluZxob4KS44KWJ4KSr4KWN4KSf4KS14KWH4KSv4KSwGhNzb2Z0d2FyZWRldmVsb3BtZW50Gg1pdjtkO3NvZnR3YXJlGhBpdjtkO3Byb2dyYW1taW5nKtgBCgtkZXZlbG9wbWVudBXDX95AGgNkZXYaCmRldmVsb3BlcnMaC3Byb2dyYW1taW5nGhvgpKHgpYfgpLXgpLLgpKrgpK7gpYfgpILgpJ8aD-CkteCkv-CkleCkvuCkuBoTc29mdHdhcmVkZXZlbG9wbWVudBoSZGV2ZWxvcG1lbnRwcm9jZXNzGhBpdjtkO2RldmVsb3BtZW50GghpdjtkO2RldhoPaXY7ZDtkZXZlbG9wZXJzGhBpdjtkO2VuZ2luZWVyaW5nGhBpdjtkO3Byb2dyYW1taW5nKogBCgdwcm9jZXNzFQa8ykAaCXByb2Nlc3NlcxoKcHJvY2Vzc2luZxob4KSq4KWN4KSw4KSV4KWN4KSw4KS_4KSv4KS-GhXgpKrgpY3gpLDgpYvgpLjgpYfgpLgaEmRldmVsb3BtZW50cHJvY2VzcxoMaXY7ZDtwcm9jZXNzGgtpdjtkO21ldGhvZDJGaHR0cHM6Ly9hY3Fub3Rlcy5jb20vYWNxbm90ZS9jYXJlZXJmaWVsZHMvc29mdHdhcmUtZGV2ZWxvcG1lbnQtcHJvY2VzczouPGI-U29mdHdhcmUgRGV2ZWxvcG1lbnQgUHJvY2VzczwvYj4gLSBBY3FOb3Rlc0K0ATxiPlNvZnR3YXJlIERldmVsb3BtZW50IExpZmVjeWNsZSAoU0RMQykgUHJvY2VzcyBTdGVwczwvYj4gJm1pZGRvdDsgU3RlcCAxOiBQbGFubmluZyAmbWlkZG90OyBTdGVwIDI6IEltcGxlbWVudGluZyAmbWlkZG90OyBTdGVwIDM6IFRlc3RpbmcgJm1pZGRvdDsgU3RlcCA0OiBEZXBsb3ltZW50IGFuZCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "AcqNotes"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Software development process steps",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&q=Software+development+process+steps&sa=X&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+development+process+steps"
+    },
+    {
+      "block_position": 1,
+      "query": "Software development process models",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&q=Software+development+process+models&sa=X&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+development+process+models"
+    },
+    {
+      "block_position": 1,
+      "query": "Software development process PDF",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&q=Software+development+process+PDF&sa=X&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+development+process+PDF"
+    },
+    {
+      "block_position": 1,
+      "query": "Software development process with examples",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&q=Software+development+process+with+examples&sa=X&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+development+process+with+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "Software development process model in software Engineering",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&q=Software+development+process+model+in+software+Engineering&sa=X&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+development+process+model+in+software+Engineering"
+    },
+    {
+      "block_position": 1,
+      "query": "Software development process diagram",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&q=Software+development+process+diagram&sa=X&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+development+process+diagram"
+    },
+    {
+      "block_position": 1,
+      "query": "Software development process in software Engineering",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&q=Software+development+process+in+software+Engineering&sa=X&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+development+process+in+software+Engineering"
+    },
+    {
+      "block_position": 1,
+      "query": "Software Development Process OMSCS",
+      "link": "https://www.google.co.in/search?sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&q=Software+Development+Process+OMSCS&sa=X&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process+OMSCS"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.co.in/search?q=Software+Development+Process&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&ei=R_8Xa_flKI2LkPIP_KLA4QI&start=10&sa=N&sstk=AYl2yk-phFFi2u_yLBx7rpo8e4W30yhfH2IKcUKDIc-0bytXvgV-iLI1qYe0x16lFJfUuTHFsA-XtH1iFfiewXvaHtHv5CvN_J2qeg&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ8NMDegQIVBAW",
+    "other_pages": {
+      "2": "https://www.google.co.in/search?q=Software+Development+Process&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&ei=R_8Xa_flKI2LkPIP_KLA4QI&start=10&sa=N&sstk=AYl2yk-phFFi2u_yLBx7rpo8e4W30yhfH2IKcUKDIc-0bytXvgV-iLI1qYe0x16lFJfUuTHFsA-XtH1iFfiewXvaHtHv5CvN_J2qeg&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ8tMDegQIVBAE",
+      "3": "https://www.google.co.in/search?q=Software+Development+Process&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&ei=R_8Xa_flKI2LkPIP_KLA4QI&start=20&sa=N&sstk=AYl2yk-phFFi2u_yLBx7rpo8e4W30yhfH2IKcUKDIc-0bytXvgV-iLI1qYe0x16lFJfUuTHFsA-XtH1iFfiewXvaHtHv5CvN_J2qeg&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ8tMDegQIVBAG",
+      "4": "https://www.google.co.in/search?q=Software+Development+Process&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&ei=R_8Xa_flKI2LkPIP_KLA4QI&start=30&sa=N&sstk=AYl2yk-phFFi2u_yLBx7rpo8e4W30yhfH2IKcUKDIc-0bytXvgV-iLI1qYe0x16lFJfUuTHFsA-XtH1iFfiewXvaHtHv5CvN_J2qeg&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ8tMDegQIVBAI",
+      "5": "https://www.google.co.in/search?q=Software+Development+Process&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&ei=R_8Xa_flKI2LkPIP_KLA4QI&start=40&sa=N&sstk=AYl2yk-phFFi2u_yLBx7rpo8e4W30yhfH2IKcUKDIc-0bytXvgV-iLI1qYe0x16lFJfUuTHFsA-XtH1iFfiewXvaHtHv5CvN_J2qeg&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ8tMDegQIVBAK",
+      "6": "https://www.google.co.in/search?q=Software+Development+Process&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&ei=R_8Xa_flKI2LkPIP_KLA4QI&start=50&sa=N&sstk=AYl2yk-phFFi2u_yLBx7rpo8e4W30yhfH2IKcUKDIc-0bytXvgV-iLI1qYe0x16lFJfUuTHFsA-XtH1iFfiewXvaHtHv5CvN_J2qeg&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ8tMDegQIVBAM",
+      "7": "https://www.google.co.in/search?q=Software+Development+Process&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&ei=R_8Xa_flKI2LkPIP_KLA4QI&start=60&sa=N&sstk=AYl2yk-phFFi2u_yLBx7rpo8e4W30yhfH2IKcUKDIc-0bytXvgV-iLI1qYe0x16lFJfUuTHFsA-XtH1iFfiewXvaHtHv5CvN_J2qeg&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ8tMDegQIVBAO",
+      "8": "https://www.google.co.in/search?q=Software+Development+Process&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&ei=R_8Xa_flKI2LkPIP_KLA4QI&start=70&sa=N&sstk=AYl2yk-phFFi2u_yLBx7rpo8e4W30yhfH2IKcUKDIc-0bytXvgV-iLI1qYe0x16lFJfUuTHFsA-XtH1iFfiewXvaHtHv5CvN_J2qeg&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ8tMDegQIVBAQ",
+      "9": "https://www.google.co.in/search?q=Software+Development+Process&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&ei=R_8Xa_flKI2LkPIP_KLA4QI&start=80&sa=N&sstk=AYl2yk-phFFi2u_yLBx7rpo8e4W30yhfH2IKcUKDIc-0bytXvgV-iLI1qYe0x16lFJfUuTHFsA-XtH1iFfiewXvaHtHv5CvN_J2qeg&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ8tMDegQIVBAS",
+      "10": "https://www.google.co.in/search?q=Software+Development+Process&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDjVuy1TVtkLTPDrIVAPLjMBcw-jzg:1796734791674&ei=R_8Xa_flKI2LkPIP_KLA4QI&start=90&sa=N&sstk=AYl2yk-phFFi2u_yLBx7rpo8e4W30yhfH2IKcUKDIc-0bytXvgV-iLI1qYe0x16lFJfUuTHFsA-XtH1iFfiewXvaHtHv5CvN_J2qeg&ved=2ahUKEwi3pY3Y7sOYAxWNBUQIHXwRMCwQ8tMDegQIVBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Software+Development+Process&start=90"
+    }
+  }
+}

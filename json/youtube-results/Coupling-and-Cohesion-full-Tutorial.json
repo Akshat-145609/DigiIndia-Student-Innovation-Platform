@@ -1,0 +1,713 @@
+{
+  "search_metadata": {
+    "id": "6b17fd9e6aded6bb77ca619b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/1ZG9_dgUD7qI4G--zxmtzngbzpuYIg299mNV2rqMUps/6b17fd9e6aded6bb77ca619b.json",
+    "markdown_endpoint": "https://serpapi.com/searches/1ZG9_dgUD7qI4G--zxmtzngbzpuYIg299mNV2rqMUps/6b17fd9e6aded6bb77ca619b.md",
+    "created_at": "2026-12-08 12:52:46 UTC",
+    "processed_at": "2026-12-08 12:52:46 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Coupling+and+Cohesion+Full+Tutorial",
+    "raw_html_file": "https://serpapi.com/searches/1ZG9_dgUD7qI4G--zxmtzngbzpuYIg299mNV2rqMUps/6b17fd9e6aded6bb77ca619b.html",
+    "total_time_taken": 1.41
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Coupling and Cohesion Full Tutorial"
+  },
+  "search_information": {
+    "total_results": 40744,
+    "video_results_state": "Results for exact spelling"
+  },
+  "video_results": [
+    {
+      "position_on_page": 1,
+      "title": "Coupling and Cohesion Explained",
+      "link": "https://www.youtube.com/watch?v=7pdrZDqEPIw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=7pdrZDqEPIw",
+      "video_id": "7pdrZDqEPIw",
+      "channel": {
+        "name": "Gui Ferreira",
+        "channel_id": "UCGd8ACZ918e3EjbWxiuyK-A",
+        "link": "https://www.youtube.com/@gui.ferreira",
+        "thumbnail": "https://yt3.ggpht.com/XXlPudEl2jhMZXC74GWLRx812-JuzHRc7T3UuhOlG00DXfHbQxn4p6N5UUIiyn0woFp0XC6dcg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 22073,
+      "length": "11:43",
+      "description": "Join me as I explain what Coupling and Cohesion are and how important they are for maintainable code. ⭐️ Coupon Code ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/7pdrZDqEPIw/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCkMMHa8z2woT201sD6SWMSgmjsmQ",
+        "rich": "https://i.ytimg.com/an_webp/7pdrZDqEPIw/mqdefault_6s.webp?du=3000&sqp=CNS639gG&rs=AOn4CLC0qaF_-UwWBVlKh9AgIP7iYl94Xg"
+      }
+    },
+    {
+      "position_on_page": 2,
+      "title": "Coupling vs Cohesion Explained | QuiCap",
+      "link": "https://www.youtube.com/watch?v=TCMGU7-Ir_k",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=TCMGU7-Ir_k",
+      "video_id": "TCMGU7-Ir_k",
+      "channel": {
+        "name": "QuiCap",
+        "channel_id": "UCpXNqj79YLUB8jseEVXpe4A",
+        "link": "https://www.youtube.com/@quiCapInfo",
+        "thumbnail": "https://yt3.ggpht.com/Qcq3Y3OQrscC09VuuBONR0cipR0iBfEUvKpFfyKkGkW8_eRNCcERHKFe76VlBgG5schL8yw6UA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 40036,
+      "length": "4:31",
+      "description": "In this video I will explain about Coupling and Cohesion and it's types with some examples and also The Difference between ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/TCMGU7-Ir_k/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBQo0xMdrPXdkJQ3E4n6LMekJkQ_g",
+        "rich": "https://i.ytimg.com/an_webp/TCMGU7-Ir_k/mqdefault_6s.webp?du=3000&sqp=CLLg39gG&rs=AOn4CLAkG6daCQHtyXMrkrAKYs2KRzQrKA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/TCMGU7-Ir_k/hqdefault_26966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTjPokS4GnEQ6l8p-tatjUcNGIpQ",
+          "time_start": 0
+        },
+        {
+          "title": "What are Modules?",
+          "thumbnail": "https://i.ytimg.com/vi/TCMGU7-Ir_k/hqdefault_32000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDl-qrMF8WyQYVXSm-e5QqwYJpT9g",
+          "time_start": 27
+        },
+        {
+          "title": "What is Coupling?",
+          "thumbnail": "https://i.ytimg.com/vi/TCMGU7-Ir_k/hqdefault_76866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAON-axrRC7GoYQBZDGnBPP352Lmw",
+          "time_start": 47
+        },
+        {
+          "title": "Types of Coupling",
+          "thumbnail": "https://i.ytimg.com/vi/TCMGU7-Ir_k/hqdefault_108833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCKd_6rNPS9I_6qcPkIZapL2UlBHw",
+          "time_start": 84
+        },
+        {
+          "title": "What is Cohesion?",
+          "thumbnail": "https://i.ytimg.com/vi/TCMGU7-Ir_k/hqdefault_113833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC8fdqoAmquALDtTJ08zsEoePzBDg",
+          "time_start": 113
+        },
+        {
+          "title": "Types of Cohesion",
+          "thumbnail": "https://i.ytimg.com/vi/TCMGU7-Ir_k/hqdefault_181866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB20i6Ct5nCdycIqXxMhHfQoOq_gA",
+          "time_start": 156
+        },
+        {
+          "title": "Difference between Coupling and Cohesion",
+          "thumbnail": "https://i.ytimg.com/vi/TCMGU7-Ir_k/hqdefault_191766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDqgDzwdvAwQVDQFcEDTF02Pc401g",
+          "time_start": 191
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/TCMGU7-Ir_k/hqdefault_247233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAyB1eBHD35QEdhoE2Nf9ivEp57KQ",
+          "time_start": 238
+        }
+      ]
+    },
+    {
+      "position_on_page": 3,
+      "title": "Coupling vs Cohesion Explained in 80 Seconds 🔌 #Shorts  #coding #learntocode #code",
+      "link": "https://www.youtube.com/watch?v=LTKZMRkl7nE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=LTKZMRkl7nE",
+      "video_id": "LTKZMRkl7nE",
+      "channel": {
+        "name": "CodeSum",
+        "channel_id": "UCrmP9fuRB3h5ukqwYj6Ljjw",
+        "link": "https://www.youtube.com/@codesum2026",
+        "thumbnail": "https://yt3.ggpht.com/pAF4LTWDGxbZKfSTAJojcHat0Dt2QGDyzaDe5I5Ezi1CpEYBpL-TkZ-GT-_vFWw3hVeXutOpbQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2w ago",
+      "views": 624,
+      "length": "1:22",
+      "description": "Why does changing one class break three others? In this quick lesson you'll learn: Coupling: tight vs loose, with a database ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/LTKZMRkl7nE/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgyIEoofzAP&rs=AOn4CLCQW-1MjJjDX5sKRaHjOp-T4MsDrA",
+        "rich": "https://i.ytimg.com/an_webp/LTKZMRkl7nE/mqdefault_6s.webp?du=3000&sqp=COew39gG&rs=AOn4CLCM5MBUG-2xnOeQSGYOR1kXc8Nftw"
+      }
+    },
+    {
+      "position_on_page": 5,
+      "title": "High Cohesion & Low Coupling Explained with Real-Life Examples | Android Design Concept",
+      "link": "https://www.youtube.com/watch?v=boL5SW14Xc4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=boL5SW14Xc4",
+      "video_id": "boL5SW14Xc4",
+      "channel": {
+        "name": "WILP Wallah",
+        "channel_id": "UCDzpZuiNj-ZTPxoKxatPPog",
+        "link": "https://www.youtube.com/@wilpwallah",
+        "thumbnail": "https://yt3.ggpht.com/uXN4Isz8KFhOgkNTgSnbNrXNtcBlxLDAumql4FspdCHXSn6Fn-3Rq86G0VPaYn6MhJGqlv_lUg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "10mo ago",
+      "views": 931,
+      "length": "8:40",
+      "description": "High Cohesion and Low Coupling explained using simple real-life examples and Android device design. This video helps ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/boL5SW14Xc4/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA5UFWMlvPj-Xyd4FUER2ZlDuHpYA"
+      }
+    },
+    {
+      "position_on_page": 6,
+      "title": "Part 2: Coupling and Cohesion",
+      "link": "https://www.youtube.com/watch?v=rGdjtIx8SJ4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=rGdjtIx8SJ4",
+      "video_id": "rGdjtIx8SJ4",
+      "channel": {
+        "name": "Andreas Olsson",
+        "channel_id": "UCKYjj9DL_LMEzesEVXCnqHA",
+        "link": "https://www.youtube.com/@andreastolsson",
+        "thumbnail": "https://yt3.ggpht.com/mEI0nGpZnDnFW9Nu3cqvO_EegojuP1dnxkLdJIwxiKN65GG_1QpjmCB4MaaBNrVru8_BncbzM9M=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 620,
+      "length": "1:26",
+      "description": "Coupling and cohesion are about managing complexity by grouping code that is highly interdependent, while at the same time ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/rGdjtIx8SJ4/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCN5R6nno2X2-ttFWVRgaNnohQSSg"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Cohesion and Coupling Explained - High Cohesion and Low Coupling | 7/10",
+      "link": "https://www.youtube.com/watch?v=WmOTB2x9k1E",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=WmOTB2x9k1E",
+      "video_id": "WmOTB2x9k1E",
+      "channel": {
+        "name": "Learn with Manoj",
+        "channel_id": "UCIBH6NpFY2CMvORLjPix6oQ",
+        "link": "https://www.youtube.com/@LearnwithManoj",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kD8fiS403sXBR7MmR7uOsLF2bPpNFO6su7ogyGqVcqg2U=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6mo ago",
+      "views": 307,
+      "length": "7:23",
+      "description": "Why does a \"small change\" require editing seven files? Because of cohesion and coupling - the structural principles older than ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/WmOTB2x9k1E/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBYMtyQjjMmbAdFdceMtK6dSZM1aw"
+      },
+      "chapters": [
+        {
+          "title": "Cohesion and Coupling - Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/WmOTB2x9k1E/hqdefault_5333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC6go-BVjRrje071gqP3Dx9jRRjwQ",
+          "time_start": 0
+        },
+        {
+          "title": "Evolution of Software Design",
+          "thumbnail": "https://i.ytimg.com/vi/WmOTB2x9k1E/hqdefault_46966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTZULX5tym7nGpwnosnvbL4-0KAw",
+          "time_start": 21
+        },
+        {
+          "title": "Cohesion vs Coupling",
+          "thumbnail": "https://i.ytimg.com/vi/WmOTB2x9k1E/hqdefault_81866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_gAff8ySX7ApP9706xtjbd-hIMg",
+          "time_start": 75
+        },
+        {
+          "title": "What is Cohesion?",
+          "thumbnail": "https://i.ytimg.com/vi/WmOTB2x9k1E/hqdefault_127866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC8tcmnsQ6McLKdG5Ea4M2MIPSu1A",
+          "time_start": 102
+        },
+        {
+          "title": "What is Coupling?",
+          "thumbnail": "https://i.ytimg.com/vi/WmOTB2x9k1E/hqdefault_144833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDazb48kI9fbQjLtgKv8CpZE9JgKg",
+          "time_start": 135
+        },
+        {
+          "title": "SOLID Principles vs High Cohesion and Low Coupling",
+          "thumbnail": "https://i.ytimg.com/vi/WmOTB2x9k1E/hqdefault_163900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZq4OCwXMdRqmJ-ZRvFte_IATSpA",
+          "time_start": 163
+        },
+        {
+          "title": "False Abstraction - The Over-Engineering Trap",
+          "thumbnail": "https://i.ytimg.com/vi/WmOTB2x9k1E/hqdefault_235266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHvtaaByW9_csdHHsJ-YL4NM3L6g",
+          "time_start": 235
+        },
+        {
+          "title": "The CUPID Framework - Properties Over Rules",
+          "thumbnail": "https://i.ytimg.com/vi/WmOTB2x9k1E/hqdefault_302333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkvWq1Reyyncqt02TvUsX5-nqTJQ",
+          "time_start": 302
+        },
+        {
+          "title": "Diagnostic Questions - Evaluate your Code",
+          "thumbnail": "https://i.ytimg.com/vi/WmOTB2x9k1E/hqdefault_369333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD2_rhb76KGePeqb_BDH-ebTzFCeg",
+          "time_start": 369
+        },
+        {
+          "title": "Cohesion and Coupling - Key Takeaway",
+          "thumbnail": "https://i.ytimg.com/vi/WmOTB2x9k1E/hqdefault_419200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLChI0p2Par0MXt12dV9Uh670yQLDA",
+          "time_start": 418
+        }
+      ]
+    },
+    {
+      "position_on_page": 8,
+      "title": "Cohesion and Coupling: Write BETTER PYTHON CODE Part 1",
+      "link": "https://www.youtube.com/watch?v=eiDyK_ofPPM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=eiDyK_ofPPM",
+      "video_id": "eiDyK_ofPPM",
+      "channel": {
+        "name": "ArjanCodes",
+        "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
+        "link": "https://www.youtube.com/@ArjanCodes",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/lBih4S17Gdxet3tKuJMbEDEgF0rblcNGbxMOWmGKHWNvfwY6tJj_KNEfu_jxeDc7ofXGGSbCy5E=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 232208,
+      "length": "26:14",
+      "description": "Learn how to design great software in 7 steps: https://arjan.codes/designguide. Writing code, especially in larger software projects ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/eiDyK_ofPPM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAzIoNS7Tau4tRtNlCNwqxDFdvKyQ",
+        "rich": "https://i.ytimg.com/an_webp/eiDyK_ofPPM/mqdefault_6s.webp?du=3000&sqp=CNza39gG&rs=AOn4CLAZ_tBEBfG8WymV3BVYP5vazbBaqQ"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/eiDyK_ofPPM/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "What is cohesion?",
+          "thumbnail": "https://i.ytimg.com/vi/eiDyK_ofPPM/hqdefault.jpg",
+          "time_start": 47
+        },
+        {
+          "title": "What is coupling?",
+          "thumbnail": "https://i.ytimg.com/vi/eiDyK_ofPPM/hqdefault.jpg",
+          "time_start": 97
+        },
+        {
+          "title": "Code example intro",
+          "thumbnail": "https://i.ytimg.com/vi/eiDyK_ofPPM/hqdefault.jpg",
+          "time_start": 239
+        },
+        {
+          "title": "Analyzing the code",
+          "thumbnail": "https://i.ytimg.com/vi/eiDyK_ofPPM/hqdefault.jpg",
+          "time_start": 399
+        },
+        {
+          "title": "Information expert",
+          "thumbnail": "https://i.ytimg.com/vi/eiDyK_ofPPM/hqdefault.jpg",
+          "time_start": 476
+        },
+        {
+          "title": "Reducing coupling",
+          "thumbnail": "https://i.ytimg.com/vi/eiDyK_ofPPM/hqdefault.jpg",
+          "time_start": 679
+        },
+        {
+          "title": "Improving cohesion",
+          "thumbnail": "https://i.ytimg.com/vi/eiDyK_ofPPM/hqdefault.jpg",
+          "time_start": 992
+        },
+        {
+          "title": "Recap",
+          "thumbnail": "https://i.ytimg.com/vi/eiDyK_ofPPM/hqdefault.jpg",
+          "time_start": 1360
+        },
+        {
+          "title": "Outro",
+          "thumbnail": "https://i.ytimg.com/vi/eiDyK_ofPPM/hqdefault.jpg",
+          "time_start": 1537
+        }
+      ]
+    },
+    {
+      "position_on_page": 9,
+      "title": "SE 23: Coupling & Cohesion in Software Engineering with Examples @csittutorialsbyvrushali",
+      "link": "https://www.youtube.com/watch?v=vHdx0uMaO3E",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=vHdx0uMaO3E",
+      "video_id": "vHdx0uMaO3E",
+      "channel": {
+        "name": "CS & IT Tutorials by Vrushali 👩‍🎓",
+        "channel_id": "UCapyHygDZ_pEJ5pwwZZKV3w",
+        "link": "https://www.youtube.com/@csittutorialsbyvrushali",
+        "thumbnail": "https://yt3.ggpht.com/4T47_w79m_Q7QGpuKcwcIxpkJ49L9uOsQ063HS0C7au3qi_ISjvtX2ge27pIU4_gd1dqv-ucsg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 121220,
+      "length": "13:45",
+      "description": "Connect with me by: LIKE & SHARE Videos with your friends. SUBSCRIBE @csittutorialsbyvrushali Instagram: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/vHdx0uMaO3E/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDL55j82JvgBS2xtPrKqb29nw66iQ"
+      }
+    },
+    {
+      "position_on_page": 10,
+      "title": "Coupling and Cohesion",
+      "link": "https://www.youtube.com/watch?v=rhX_yNjh-fU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=rhX_yNjh-fU",
+      "video_id": "rhX_yNjh-fU",
+      "channel": {
+        "name": "Vedisoft",
+        "channel_id": "UCdtZiu-pFZAnMbMtt9X_CDg",
+        "link": "https://www.youtube.com/@vedisoft_in",
+        "thumbnail": "https://yt3.ggpht.com/bu9I7pukW8d9HgsSOtmhgh1Pu9bUmA9azNGk9nruT2TaKNuScfuko5Id5HM2aCU7pVaghCb3gw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 660,
+      "length": "4:23",
+      "description": "https://www.youtube.com/playlist?list=PLzrb6iZd6X9KciMMOfg5TlpEaZFhwv4I7 Examples and Assignments Download: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/rhX_yNjh-fU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDeOcUfIT7KP97KEBCrLgAddMzDgw",
+        "rich": "https://i.ytimg.com/an_webp/rhX_yNjh-fU/mqdefault_6s.webp?du=3000&sqp=CJHq39gG&rs=AOn4CLCqhSEfjeP5wAj-YvgQi1xD3gj3Ww"
+      }
+    },
+    {
+      "position_on_page": 11,
+      "title": "LCOM Explained - Coupling vs. Cohesion - Improve Software Quality Immediately",
+      "link": "https://www.youtube.com/watch?v=r7K2Cj9nHRE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=r7K2Cj9nHRE",
+      "video_id": "r7K2Cj9nHRE",
+      "channel": {
+        "name": "Tobias Löser | Architecture & AI on Azure",
+        "channel_id": "UCbMFNYIDkku4BypOCmWn3TA",
+        "link": "https://www.youtube.com/@tobiasloeser-en",
+        "thumbnail": "https://yt3.ggpht.com/4SuGaBXM4-4q9WU-9Fm6fsFTANyZvd6Ow0Q394SJbeEeFsGRkLw2KIveUJUNoP-Swk3KKPzhLQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "10mo ago",
+      "views": 1480,
+      "length": "14:14",
+      "description": "In this video, we take a look at LCOM (Lack of Cohesion in Methods), coupling, and cohesion in software engineering! We see ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/r7K2Cj9nHRE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjIhETahYxFgzk6sOeOvZ8wi0DPQ"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/r7K2Cj9nHRE/hqdefault_11866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZPy7CaDUAkDuSa0qu8mKb1bRUOg",
+          "time_start": 0
+        },
+        {
+          "title": "Cohesion & coupling – the basics",
+          "thumbnail": "https://i.ytimg.com/vi/r7K2Cj9nHRE/hqdefault_34933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDM7iWkcw6bibDxUDqpDCeHzrbYGg",
+          "time_start": 34
+        },
+        {
+          "title": "What does LCOM measure?",
+          "thumbnail": "https://i.ytimg.com/vi/r7K2Cj9nHRE/hqdefault_220300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAliJjtGFuVayt2e6teYT137vqyLw",
+          "time_start": 220
+        },
+        {
+          "title": "Why is LCOM important?",
+          "thumbnail": "https://i.ytimg.com/vi/r7K2Cj9nHRE/hqdefault_336766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBttK2S-1lcwNurFC6D6z8Xi1zntQ",
+          "time_start": 332
+        },
+        {
+          "title": "Practical examples & calculation",
+          "thumbnail": "https://i.ytimg.com/vi/r7K2Cj9nHRE/hqdefault_511233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmjcF8sPon3LiRdi8X9gnv4v9cKA",
+          "time_start": 482
+        },
+        {
+          "title": "LCOM in the context of architecture & agility",
+          "thumbnail": "https://i.ytimg.com/vi/r7K2Cj9nHRE/hqdefault_631200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFZi7dGJdojystTmUYP8iOR1CdgA",
+          "time_start": 602
+        },
+        {
+          "title": "Tools & practical tips",
+          "thumbnail": "https://i.ytimg.com/vi/r7K2Cj9nHRE/hqdefault_706200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_2e0ewZIU7ZmsMV8vXsdb0zxUMw",
+          "time_start": 706
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/r7K2Cj9nHRE/hqdefault_780133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCRv9fdTCxe3vPuXaYH74NLBSEtjQ",
+          "time_start": 774
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "title": "Cohesion and Coupling in Software Engineering",
+      "link": "https://www.youtube.com/watch?v=NweTzHYBgYU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=NweTzHYBgYU",
+      "video_id": "NweTzHYBgYU",
+      "channel": {
+        "name": "Gate Smashers",
+        "channel_id": "UCJihyK0A38SZ6SdJirEdIOw",
+        "link": "https://www.youtube.com/@GateSmashers",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mZfqpNqtGLksLQfMbW7UVFgub_poGNE-YU_RAoV_NdUII=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 735298,
+      "length": "12:47",
+      "description": "MASTER COMPUTER SCIENCE | INTERVIEWS | EXAMS Gate Smashers — Learn Computer Science through free lectures, ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/NweTzHYBgYU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxHnRiXAb3QZT9phgcB0hBpq2MDg"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Coupling, Cohesion, and Software Design Smells",
+      "link": "https://www.youtube.com/watch?v=VKRwH9BUjf4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=VKRwH9BUjf4",
+      "video_id": "VKRwH9BUjf4",
+      "channel": {
+        "name": "Reza Shahamiri",
+        "channel_id": "UCTfOVkrXQtgq9vhpm0MN27w",
+        "link": "https://www.youtube.com/@seyedrezashahamiri4267",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_keMt05ccFLMSsWbJBEb9DSOXFm233YVK5ySypShXP5YFYm=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 46,
+      "length": "23:32",
+      "description": "This is part of my live lecture to third-year Software Engineering students at the University of Auckland. It provides the necessary ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/VKRwH9BUjf4/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARg4IFUocjAP&rs=AOn4CLC5WPQkI20KPhK2r156kadTnkdVFg"
+      }
+    },
+    {
+      "position_on_page": 14,
+      "title": "SE: Lecture #6 on Coupling & Cohesion",
+      "link": "https://www.youtube.com/watch?v=il09ObCCPAo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=il09ObCCPAo",
+      "video_id": "il09ObCCPAo",
+      "channel": {
+        "name": "cognitionis",
+        "channel_id": "UCbtxQygynjpQfJrpP5nq0wg",
+        "link": "https://www.youtube.com/@cognitionis3807",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k1RhPa9UFH0QxgPF-TStkwGaeExZEA0FamAc57xFFRUg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6y ago",
+      "views": 18,
+      "length": "8:41",
+      "description": "This is the online class taken by Sagar Saikia on 12th October 2020 on Coupling & Cohesion.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/il09ObCCPAo/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIFwoTDAP&rs=AOn4CLBijvbDJ1JZ3sN6s-VWzYMo3_nAwg",
+        "rich": "https://i.ytimg.com/an_webp/il09ObCCPAo/mqdefault_6s.webp?du=3000&sqp=CP7e39gG&rs=AOn4CLCV7wE6SQYnfibSEuYd4naZGh9GDg"
+      }
+    },
+    {
+      "position_on_page": 15,
+      "title": "Principles of Software Coupling and Cohesion Metrics",
+      "link": "https://www.youtube.com/watch?v=kqQWiDhxOWE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=kqQWiDhxOWE",
+      "video_id": "kqQWiDhxOWE",
+      "channel": {
+        "name": "ACID",
+        "channel_id": "UCvolpaY2OkUQPvQq_1sjtcQ",
+        "link": "https://www.youtube.com/@Newtonbaba",
+        "thumbnail": "https://yt3.ggpht.com/LwDFX11ozNszKRICNTksMNSo61BvhbCkEWAdBl4hY4jtpVCmBNEinZPGWtX0EiY6qUHXI-TRUQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9mo ago",
+      "views": 431,
+      "length": "1:49",
+      "description": "coupling and cohesion as foundational metrics for evaluating software architecture quality and maintainability. Coupling ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/kqQWiDhxOWE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmDDWd-rxYp-xI-tEgXeHKujfUfQ",
+        "rich": "https://i.ytimg.com/an_webp/kqQWiDhxOWE/mqdefault_6s.webp?du=3000&sqp=CLvb39gG&rs=AOn4CLDShRv18TCi9idCELHo1bry6_gofg"
+      }
+    },
+    {
+      "position_on_page": 16,
+      "title": "SOLID Principles? Nope, just Coupling and Cohesion",
+      "link": "https://www.youtube.com/watch?v=YDNR_gfBk0Q",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=YDNR_gfBk0Q",
+      "video_id": "YDNR_gfBk0Q",
+      "channel": {
+        "name": "CodeOpinion",
+        "channel_id": "UC3RKA4vunFAfrfxiJhPEplw",
+        "link": "https://www.youtube.com/@CodeOpinion",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lZdZAELU0i_k7bnNKN9ui_pJbaHKtHVdrAIDe805wc6Z4=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4y ago",
+      "views": 40482,
+      "length": "13:56",
+      "description": "How do we avoid writing spaghetti code so our systems don't turn into a hot mess? For me Coupling and Cohesion. Some people ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/YDNR_gfBk0Q/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC97vXB8H8xBG8NISbKs2DOTIzaEw",
+        "rich": "https://i.ytimg.com/an_webp/YDNR_gfBk0Q/mqdefault_6s.webp?du=3000&sqp=CMjm39gG&rs=AOn4CLDn26qzl_Ne4JwZpl-kiHOn8CJK0w"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/YDNR_gfBk0Q/hqdefault_33.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCKRwjc5PirX4ybzdomEX3xlGl3Cw",
+          "time_start": 0
+        },
+        {
+          "title": "Coupling & Cohesion",
+          "thumbnail": "https://i.ytimg.com/vi/YDNR_gfBk0Q/hqdefault_73133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC7BAM8v5m_0SykJqNRXHjEkVYLaw",
+          "time_start": 65
+        },
+        {
+          "title": "Highly Cohesive Boundary",
+          "thumbnail": "https://i.ytimg.com/vi/YDNR_gfBk0Q/hqdefault_207133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCVsSaJamUAOKAaKbt5MLl1DI1qVg",
+          "time_start": 202
+        },
+        {
+          "title": "Loose Coupling",
+          "thumbnail": "https://i.ytimg.com/vi/YDNR_gfBk0Q/hqdefault_514866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDdljq6tN7tx3OqHv_xjpyo-B4izA",
+          "time_start": 500
+        },
+        {
+          "title": "Technical Concerns",
+          "thumbnail": "https://i.ytimg.com/vi/YDNR_gfBk0Q/hqdefault_616866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZygZZpr1hZ-niqMwOtepwU3nGTg",
+          "time_start": 609
+        }
+      ]
+    },
+    {
+      "position_on_page": 17,
+      "title": "Coupling and Cohesion to Write BETTER C# CODE",
+      "link": "https://www.youtube.com/watch?v=H-70otf3Ugo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=H-70otf3Ugo",
+      "video_id": "H-70otf3Ugo",
+      "channel": {
+        "name": "Gui Ferreira",
+        "channel_id": "UCGd8ACZ918e3EjbWxiuyK-A",
+        "link": "https://www.youtube.com/@gui.ferreira",
+        "thumbnail": "https://yt3.ggpht.com/XXlPudEl2jhMZXC74GWLRx812-JuzHRc7T3UuhOlG00DXfHbQxn4p6N5UUIiyn0woFp0XC6dcg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 4100,
+      "length": "17:19",
+      "description": "Join me as I refactor C# code for Loosely Coupling and High Cohesion. ⭐️ Coupon Code CLEANGUI to get a 15% discount: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/H-70otf3Ugo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXIQ6i9o_Ax1pXfhreb_YI3EqQGA",
+        "rich": "https://i.ytimg.com/an_webp/H-70otf3Ugo/mqdefault_6s.webp?du=3000&sqp=CPrz39gG&rs=AOn4CLCrX1omnBGi70jl6-uiQBaWmNj-8w"
+      }
+    },
+    {
+      "position_on_page": 18,
+      "title": "Coupling and Cohesion",
+      "link": "https://www.youtube.com/watch?v=Df0WVO-c3Sw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=Df0WVO-c3Sw",
+      "video_id": "Df0WVO-c3Sw",
+      "channel": {
+        "name": "Udacity",
+        "channel_id": "UCBVCi5JbYmfG3q5MEuoWdOw",
+        "link": "https://www.youtube.com/@Udacity",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/L0tCBH_piNIbAHjomBlkAmGPsMvYuOQOPsBCYCb-9bt8ZyVS-Myas8JLBLHp1rEC_AAbXzM4ohs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11y ago",
+      "views": 17139,
+      "length": "2:07",
+      "description": "This video is part of the Udacity course \"Software Architecture & Design\". Watch the full course at ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Df0WVO-c3Sw/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhFIEUoZTAP&rs=AOn4CLAxDfz1gudz-m3_n1WTEShSZOzXIg",
+        "rich": "https://i.ytimg.com/an_webp/Df0WVO-c3Sw/mqdefault_6s.webp?du=3000&sqp=CJTK39gG&rs=AOn4CLAz62KxRA70irV9ToAQAGEzM0PBrQ"
+      },
+      "chapters": [
+        {
+          "title": "Conceptual Integrity",
+          "thumbnail": "https://i.ytimg.com/vi/Df0WVO-c3Sw/hqdefault_1900.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhFIEUoZTAP&rs=AOn4CLCXLUlQjjGH0wbSXPBOC16PhDOGaw",
+          "time_start": 0
+        },
+        {
+          "title": "System Design",
+          "thumbnail": "https://i.ytimg.com/vi/Df0WVO-c3Sw/hqdefault_36866.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhFIEUoZTAP&rs=AOn4CLD24uFOYqGNyeO_p3PdTmo-HdbNVA",
+          "time_start": 29
+        },
+        {
+          "title": "Coupling Cohesion",
+          "thumbnail": "https://i.ytimg.com/vi/Df0WVO-c3Sw/hqdefault_54033.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhFIEUoZTAP&rs=AOn4CLDb44TFe39hilFmkKXfFkrIV9EMGg",
+          "time_start": 54
+        }
+      ]
+    },
+    {
+      "position_on_page": 19,
+      "title": "Coupling & Cohision",
+      "link": "https://www.youtube.com/watch?v=GSWBnlI6FSs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=GSWBnlI6FSs",
+      "video_id": "GSWBnlI6FSs",
+      "channel": {
+        "name": "NITU SAHA",
+        "channel_id": "UCK3NCV9o28bU5b8UPpUE_8g",
+        "link": "https://www.youtube.com/@NITUSAHA-b3m",
+        "thumbnail": "https://yt3.ggpht.com/UmkY35SXJ8WB9wRfGpWPiX4-BIJw23xifQmgVHe2Q2kUthdBcw8AX_9BaIqR4gMMOihfPOeiq_o=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3mo ago",
+      "views": 5,
+      "length": "8:29",
+      "description": "This video explains the concepts of Coupling and Cohesion in software engineering and their importance in designing modular ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/GSWBnlI6FSs/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARgRIHIoETAP&rs=AOn4CLCTxjJEAF_4gCnCor61mAp-12AwNw"
+      }
+    },
+    {
+      "position_on_page": 20,
+      "title": "Petri Nets, Coupling & Cohesion Explained | Software Engineering – Part 7",
+      "link": "https://www.youtube.com/watch?v=M-OrabEM4xA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=M-OrabEM4xA",
+      "video_id": "M-OrabEM4xA",
+      "channel": {
+        "name": "YOUR CODER GIRL🎀",
+        "channel_id": "UCW4GbuDxU7uBYeS2rjjN7-Q",
+        "link": "https://www.youtube.com/@yourcodergirl_604",
+        "thumbnail": "https://yt3.ggpht.com/UQ-Gj2Q13exrdhZAQxko1XhpfuPktE7lFlCmIKV92vfyqbgUxOlG8nawQL3FXsKtahTVXGg5m5s=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3mo ago",
+      "views": 73,
+      "length": "31:37",
+      "description": "software engineering, software design, software design approaches, petri nets, petri net in software engineering, coupling metrics, ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/M-OrabEM4xA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAwPt1dYLALSdNuTWsvRMnXS51siw"
+      }
+    },
+    {
+      "position_on_page": 21,
+      "title": "Coupling, Cohesion and Change, The Blueprint of Modern Software Design by  Boyen van Gorp",
+      "link": "https://www.youtube.com/watch?v=JzP86TT8Rns",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=JzP86TT8Rns",
+      "video_id": "JzP86TT8Rns",
+      "channel": {
+        "name": "Devoxx",
+        "channel_id": "UCCBVCTuk6uJrN3iFV_3vurg",
+        "link": "https://www.youtube.com/@DevoxxForever",
+        "thumbnail": "https://yt3.ggpht.com/6PX1a15kVh5GP-VenJha4diDKlSMu1JdIwsyWx97u56Uy8Y913rig7-q6SALxGvRDoZdhscFHA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7mo ago",
+      "views": 660,
+      "length": "41:33",
+      "description": "Please subscribe to our YouTube channel @ https://www.youtube.com/@DevoxxForever Subscribe to LinkedIn ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/JzP86TT8Rns/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIGUoZTAP&rs=AOn4CLBIxtgokT3ZUdqLp_W5HatjMJH5eA"
+      }
+    }
+  ],
+  "ads_results": [
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C9qLpnv0Xa_zPFazbrr4Pjce_aNDJp7qLAZCa59DbFrCQHxABIABgydatjNCk5A-CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABgoWO1gOoAwTIAwqqBK8CT9B057dTsKWv86IJ6nlzd07WqwWamnQvQgdrfwj88BoE2w4_VGEpfcMfsnJWAPTPRd0wZFqqOIkPslYGZPhXsA7ywu1tJlmf2ndPMjL4Lrau69qVAy8E5C0mgC49qzPJE0hnWCIJvMWoxsIge76Fpcpa2RuViZU7RfuObpXkr582BelyvEhUifmhFEEcJyyNLJ3eTBSRmtRn9b3uoqlQrvHSHmtjXH-91f-Oi5whbYayyunfM5xtPNWClyDvL82CpK5vSAyIqsHfuRjy-T1h_uMXaf150nrOw_N1kWPW1myrJwJdvyuwG02sLwNigpBuaMAvotmwunfHtpIUc8WC9fT5dNzQ1v771z2Qrp3pksr7GasfjIa47HxxDmSx7ii9lz6fobtrVm_ot2YNkfqeiAWo7P-0W5IFBwgTeJaP6ymgBm6AB-b68SmQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB_nTsQKoB8nasQKoB6ngsQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYyO2lje3DmANgAZoJYGh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9tebEJzmXpcLYBvUvICQDICYoCmAsBugs-CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6Awl2aWF0bHphYWHQCxLSDAIQAdoMJgoLEPCW-ISO_KHggAESAgEDGg0YqOz_tFsghdHMp_EFQAFKAhAfmg0BEqoNAlVTyA0B0g27Amh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9teT91dG1fY2FtcGFpZ249Ry1EZW1hbmRfR2VuLUFNRVItTkEtU2VhcmNoLUVOLVJldGFyZ2V0aW5nLVNMR19NUUwtWCZ1dG1fY29udGVudD1RdWljay1RdWVzdGlvbi1WaWV3ZXJzJnV0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJmRldmljZT1jJnV0bV90ZXJtPSZ1dG1faWQ9NzAxVnYwMDAwMGg5WllzSUFNJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDUzODc3MzAzMrgT____________AYgUArAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfblJnlBcD5DLoXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMI_Jamje3DmAMVrK3LAR2N4w8NEAEYASAAEgI_KPD_BwE&num=1&cid=CAASqwHkaJVViNpJEu2bZgkX0REXnxQpaEBfMpny3tW4TaIvEF9VjvyxDqhbS5vdMPWgoeVL2dBT8Ew0k335e38zlWl9zeAU8GnwFwYNwvcLRLkCtUyK8ZnsykSBRlGDxQdAUMuMlE7mETpR_XOyTIdTUCYWJwBP5kJPUDYkfhyjopXRgS4RvfyCzuvvxxN8bjogO5u16Fq32bLYgfRx0mAuSGtn3RpNldwVH7X20QI&sig=AOD64_16qrRBJxW-vvwbsai8W7eK_dJq1Q&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Coupling+and+Cohesion+Full+Tutorial",
+    "next": "https://www.youtube.com/results?search_query=Coupling%20and%20Cohesion%20Full%20Tutorial&sp=SBSCAQs3cGRyWkRxRVBJd4IBC1RDTUdVNy1Jcl9rggELTFRLWk1Sa2w3bkWCAQtib0w1U1cxNFhjNIIBC3JHZGp0SXg4U0o0ggELV21PVEIyeDlrMUWCAQtlaUR5S19vZlBQTYIBC3ZIZHgwdU1hTzNFggELcmhYX3lOamgtZlWCAQtyN0syQ2o5bkhSRYIBC053ZVR6SFlCZ1lVggELVktSd0g5QlVqZjSCAQtpbDA5T2JDQ1BBb4IBC2txUVdpRGh4T1dFggELWUROUl9nZkJrMFGCAQtILTcwb3RmM1Vnb4IBC0RmMFdWTy1jM1N3ggELR1NXQm5sSTZGU3OCAQtNLU9yYWJFTTR4QYIBC0p6UDg2VFQ4Um5zsgEGCgQIFhAC",
+    "next_page_token": "SBSCAQs3cGRyWkRxRVBJd4IBC1RDTUdVNy1Jcl9rggELTFRLWk1Sa2w3bkWCAQtib0w1U1cxNFhjNIIBC3JHZGp0SXg4U0o0ggELV21PVEIyeDlrMUWCAQtlaUR5S19vZlBQTYIBC3ZIZHgwdU1hTzNFggELcmhYX3lOamgtZlWCAQtyN0syQ2o5bkhSRYIBC053ZVR6SFlCZ1lVggELVktSd0g5QlVqZjSCAQtpbDA5T2JDQ1BBb4IBC2txUVdpRGh4T1dFggELWUROUl9nZkJrMFGCAQtILTcwb3RmM1Vnb4IBC0RmMFdWTy1jM1N3ggELR1NXQm5sSTZGU3OCAQtNLU9yYWJFTTR4QYIBC0p6UDg2VFQ4Um5zsgEGCgQIFhAC"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&search_query=Coupling+and+Cohesion+Full+Tutorial",
+    "next": "https://serpapi.com/search.json?engine=youtube&search_query=Coupling+and+Cohesion+Full+Tutorial&sp=SBSCAQs3cGRyWkRxRVBJd4IBC1RDTUdVNy1Jcl9rggELTFRLWk1Sa2w3bkWCAQtib0w1U1cxNFhjNIIBC3JHZGp0SXg4U0o0ggELV21PVEIyeDlrMUWCAQtlaUR5S19vZlBQTYIBC3ZIZHgwdU1hTzNFggELcmhYX3lOamgtZlWCAQtyN0syQ2o5bkhSRYIBC053ZVR6SFlCZ1lVggELVktSd0g5QlVqZjSCAQtpbDA5T2JDQ1BBb4IBC2txUVdpRGh4T1dFggELWUROUl9nZkJrMFGCAQtILTcwb3RmM1Vnb4IBC0RmMFdWTy1jM1N3ggELR1NXQm5sSTZGU3OCAQtNLU9yYWJFTTR4QYIBC0p6UDg2VFQ4Um5zsgEGCgQIFhAC",
+    "next_page_token": "SBSCAQs3cGRyWkRxRVBJd4IBC1RDTUdVNy1Jcl9rggELTFRLWk1Sa2w3bkWCAQtib0w1U1cxNFhjNIIBC3JHZGp0SXg4U0o0ggELV21PVEIyeDlrMUWCAQtlaUR5S19vZlBQTYIBC3ZIZHgwdU1hTzNFggELcmhYX3lOamgtZlWCAQtyN0syQ2o5bkhSRYIBC053ZVR6SFlCZ1lVggELVktSd0g5QlVqZjSCAQtpbDA5T2JDQ1BBb4IBC2txUVdpRGh4T1dFggELWUROUl9nZkJrMFGCAQtILTcwb3RmM1Vnb4IBC0RmMFdWTy1jM1N3ggELR1NXQm5sSTZGU3OCAQtNLU9yYWJFTTR4QYIBC0p6UDg2VFQ4Um5zsgEGCgQIFhAC"
+  }
+}

@@ -1,0 +1,671 @@
+{
+  "search_metadata": {
+    "id": "6b17fb5a8ffee10ba8b30ea2",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Y-H3l0D_WL6dBu75JapktmQ7qSOmS1RSkPo7Ywq76dc/6b17fb5a8ffee10ba8b30ea2.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Y-H3l0D_WL6dBu75JapktmQ7qSOmS1RSkPo7Ywq76dc/6b17fb5a8ffee10ba8b30ea2.md",
+    "created_at": "2026-12-08 12:43:06 UTC",
+    "processed_at": "2026-12-08 12:43:06 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Akshat+Prasad+Portfolio",
+    "raw_html_file": "https://serpapi.com/searches/Y-H3l0D_WL6dBu75JapktmQ7qSOmS1RSkPo7Ywq76dc/6b17fb5a8ffee10ba8b30ea2.html",
+    "total_time_taken": 1.52
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Akshat Prasad Portfolio"
+  },
+  "search_information": {
+    "total_results": 841,
+    "video_results_state": "Results for exact spelling"
+  },
+  "shorts_results": [
+    {
+      "position_on_page": 1,
+      "shorts": [
+        {
+          "title": "Professional Portfolio Shoots",
+          "link": "https://www.youtube.com/shorts/3lgDCInjbhc",
+          "thumbnail": "https://i.ytimg.com/vi/3lgDCInjbhc/frame0.jpg",
+          "views_original": "106 views · 7d ago",
+          "views": 106,
+          "video_id": "3lgDCInjbhc"
+        },
+        {
+          "title": "Monday को Nifty का क्या? AI Stocks Crash | IT, Banks, Indian Oil Checklist #Shorts",
+          "link": "https://www.youtube.com/shorts/snhQSRgEufY",
+          "thumbnail": "https://i.ytimg.com/vi/snhQSRgEufY/frame0.jpg",
+          "views_original": "468 views · 1d ago",
+          "views": 468,
+          "video_id": "snhQSRgEufY"
+        },
+        {
+          "title": "Why my $1Mn portfolio beats 99% funds | 3 techniques | Akshat Shrivastava",
+          "link": "https://www.youtube.com/shorts/F9oMe4QUnAA",
+          "thumbnail": "https://i.ytimg.com/vi/F9oMe4QUnAA/frame0.jpg",
+          "views_original": "96K views · 1y ago",
+          "views": 96000,
+          "video_id": "F9oMe4QUnAA"
+        },
+        {
+          "title": "Clash Royale Explains Finance - Episode 8",
+          "link": "https://www.youtube.com/shorts/wPIgUzkl3cU",
+          "thumbnail": "https://i.ytimg.com/vi/wPIgUzkl3cU/frame0.jpg",
+          "views_original": "1.6K views · 6mo ago",
+          "views": 1600,
+          "video_id": "wPIgUzkl3cU"
+        },
+        {
+          "title": "Akshat Srivastava on Think School Podcast shares his investing journey and wealth-building insights.",
+          "link": "https://www.youtube.com/shorts/kTQMcvoVn00",
+          "thumbnail": "https://i.ytimg.com/vi/kTQMcvoVn00/frame0.jpg",
+          "views_original": "1.2K views · 1d ago",
+          "views": 1200,
+          "video_id": "kTQMcvoVn00"
+        }
+      ]
+    },
+    {
+      "position_on_page": 6,
+      "shorts": [
+        {
+          "title": "10 Stocks that Beat the S&P500",
+          "link": "https://www.youtube.com/shorts/11jgLGHHwkw",
+          "thumbnail": "https://i.ytimg.com/vi/11jgLGHHwkw/frame0.jpg",
+          "views_original": "1.6K views · 7mo ago",
+          "views": 1600,
+          "video_id": "11jgLGHHwkw"
+        },
+        {
+          "title": "🚗 Akshat's New Push Car! 😍 His Happiness Is Priceless ❤️ | Cute Baby Moments #Shorts",
+          "link": "https://www.youtube.com/shorts/2bjQoUG1w98",
+          "thumbnail": "https://i.ytimg.com/vi/2bjQoUG1w98/frame0.jpg",
+          "views_original": "206 views · 22h ago",
+          "views": 206,
+          "video_id": "2bjQoUG1w98"
+        },
+        {
+          "title": "Investing Explained from Clash Royale",
+          "link": "https://www.youtube.com/shorts/4YyXknG9UK4",
+          "thumbnail": "https://i.ytimg.com/vi/4YyXknG9UK4/frame0.jpg",
+          "views_original": "1.2K views · 5mo ago",
+          "views": 1200,
+          "video_id": "4YyXknG9UK4"
+        },
+        {
+          "title": "Different Investments explained with Clash ROyale",
+          "link": "https://www.youtube.com/shorts/f8CpyOjQ5nk",
+          "thumbnail": "https://i.ytimg.com/vi/f8CpyOjQ5nk/frame0.jpg",
+          "views_original": "2K views · 7mo ago",
+          "views": 2000,
+          "video_id": "f8CpyOjQ5nk"
+        },
+        {
+          "title": "Investment Insights with @AkshatZayn  | Investment formula #shorts #investingtips",
+          "link": "https://www.youtube.com/shorts/XDFUT2Rx6L8",
+          "thumbnail": "https://i.ytimg.com/vi/XDFUT2Rx6L8/frame0.jpg",
+          "views_original": "2.4K views · 4y ago",
+          "views": 2400,
+          "video_id": "XDFUT2Rx6L8"
+        },
+        {
+          "title": "Don't do SIP! #akshatshrivastava #sip #stockmarket",
+          "link": "https://www.youtube.com/shorts/CJ7wf5EPbL8",
+          "thumbnail": "https://i.ytimg.com/vi/CJ7wf5EPbL8/frame0.jpg",
+          "views_original": "346K views · 1y ago",
+          "views": 346000,
+          "video_id": "CJ7wf5EPbL8"
+        },
+        {
+          "title": "Jared, Welcome to Wealthmaxxing",
+          "link": "https://www.youtube.com/shorts/tn3MS8tlmik",
+          "thumbnail": "https://i.ytimg.com/vi/tn3MS8tlmik/frame0.jpg",
+          "views_original": "713 views · 5mo ago",
+          "views": 713,
+          "video_id": "tn3MS8tlmik"
+        },
+        {
+          "title": "Buy your house at 50% discount!",
+          "link": "https://www.youtube.com/shorts/WtzlkxLcPzk",
+          "thumbnail": "https://i.ytimg.com/vi/WtzlkxLcPzk/frame0.jpg",
+          "views_original": "369K views · 1y ago",
+          "views": 369000,
+          "video_id": "WtzlkxLcPzk"
+        },
+        {
+          "title": "AI BOOM of $650 BILLION: Who will benefit? #shorts #aistocks",
+          "link": "https://www.youtube.com/shorts/Rw_ZCMqWX0E",
+          "thumbnail": "https://i.ytimg.com/vi/Rw_ZCMqWX0E/frame0.jpg",
+          "views_original": "49K views · 9mo ago",
+          "views": 49000,
+          "video_id": "Rw_ZCMqWX0E"
+        }
+      ]
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "Review (& Analyze) your own Stock Portfolio [In 10 minutes...]",
+      "link": "https://www.youtube.com/watch?v=ts3RXqeknJ4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=ts3RXqeknJ4",
+      "video_id": "ts3RXqeknJ4",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4mo ago",
+      "views": 102727,
+      "length": "29:58",
+      "description": "Join Wisdom Hatch Global Investing Community. And, Invest with Akshat (track every trade): ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ts3RXqeknJ4/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBz1tzlBuINxOAnQm2qf4Y4Qh3f0g",
+        "rich": "https://i.ytimg.com/an_webp/ts3RXqeknJ4/mqdefault_6s.webp?du=3000&sqp=CPDa39gG&rs=AOn4CLBl-LSxjGzyqoVtNY9CTx0WbzsQvQ"
+      }
+    },
+    {
+      "position_on_page": 5,
+      "title": "How to GROW your PORTFOLIO Fast! (5 key Strategies!) | Akshat Shrivastava",
+      "link": "https://www.youtube.com/watch?v=TyWkXQhxo64",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=TyWkXQhxo64",
+      "video_id": "TyWkXQhxo64",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 247669,
+      "length": "20:07",
+      "description": "Join my 4 day investment workshop in Bengaluru. Only 200 Seats! : https://rzp.io/l/AkshatBloreNov24. Learn to invest ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/TyWkXQhxo64/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDhXoOOl8kpb7ZtXm5HCItcbhG7cA",
+        "rich": "https://i.ytimg.com/an_webp/TyWkXQhxo64/mqdefault_6s.webp?du=3000&sqp=CIjG39gG&rs=AOn4CLAMwOIZenFAXfEvJUseJhWT2ZZE-g"
+      }
+    },
+    {
+      "position_on_page": 8,
+      "title": "My portfolio generates 44% CAGR. Here are my top stocks...",
+      "link": "https://www.youtube.com/watch?v=nD26pvHvbo4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=nD26pvHvbo4",
+      "video_id": "nD26pvHvbo4",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "Streamed 4mo ago",
+      "views": 99718,
+      "length": "42:01",
+      "description": "Join Wisdom Hatch Global Investing Community. And, Invest with Akshat (track every trade): ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/nD26pvHvbo4/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLARxZmmqq0V2psLxLcQruBON0aZLg",
+        "rich": "https://i.ytimg.com/an_webp/nD26pvHvbo4/mqdefault_6s.webp?du=3000&sqp=CMzs39gG&rs=AOn4CLDYLCzFMAvgzX2Wjd6ZMRYYt5IThA"
+      }
+    },
+    {
+      "position_on_page": 9,
+      "title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+      "link": "https://www.youtube.com/watch?v=GB9rg0Kgvpc",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=GB9rg0Kgvpc",
+      "video_id": "GB9rg0Kgvpc",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1d ago",
+      "views": 331953,
+      "length": "24:00",
+      "description": "I write about Global Insights and wealth building opportunities for NRIs: https://wisdomhatch.substack.com/. Join Wisdom Hatch ...",
+      "extensions": [
+        "New"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/GB9rg0Kgvpc/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5T2KB1LrplfnFUBTRGL0B4zRKkw",
+        "rich": "https://i.ytimg.com/an_webp/GB9rg0Kgvpc/mqdefault_6s.webp?du=3000&sqp=CNTG39gG&rs=AOn4CLDL_UtFtOUv34tXdmtEK5qK0f8knw"
+      }
+    },
+    {
+      "position_on_page": 10,
+      "title": "Your portfolio can beat 99% Fund Managers | Copy these 5 Strategies | Akshat Shrivastava",
+      "link": "https://www.youtube.com/watch?v=rEC15tWo_oU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=rEC15tWo_oU",
+      "video_id": "rEC15tWo_oU",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 264375,
+      "length": "20:24",
+      "description": "I am building a $1MILLION US Stock Market Portfolio, Join: https://wisdomhatch.com/courses/wisdom-hatch-nri-community/ [++ ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/rEC15tWo_oU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDPKjHF3YewSo9evFDrYHiS7n6y0g",
+        "rich": "https://i.ytimg.com/an_webp/rEC15tWo_oU/mqdefault_6s.webp?du=3000&sqp=CNzq39gG&rs=AOn4CLBDSp6GLLjoiybtfcHAegZ4hY9o7A"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/rEC15tWo_oU/hqdefault_1000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDoKKbyVL9dchmxSuptWHvEsYRtDA",
+          "time_start": 0
+        },
+        {
+          "title": "Commission Math",
+          "thumbnail": "https://i.ytimg.com/vi/rEC15tWo_oU/hqdefault_155000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTpnyoCiDZWp8_pp-KMcEl_MelgA",
+          "time_start": 153
+        },
+        {
+          "title": "Save Commission",
+          "thumbnail": "https://i.ytimg.com/vi/rEC15tWo_oU/hqdefault_275000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1XCXeVWptcgIGyYa1DcBD93IcuA",
+          "time_start": 273
+        },
+        {
+          "title": "Time the Market",
+          "thumbnail": "https://i.ytimg.com/vi/rEC15tWo_oU/hqdefault_321000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC_1BeS3P7ab1VrT-uBGxBzds_q0g",
+          "time_start": 294
+        },
+        {
+          "title": "Ride the Trend",
+          "thumbnail": "https://i.ytimg.com/vi/rEC15tWo_oU/hqdefault_693000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABRo46piEAv1SB3B2UPlqMnIN2jg",
+          "time_start": 669
+        },
+        {
+          "title": "Rotate Capital",
+          "thumbnail": "https://i.ytimg.com/vi/rEC15tWo_oU/hqdefault_881000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-Pfn7ymGxY2EDdPi7lDpog1BhJQ",
+          "time_start": 880
+        },
+        {
+          "title": "Point of Exit",
+          "thumbnail": "https://i.ytimg.com/vi/rEC15tWo_oU/hqdefault_1093000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA5ygQrd1xuumT-gOew0umRSeRfXQ",
+          "time_start": 1078
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "title": "My portfolio revealed! | How to build a PERSONALISED portfolio",
+      "link": "https://www.youtube.com/watch?v=SsTYLs60VYk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=SsTYLs60VYk",
+      "video_id": "SsTYLs60VYk",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4y ago",
+      "views": 304540,
+      "length": "16:41",
+      "description": "My LIVE COURSES: https://wisdomhatch.com/. **THIS VIDEO IS FOR EDUCATIONAL PURPOSE ONLY, NOT AN INVESTMENT ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/SsTYLs60VYk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBx-DIXQPYYfbjMJdbt1WhO2Jjvnw",
+        "rich": "https://i.ytimg.com/an_webp/SsTYLs60VYk/mqdefault_6s.webp?du=3000&sqp=CLry39gG&rs=AOn4CLAstS9YXpJXP6_lg5pTZZOR-U_rEg"
+      }
+    },
+    {
+      "position_on_page": 12,
+      "title": "Inside my 40 CRORE Portfolio! (& My #1 Pick) | Akshat Shrivastava",
+      "link": "https://www.youtube.com/watch?v=g7GVnGx5EKE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=g7GVnGx5EKE",
+      "video_id": "g7GVnGx5EKE",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4mo ago",
+      "views": 129595,
+      "length": "22:49",
+      "description": "Join Wisdom Hatch Global Investing Community. And, Invest with Akshat (track every trade): ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/g7GVnGx5EKE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBK5oDFiMhB_2ZW9u0Fd7BQSejwww",
+        "rich": "https://i.ytimg.com/an_webp/g7GVnGx5EKE/mqdefault_6s.webp?du=3000&sqp=CPvm39gG&rs=AOn4CLCwVigXbSFWmPTlTctwiJGRJFrH-g"
+      }
+    },
+    {
+      "position_on_page": 14,
+      "title": "Buy these 5 types of stocks to build a balanced Portfolio | Akshat Shrivastava",
+      "link": "https://www.youtube.com/watch?v=prwEg2swWGo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=prwEg2swWGo",
+      "video_id": "prwEg2swWGo",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 183623,
+      "length": "15:20",
+      "description": "Join my 4 day investment workshop in Bengaluru. Only 200 Seats! : https://rzp.io/l/AkshatBloreNov24. Learn to invest ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/prwEg2swWGo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxQKlGKWOcEZ02AxLatGvY-6wOnw",
+        "rich": "https://i.ytimg.com/an_webp/prwEg2swWGo/mqdefault_6s.webp?du=3000&sqp=CLLk39gG&rs=AOn4CLANTINULnmE_MmOf18jlY53rHQTcA"
+      }
+    },
+    {
+      "position_on_page": 15,
+      "title": "How to Invest with a Full Time Job? (& save LIFE-TIME commissions)!",
+      "link": "https://www.youtube.com/watch?v=_LgghXT4sps",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=_LgghXT4sps",
+      "video_id": "_LgghXT4sps",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4mo ago",
+      "views": 139704,
+      "length": "25:31",
+      "description": "Join Wisdom Hatch Global Investing Community. And, Invest with Akshat (track every trade): ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/_LgghXT4sps/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDNSQppvEEp_f9zi1jTs7yWuZ6UYA",
+        "rich": "https://i.ytimg.com/an_webp/_LgghXT4sps/mqdefault_6s.webp?du=3000&sqp=CJm339gG&rs=AOn4CLAcUwJl5E80jBd3GypDzL6MBGurpg"
+      }
+    },
+    {
+      "position_on_page": 18,
+      "title": "2020 was a great buying opportunity. Next one is NOW...",
+      "link": "https://www.youtube.com/watch?v=lCGW1FX7KTE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=lCGW1FX7KTE",
+      "video_id": "lCGW1FX7KTE",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11d ago",
+      "views": 487656,
+      "length": "21:29",
+      "description": "Join Wisdom Hatch Global Investing Community. And, Invest with Akshat (track every trade): ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/lCGW1FX7KTE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA0VZS7Grc4lMoqBVYddsisNtNyWw",
+        "rich": "https://i.ytimg.com/an_webp/lCGW1FX7KTE/mqdefault_6s.webp?du=3000&sqp=CLLv39gG&rs=AOn4CLBKlJnfFgkWkqInz4uW3DMyRbMrtQ"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Top 6 Stocks I am buying in 2026 for Long-Term Wealth | Akshat Shrivastava",
+      "link": "https://www.youtube.com/watch?v=LXqi9uqw5r0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=LXqi9uqw5r0",
+      "video_id": "LXqi9uqw5r0",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "10mo ago",
+      "views": 304540,
+      "length": "33:32",
+      "description": "Invest in the US Stock Market and Global Equities with me (learn fundamentals and check my portfolio): ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/LXqi9uqw5r0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1bp9aCMuvKI89Q1pGdJXlmN_QWQ",
+        "rich": "https://i.ytimg.com/an_webp/LXqi9uqw5r0/mqdefault_6s.webp?du=3000&sqp=CN_d39gG&rs=AOn4CLAXeklHsZSwjirblG5r0VXTIv3_aQ"
+      }
+    },
+    {
+      "position_on_page": 20,
+      "title": "Invest....(but where?). Everything is falling: Gold, Nifty, AI Stocks",
+      "link": "https://www.youtube.com/watch?v=_-QSrevxzuU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=_-QSrevxzuU",
+      "video_id": "_-QSrevxzuU",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1mo ago",
+      "views": 524995,
+      "length": "20:32",
+      "description": "Join Wisdom Hatch Global Investing Community. And, Invest with Akshat (track every trade): ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/_-QSrevxzuU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBSvHfRsBEzEVudGRZe0cmOoDjKDA",
+        "rich": "https://i.ytimg.com/an_webp/_-QSrevxzuU/mqdefault_6s.webp?du=3000&sqp=CMvg39gG&rs=AOn4CLCAzFwTklqf9dXF4Zb4aWS--_ZUkQ"
+      }
+    },
+    {
+      "position_on_page": 21,
+      "title": "I'm close to building a 100Cr Portfolio -- here is my step-by-step process | Akshat Shrivastava",
+      "link": "https://www.youtube.com/watch?v=Kbnp-5PlY38",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=Kbnp-5PlY38",
+      "video_id": "Kbnp-5PlY38",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 440527,
+      "length": "27:46",
+      "description": "👉 ⁠Join a powerful investor network in Dubai. Sign-up for my in-person Dubai event!:\nhttps://wisdomhatch.com/investment-summit ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Kbnp-5PlY38/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9JuC_Ziko780wG8iises9-eWHqw",
+        "rich": "https://i.ytimg.com/an_webp/Kbnp-5PlY38/mqdefault_6s.webp?du=3000&sqp=COjr39gG&rs=AOn4CLDYdVNkKjcOifzqiWtSMpVKiC8h-w"
+      }
+    },
+    {
+      "position_on_page": 22,
+      "title": "I make 200K USD/year renting my stocks (using simple Options strategies) | Akshat Shrivastava",
+      "link": "https://www.youtube.com/watch?v=HJYoZl2XMS8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=HJYoZl2XMS8",
+      "video_id": "HJYoZl2XMS8",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11mo ago",
+      "views": 151948,
+      "length": "25:50",
+      "description": "Invest in the US Stock Market and Global Equities with me (learn fundamentals and check my portfolio): ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/HJYoZl2XMS8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnG9XzIgK8lcnFR_EcSE-ItPwDdQ",
+        "rich": "https://i.ytimg.com/an_webp/HJYoZl2XMS8/mqdefault_6s.webp?du=3000&sqp=CLTh39gG&rs=AOn4CLD78mRsQQ9js6xJx1n_l6CAMAiVpA"
+      }
+    },
+    {
+      "position_on_page": 23,
+      "title": "How the upcoming RECESSION will impact your STOCK PORTFOLIO | Akshat Shrivastava",
+      "link": "https://www.youtube.com/watch?v=iu_QuDFmAw0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=iu_QuDFmAw0",
+      "video_id": "iu_QuDFmAw0",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 477073,
+      "length": "17:27",
+      "description": "Register for Build School AI Masterclass: https://link.buildschool.net/aksbuild ▶️The workshop is free only for the first 2000 ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/iu_QuDFmAw0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMfyixBinKQkTHnu96M_kM7UJRYQ",
+        "rich": "https://i.ytimg.com/an_webp/iu_QuDFmAw0/mqdefault_6s.webp?du=3000&sqp=CNjT39gG&rs=AOn4CLCVgiNvLhPi1HJeTHm6_G5qP-a1iA"
+      }
+    },
+    {
+      "position_on_page": 25,
+      "title": "3 Next Gen, HyperGrowth Stocks (100X potential) | Akshat Shrivastava",
+      "link": "https://www.youtube.com/watch?v=sBULOwiKyr8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=sBULOwiKyr8",
+      "video_id": "sBULOwiKyr8",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 589691,
+      "length": "25:33",
+      "description": "Register for 2-Day LIVE Training on AI for FREE: https://link.outskill.com/AJS1 100% Discount for all who register Become ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/sBULOwiKyr8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA161Nkp1JisDyIF5u2zBkZVdnhRw",
+        "rich": "https://i.ytimg.com/an_webp/sBULOwiKyr8/mqdefault_6s.webp?du=3000&sqp=CP7f39gG&rs=AOn4CLC2tYBQwBr-pHa0DhnH1KsUJ7r0dQ"
+      }
+    }
+  ],
+  "channel_results": [
+    {
+      "position_on_page": 3,
+      "title": "Akshat Shrivastava",
+      "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+      "link": "https://www.youtube.com/@AkshatZayn",
+      "verified": true,
+      "handle": "@AkshatZayn",
+      "subscribers": 2270000,
+      "thumbnail": "https://yt3.ggpht.com/8PMdFhYNxoSxGK4u7A_14UMyMzDbPNph_R_oUjhQSAz2kf0arjW_4IEH2HyFWlMfgOaVxIX7aw=s88-c-k-c0x00ffffff-no-rj-mo"
+    },
+    {
+      "position_on_page": 16,
+      "title": "Akshat gautam portfolio",
+      "channel_id": "UCbhq2StPAq2kYhmNAmIeCGQ",
+      "link": "https://www.youtube.com/@Portfoli8",
+      "handle": "@Portfoli8",
+      "thumbnail": "https://yt3.ggpht.com/zYbimTaJGmMD14v5nXsLtO67MET5G8oLnP3Y1tY-unqSkYIJbOsvy7TDXQbXVTeG7R_88ToiiQ=s88-c-k-c0x00ffffff-no-rj-mo"
+    }
+  ],
+  "ads_results": [
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CH2QcW_sXa_T7A5fVn88P-NiO0Q7Qyae6iwGQmufQ2xawkB8QASAAYMnG9YbIo5AZggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSjAk_QqDN4fcP_CqBEEBF1uGNzQgTB4ch6YoEYqBMSLg8Wf2dCXiGI0t_NDMTidB_pAiDmo-j5xvD2TSul6QIBqZZ_mHDUZx9KAuLGeKs7f3RfRrV9HiDj6bxYKPmuxdnEWCtr6HELAa6K-lueIjlB4wSNMQYkLbsPtX4C2dmQAf0HFVR-4k8Jo9_FZ0fo8JyqRyX6Q3kJaeMg8WIJmFA5AHmLAe2KsK1ZtNfTWkXaBZXo0F-H8JWi7RFqqIfdyOhPzpfkFYjGupKTaPM-x9QJRISRVXt-R0h81uWLOBU8mbLtpUF7oG9g-rr3mzYw2a--9OwZ-IYAPAfCHGtZlwXfrT7BFaOkRPjL8s1IwwUfAYrFhbLVf2Hg1xqAKjkL2VHhJtlDpYgFqOz_tFuSBQcIE3iWj-spoAZugAfm-vEpkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWNiFifnqw5gDYAGaCWBodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXmxCc5l6XC2Ab1LyAkAyAmKApgLAboLOggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMFdmlkbHPQCxLSDAIQAZoNARKqDQJVU8gNAdINuwJodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXk_dXRtX2NhbXBhaWduPUctRGVtYW5kX0dlbi1BTUVSLU5BLVNlYXJjaC1FTi1SZXRhcmdldGluZy1TTEdfTVFMLVgmdXRtX2NvbnRlbnQ9UXVpY2stUXVlc3Rpb24tVmlld2VycyZ1dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZkZXZpY2U9YyZ1dG1fdGVybT0mdXRtX2lkPTcwMVZ2MDAwMDBoOVpZc0lBTSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQ1Mzg3NzMwMzK4E____________wGIFAKwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakX25SZ5QXA-Qy6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMItJWJ-erDmAMVl-rnAx14rCPqEAEYASAAEgIFsfD_BwE&num=1&cid=CAASqwHkaIdbNUOR0E_h6o-9zyD0NX4ryI_314GtxzD4IajRcnO7jugVvPHn01OyNH64JbtebqTTHC87vLwSXJ3sbnfQw24REDWoXNarsvklxajrPAzxPcleUFCaNVYJWvYCpb0ru2HOo_8I-sbjF1KmFUp0CulJwk8jY8W6XV0D_HVdhlVZ6llLDFPzhG1w5C1yziPYapT1aCSHbpxjG8LDBfUVJpaJtrv31q9qJCY&sig=AOD64_3f4tQSIcb2rLxjnat9KM9eNeKQFQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh6.googleusercontent.com/proxy/4wi08GcjRgpUUPMU-zls0Ye4GXQ_NnEGqPKXHhYBw_VFQV7S5m1ENoDPYPR_wRzBTBobWUeop6OjibYxKTcgbrKdn1OtOgedYJfLdX13GInBppA0eAKYJD7mGQ9KMw5WmAQ"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh6.googleusercontent.com/proxy/4wi08GcjRgpUUPMU-zls0Ye4GXQ_NnEGqPKXHhYBw_VFQV7S5m1ENoDPYPR_wRzBTBobWUeop6OjibYxKTcgbrKdn1OtOgedYJfLdX13GInBppA0eAKYJD7mGQ9KMw5WmAQ"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Your personal research analyst",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C6OzzW_sXa_T7A5fVn88P-NiO0Q6c4MDEiwHg-6f63BawkB8QAiAAYMnG9YbIo5AZggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAceVwb8-qAMEyAMKqgSkAk_QqDN4fcP_CqBEEBF1uGNzQgTB4ch6YoEYqBMSLg8Wf2dCXiGI0t_NDMTidB_pAiDmo-j5xvD2TSul6QIBqZZ_mHDUZx9KAuLGeKs7f3RfRrV9HiDj6bxYKPmuxdnEWCtr6HELAa6K-lueIjlB4wSNMQYkLbsPtX4C2dmQAf0HFVR-4k8Jo9_FZ0fo8JyqRyX6Q3kJaeMg8WIJmFA5AHmLAe2KsK1ZtNfTWkXaBZXo0F-H8JWi7RFqqIfdyOhPzpfkFYjGupKTaPM-x9QJRISRVXt-R0h81uWLOBU8mbLtpUF74Hxg-rf3m2dNv92f9OxW0dOH6MKV5bHvcdXVNa7pP0mqBMtCxjAelTq-Havup7LZa4SWkSUnPBsL10cTCIlwKkKIBZiEj7hbkgUICBN42aa-rhmgBqYBgAfHzZGfGZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjYhYn56sOYA2ABmgkYaHR0cHM6Ly9ub3RlYm9vay5nb29nbGUvsQl5udVmTpy3-sgJAMgJigKYCwG6CzoIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDBXZpZGxz0AsSogxQYhcKFWNvbS5nb29nbGUuTm90ZWJvb2tMTWowCi5jb20uZ29vZ2xlLmFuZHJvaWQuYXBwcy5sYWJzLmxhbmd1YWdlLnRhaWx3aW5keACIAQDSDAIQAZoNARKqDQJVU8gNAdINQGh0dHBzOi8vbm90ZWJvb2suZ29vZ2xlLz9nYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQ1NDUzMTMzMDS4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXQNma_kxq9Ne6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMItJWJ-erDmAMVl-rnAx14rCPqEAEYAiAAEgKjxfD_BwE&num=2&cid=CAASqwHkaIdbNUOR0E_h6o-9zyD0NX4ryI_314GtxzD4IajRcnO7jugVvPHn01OyNH64JbtebqTTHC87vLwSXJ3sbnfQw24REDWoXNarsvklxajrPAzxPcleUFCaNVYJWvYCpb0ru2HOo_8I-sbjF1KmFUp0CulJwk8jY8W6XV0D_HVdhlVZ6llLDFPzhG1w5C1yziPYapT1aCSHbpxjG8LDBfUVJpaJtrv31q9qJCY&sig=AOD64_0GVWc2n5-z267fDS1yEBPhhBOJ1Q&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Gemini Notebook",
+        "thumbnail": "https://lh6.googleusercontent.com/proxy/OLBeknvcL9VGkw3TCFNtaT22J4eq7xeglYeZxJfWX7sR85tGAiROWc6vAorQPRMwvPaAxiMeuyW9-oWJk2n2D_4xIHY7oVsd7XH3w5JV3HwLRd7bMfeQgVi_EIBZQjrObcbP"
+      },
+      "description": "Find sources you can trust with your very own research assistant.",
+      "thumbnail": {
+        "static": "https://lh6.googleusercontent.com/proxy/OLBeknvcL9VGkw3TCFNtaT22J4eq7xeglYeZxJfWX7sR85tGAiROWc6vAorQPRMwvPaAxiMeuyW9-oWJk2n2D_4xIHY7oVsd7XH3w5JV3HwLRd7bMfeQgVi_EIBZQjrObcbP"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Elevate Your Learning Content with Additional 360 Block Types",
+      "link": "https://www.youtube.com/watch?v=rqNqtSvlIps",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=rqNqtSvlIps",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CBhidW_sXa_T7A5fVn88P-NiO0Q65lZiLf_Dr-aS0FLCQHxADIABgycb1hsijkBmCARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABkKXr0QKoAwTIAwqqBLoCT9CoM3h9w_8KoEQQEXW4Y3NCBMHhyHpigRioExIuDxZ_Z0JeIYjS380MxOJ0H-kCIOaj6PnG8PZNK6XpAgGpln-YcNRnH0oC4sZ4qzt_dF9GtX0eIOPpvFgo-a7F2cRYK2vocQsBror6W54iOUHjBI0xBiQtuw-1fgLZ2ZAB_QcVVH7iTwmj38VnR-jwnKpHJfpDeQlp4yDxYgmYUDkAeYsB7YqwrVm019NaRdoFlejQX4fwlaLtEWqoh93I6E_Ol-QViMa6kpNo8z7H1AlEhJFVe35HSHzW5Ys4FTyZsu2lQXukf2D6uvebFWClj6X07AHo2YfwwpUBOFlw1dU1tOrGp3krburyyzXIQAcpEmgMBv5nDsfhC4wgvQL1SQvtPEYw_3VnAAOKr7795vG3o2TnwDFB7SOpctKIBc71qPdTkgUICBN4jp-0rgGgBqEBgAfY2pSuAZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLcnFOcXRTdmxJcHOoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjYhYn56sOYA2ABmgkdaHR0cHM6Ly9kZXNpZ253aXRobWlnaHR5LmNvbS-xCYrvgYbiSZjIyAkXyAmPAcgJwgGYCwG6CzoIAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBroDBXZpZGxz0AsS0gwCEAGaDQESqg0CVVPIDQHSDdICaHR0cHM6Ly9kZXNpZ253aXRobWlnaHR5LmNvbS8_dXRtX3Rlcm09JnV0bV9jYW1wYWlnbj1EZW1hbmQrR2VuKy0rWW91VHViZSwrRGlzY292ZXIsK0dtYWlsKyhSKSstK1RQQSs4NSZ1dG1fc291cmNlPWFkd29yZHMmdXRtX21lZGl1bT1wcGMmaHNhX2FjYz00ODMxNTQxODcyJmhzYV9jYW09MjI1MzAzNzQzNTAmaHNhX2dycD0xNzYxMDczMjM1NDEmaHNhX2FkPTc1MTAwNzEyODcyNyZoc2Ffc3JjPXl0aWYmaHNhX3RndD1hdWQtMjMxMDkzMTMxMTA3MyZoc2Ffa3c9JmhzYV9tdD0maHNhX25ldD1hZHdvcmRzJmhzYV92ZXI9MyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI1MzAzNzQzNTC4E____________wGIFAKwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXRoA42680GeW6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMItJWJ-erDmAMVl-rnAx14rCPqEAEYAyAAEgLbFPD_BwE&num=3&cid=CAASqwHkaIdbNUOR0E_h6o-9zyD0NX4ryI_314GtxzD4IajRcnO7jugVvPHn01OyNH64JbtebqTTHC87vLwSXJ3sbnfQw24REDWoXNarsvklxajrPAzxPcleUFCaNVYJWvYCpb0ru2HOo_8I-sbjF1KmFUp0CulJwk8jY8W6XV0D_HVdhlVZ6llLDFPzhG1w5C1yziPYapT1aCSHbpxjG8LDBfUVJpaJtrv31q9qJCY&ad_cpn=%5BCPN%5D&sig=AOD64_0flUNrYYyyNUBT3q_ocKLPTjO-cg&ctype=110&video_id=rqNqtSvlIps&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Maestro",
+        "thumbnail": "https://yt3.ggpht.com/proxy/iVRYdTbDQ_chVMo6M7Kw1MnVxKt6uZdHiInnbzvEsRRpvt78xyzB5xAF2FNhR-modmAFuf8_SyGu9iF2RYVumcsWTy2i8s4CT0Mb6iMoV0wMeZyOUZU0s6roBacBdCFQcoEOL_VIVHT2=w48-h48-nd"
+      },
+      "description": "Modify and Upgrade 360. Additional blocks and features unlocked.",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/9655202070466436554"
+      }
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 17,
+      "title": "Investing for Beginners",
+      "link": "https://www.youtube.com/playlist?list=PL2fxME0rbf-2Yu9VJ6wMBX6_BLP9TnoyG",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn"
+      },
+      "videos": [
+        {
+          "title": "How am I investing Rs. 50 lakhs? Strategy Explained!",
+          "length": "19:16",
+          "link": "https://www.youtube.com/watch?v=0Ef0Iy9Vf_A&list=PL2fxME0rbf-2Yu9VJ6wMBX6_BLP9TnoyG"
+        },
+        {
+          "title": "Design a diversified portfolio by using STOCKS, DEBTS, Cryptos (#Bitcoins!)",
+          "length": "15:10",
+          "link": "https://www.youtube.com/watch?v=1ktVglH2xk4&list=PL2fxME0rbf-2Yu9VJ6wMBX6_BLP9TnoyG"
+        }
+      ],
+      "video_count": 80,
+      "thumbnail": "https://i.ytimg.com/vi/0Ef0Iy9Vf_A/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDNw1Slo3al_Op3QPiX19fxRoLprQ"
+    },
+    {
+      "position_on_page": 24,
+      "title": "US Stock Investing",
+      "link": "https://www.youtube.com/playlist?list=PL2fxME0rbf-1-eHJlQ4Ib93GtsyRrTYd7",
+      "channel": {
+        "name": "Akshat Shrivastava",
+        "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+        "link": "https://www.youtube.com/@AkshatZayn"
+      },
+      "videos": [
+        {
+          "title": "Investing in FUTURE tech monopolies!  # No-FAANG stocks",
+          "length": "19:30",
+          "link": "https://www.youtube.com/watch?v=qgFaOB-pNMU&list=PL2fxME0rbf-1-eHJlQ4Ib93GtsyRrTYd7"
+        },
+        {
+          "title": "Investing in Future Tech monopolies | How to invest in the US stocks |#fundamentalanalysis",
+          "length": "20:13",
+          "link": "https://www.youtube.com/watch?v=wBH3iRQgQp0&list=PL2fxME0rbf-1-eHJlQ4Ib93GtsyRrTYd7"
+        }
+      ],
+      "video_count": 73,
+      "thumbnail": "https://i.ytimg.com/vi/qgFaOB-pNMU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAdQaFCmwEQ11Og4dqaqght01sT0Q"
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Akshat+Prasad+Portfolio",
+    "next": "https://www.youtube.com/results?search_query=Akshat%20Prasad%20Portfolio&sp=SBSCAQt0czNSWHFla25KNIIBGFVDcVc4anhoNHRIMVoxc1dQYmtHV0w0Z4IBC1R5V2tYUWh4bzY0ggELbkQyNnB2SHZibzSCAQtHQjlyZzBLZ3ZwY4IBC3JFQzE1dFdvX29VggELU3NUWUxzNjBWWWuCAQtnN0dWbkd4NUVLRYIBC3Byd0VnMnN3V0dvggELX0xnZ2hYVDRzcHOCARhVQ2JocTJTdFBBcTJrWWhtTkFtSWVDR1GCASJQTDJmeE1FMHJiZi0yWXU5Vko2d01CWDZfQkxQOVRub3lHggELbENHVzFGWDdLVEWCAQtMWHFpOXVxdzVyMIIBC18tUVNyZXZ4enVVggELS2JucC01UGxZMziCAQtISllvWmwyWE1TOIIBC2l1X1F1REZtQXcwggEiUEwyZnhNRTByYmYtMS1lSEpsUTRJYjkzR3RzeVJyVFlkN4IBC3NCVUxPd2lLeXI4sgEGCgQIGhAC6gEECAIQDg%253D%253D",
+    "next_page_token": "SBSCAQt0czNSWHFla25KNIIBGFVDcVc4anhoNHRIMVoxc1dQYmtHV0w0Z4IBC1R5V2tYUWh4bzY0ggELbkQyNnB2SHZibzSCAQtHQjlyZzBLZ3ZwY4IBC3JFQzE1dFdvX29VggELU3NUWUxzNjBWWWuCAQtnN0dWbkd4NUVLRYIBC3Byd0VnMnN3V0dvggELX0xnZ2hYVDRzcHOCARhVQ2JocTJTdFBBcTJrWWhtTkFtSWVDR1GCASJQTDJmeE1FMHJiZi0yWXU5Vko2d01CWDZfQkxQOVRub3lHggELbENHVzFGWDdLVEWCAQtMWHFpOXVxdzVyMIIBC18tUVNyZXZ4enVVggELS2JucC01UGxZMziCAQtISllvWmwyWE1TOIIBC2l1X1F1REZtQXcwggEiUEwyZnhNRTByYmYtMS1lSEpsUTRJYjkzR3RzeVJyVFlkN4IBC3NCVUxPd2lLeXI4sgEGCgQIGhAC6gEECAIQDg%3D%3D"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&search_query=Akshat+Prasad+Portfolio",
+    "next": "https://serpapi.com/search.json?engine=youtube&search_query=Akshat+Prasad+Portfolio&sp=SBSCAQt0czNSWHFla25KNIIBGFVDcVc4anhoNHRIMVoxc1dQYmtHV0w0Z4IBC1R5V2tYUWh4bzY0ggELbkQyNnB2SHZibzSCAQtHQjlyZzBLZ3ZwY4IBC3JFQzE1dFdvX29VggELU3NUWUxzNjBWWWuCAQtnN0dWbkd4NUVLRYIBC3Byd0VnMnN3V0dvggELX0xnZ2hYVDRzcHOCARhVQ2JocTJTdFBBcTJrWWhtTkFtSWVDR1GCASJQTDJmeE1FMHJiZi0yWXU5Vko2d01CWDZfQkxQOVRub3lHggELbENHVzFGWDdLVEWCAQtMWHFpOXVxdzVyMIIBC18tUVNyZXZ4enVVggELS2JucC01UGxZMziCAQtISllvWmwyWE1TOIIBC2l1X1F1REZtQXcwggEiUEwyZnhNRTByYmYtMS1lSEpsUTRJYjkzR3RzeVJyVFlkN4IBC3NCVUxPd2lLeXI4sgEGCgQIGhAC6gEECAIQDg%253D%253D",
+    "next_page_token": "SBSCAQt0czNSWHFla25KNIIBGFVDcVc4anhoNHRIMVoxc1dQYmtHV0w0Z4IBC1R5V2tYUWh4bzY0ggELbkQyNnB2SHZibzSCAQtHQjlyZzBLZ3ZwY4IBC3JFQzE1dFdvX29VggELU3NUWUxzNjBWWWuCAQtnN0dWbkd4NUVLRYIBC3Byd0VnMnN3V0dvggELX0xnZ2hYVDRzcHOCARhVQ2JocTJTdFBBcTJrWWhtTkFtSWVDR1GCASJQTDJmeE1FMHJiZi0yWXU5Vko2d01CWDZfQkxQOVRub3lHggELbENHVzFGWDdLVEWCAQtMWHFpOXVxdzVyMIIBC18tUVNyZXZ4enVVggELS2JucC01UGxZMziCAQtISllvWmwyWE1TOIIBC2l1X1F1REZtQXcwggEiUEwyZnhNRTByYmYtMS1lSEpsUTRJYjkzR3RzeVJyVFlkN4IBC3NCVUxPd2lLeXI4sgEGCgQIGhAC6gEECAIQDg%3D%3D"
+  }
+}

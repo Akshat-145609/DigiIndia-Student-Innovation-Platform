@@ -1,0 +1,1211 @@
+{
+  "search_metadata": {
+    "id": "6b17fd07691fe02d3c185a81",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/A3Y0cBatQh84STiiv5tHWS8vmeveFOhlxoCVmclBhW4/6b17fd07691fe02d3c185a81.json",
+    "markdown_endpoint": "https://serpapi.com/searches/A3Y0cBatQh84STiiv5tHWS8vmeveFOhlxoCVmclBhW4/6b17fd07691fe02d3c185a81.md",
+    "created_at": "2026-12-08 12:50:15 UTC",
+    "processed_at": "2026-12-08 12:50:15 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Software+Engineering+Full+Course",
+    "raw_html_file": "https://serpapi.com/searches/A3Y0cBatQh84STiiv5tHWS8vmeveFOhlxoCVmclBhW4/6b17fd07691fe02d3c185a81.html",
+    "total_time_taken": 2.38
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Software Engineering Full Course"
+  },
+  "search_information": {
+    "total_results": 9453315,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CmGd1CP0Xa9S_Ho6N0vAP0OrBkATQyae6iwGQmufQ2xawkB8QASAAYMmGgIDspMQRggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgStAk_QqsHQT13po7x0JONQB8ITmVBeFiHL9dq97qkb2Lj9dkGU4Cg4GwCSp10SzgylrPC1wgFFb6AnB9o0Md1Rkwx3HJpOdjd2Gl77L9pS0X0KoXy_ULrCiffXPXP9sW2SwOUiPCrw_Z2gu8XWLlUm7Q4szCAHYNepNNjI2XVHGToiaA6wOAk4aCMMRmAc3vhT7U6qeIFf9pvZSsYagUc4g6p1tKLoo8LsZCByUBIFcz4rYZCpT9Y5AnnbotIEAGZjcO4whFxnPFRYJm7R5zAfQGVH0OoDi9z7P13xCEEs_1ulYGiuTyvwGyx0lTPwtqtFZAhLLMIq4y20GMU_Vn-nPHOiJ9Z1jBOGE20soJRo6gQn2l5EZWADkXE-hsMXepIDnB-rVYC3aR4nbAh6ddSIBajs_7RbkgUHCBN4lo_rKaAGboAH5vrxKZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiwt-vF7MOYA2ABmglgaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215sQnOZelwtgG9S8gJAMgJigKYCwG6CzoIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDBXZpYXRs0AsS0gwCEAGaDQESqg0CVVPIDQHSDbsCaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215P3V0bV9jYW1wYWlnbj1HLURlbWFuZF9HZW4tQU1FUi1OQS1TZWFyY2gtRU4tUmV0YXJnZXRpbmctU0xHX01RTC1YJnV0bV9jb250ZW50PVF1aWNrLVF1ZXN0aW9uLVZpZXdlcnMmdXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1jcGMmZGV2aWNlPWMmdXRtX3Rlcm09JnV0bV9pZD03MDFWdjAwMDAwaDlaWXNJQU0mZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NTM4NzczMDMyuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF9uUmeUFwPkMuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI1OPrxezDmAMVjoYUCB1QdRBCEAEYASAAEgK66vD_BwE&num=1&cid=CAASqwHkaGi6vkpbDyJVlYfWCyCIwGWGS3jtMyknRlrwYjgaCQoynRG77iAWSVJY0GFYZaDi2gJcKSFmN6T7L5Afj5bwUPgulBiI0MP7mb-wC6Z4x6GLAoi1gV90fDY5jY1eHqnC0dpJkPozmdHbd4MUhYnKT6vQ6ULBokti6XagcyXRIIdUKLWkLiyNNVwFF6e5tbqfeHPto5_Mt3DkVbIyrBsDhsiPEb8DSenViIk&sig=AOD64_0PlvSzT55VmOd7ekaPITUJuoydmQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh6.googleusercontent.com/proxy/4wi08GcjRgpUUPMU-zls0Ye4GXQ_NnEGqPKXHhYBw_VFQV7S5m1ENoDPYPR_wRzBTBobWUeop6OjibYxKTcgbrKdn1OtOgedYJfLdX13GInBppA0eAKYJD7mGQ9KMw5WmAQ"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh6.googleusercontent.com/proxy/4wi08GcjRgpUUPMU-zls0Ye4GXQ_NnEGqPKXHhYBw_VFQV7S5m1ENoDPYPR_wRzBTBobWUeop6OjibYxKTcgbrKdn1OtOgedYJfLdX13GInBppA0eAKYJD7mGQ9KMw5WmAQ"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Power Your Whole Business",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C763xCP0Xa9S_Ho6N0vAP0OrBkATCo73WigGE6ci4kxawkB8QAiAAYMmGgIDspMQRggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAbDz1O4DqAMEyAMKqgSuAk_QMwCJb117o5R09pt2LdEhjlJENC_p0MmTtZRJ_pLuRFaW-go2OSiUnmwA9xmkveixnTQXSYo0Nc02K_1rlnVhTrxgYRR0BnP8INFLnlZEoG-oVIDCs_THKXXs6WDN5v8SDSTft5T_ptTEIkAq0VpYhH8accWlIdTd2XF9WUsidg62Ow05bD0KWH4cwHpiUDjSeNhRt5fCStAKzUF5jR8ZK9Tao5viJSxpUAQVPzhqb9C2BdcpHXjE6dJeEnFhatIprkhgIBtydFvK9iUaRDxnlcgEgtDwKFHtBgQNoXG8J0fqeTb2DN8TFKnz5DtIZAhGLMIasWHGG8U_emHtBXOiyejW8hOGE20soZR1qwQe314gVHAllnGzreEXdobmv2_Y35GVaRAxnj0EHGO2iAXTyPXJWZIFBwgTeLqRoRCgBqQBgAe4jKsRkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWLC368Xsw5gDYAGaCS9odHRwczovL3d3dy5hY3VtYXRpY2EuY29tL2Nsb3VkLWVycC1kZW1vLXZpZGVvL7EJxPfvRC_1kgTICQCYCwG6CzoIAxAFGBYgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBroDBXZpYXRs0AsSogw9YhoKGGNvbS5hY3VtYXRpY2EuaW9zLmNsaWVudGoaChhjb20uYWN1bWF0aWNhLmFuZHJvaWRhcHB4AIgBANIMAhABmg0BEqoNAlVTyA0B0g2bA2h0dHBzOi8vd3d3LmFjdW1hdGljYS5jb20vY2xvdWQtZXJwLWRlbW8tdmlkZW8vP2NhbXBhaWduaWQ9MjQwNDU3Njk4ODcmYWRncm91cGlkPSZhZGlkPSZ1dG1fZGV2aWNlPWMmdXRtX3Rlcm09JnV0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1nb29nbGUtdXMtcG1heC11c19zZ19iZHJvcGVucHJvcF9wbWF4X2dlbmVyYWxfb3BwdHlfc2lnbmFsXzA3MjAyNiZ1dG1fY29udGVudD0mdXRtX2lkPTI0MDQ1NzY5ODg3JmhzYV9hY2M9NzM4MTMzNjIyNSZoc2FfY2FtPTI0MDQ1NzY5ODg3JmhzYV9ncnA9JmhzYV9hZD0maHNhX3NyYz14JmhzYV90Z3Q9JmhzYV9rdz0maHNhX210PSZoc2FfbmV0PWFkd29yZHMmaHNhX3Zlcj0zJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDA0NTc3MzkwN7AO25aUihm4E____________wGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXOrXJ_rCve1K6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI1OPrxezDmAMVjoYUCB1QdRBCEAEYAiAAEgJzDPD_BwE&num=2&cid=CAASqwHkaGi6vkpbDyJVlYfWCyCIwGWGS3jtMyknRlrwYjgaCQoynRG77iAWSVJY0GFYZaDi2gJcKSFmN6T7L5Afj5bwUPgulBiI0MP7mb-wC6Z4x6GLAoi1gV90fDY5jY1eHqnC0dpJkPozmdHbd4MUhYnKT6vQ6ULBokti6XagcyXRIIdUKLWkLiyNNVwFF6e5tbqfeHPto5_Mt3DkVbIyrBsDhsiPEb8DSenViIk&sig=AOD64_1epEV7BwQrLPYbBe1nxjIuPKIGnw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Acumatica",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/tamjj7M1DZBtUCvg9Wn42SD9bHHX5InT1rduYyBWryIGA9aF8w9hO_cR-WLcVC47RyND69zcQztBbvKaYcXi0iidpsD14DfeAWFByrix2ziD5hZ4JrXhBIA5wHQCSIfQfw"
+      },
+      "description": "Scale without limits. Get the ERP built for growth with unlimited users at no added cost.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/tamjj7M1DZBtUCvg9Wn42SD9bHHX5InT1rduYyBWryIGA9aF8w9hO_cR-WLcVC47RyND69zcQztBbvKaYcXi0iidpsD14DfeAWFByrix2ziD5hZ4JrXhBIA5wHQCSIfQfw"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Lead AI-Led Transformation",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CqOZfCP0Xa9S_Ho6N0vAP0OrBkASyspuMiwG-j_jNjROwkB8QAyAAYMmGgIDspMQRggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAc3tif0CqAMEyAMKqgSvAk_QqsHQT13po7x0JONQB8ITmVBeFiHL9dq97qkb2Lj9dkGU4Cg4GwCSp10SzgylrPC1wgFFb6AnB9o0Md1Rkwx3HJpOdjd2Gl77L9pS0X0KoXy_ULrCiffXPXP9sW2SwOUiPCrw_Z2gu8XWLlUm7Q4szCAHYNepNNjI2XVHGToiaA6wOAk4aCMMRmAc3vhT7U6qeIFf9pvZSsYagUc4g6p1tKLoo8LsZCByUBIFcz4rYZCpT9Y5AnnbotIEAGZjcO4whFxnPFRYJm7R5zAfQGVH0OoDi9z7P13xCEEs_1ulYGiuTyvwGyx0lTPw7ZRFZAhGLMIM_3ToA8U_Fmyrub9nWHI0kopWGfW8iL-C7HgkXX65Kn01RGofGsk1doryPhHVz0OESxA_iNJDYFk08YgFhNHUo1GSBQgIE3jWnOesAaAGboAH1qrHrAGQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB_nTsQKoB8nasQKoB6ngsQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbEC0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYsLfrxezDmANgAZoJYWh0dHBzOi8vb25saW5lLnByb2Zlc3Npb25hbHByb2dyYW1zbWl0LmNvbS9ibGVuZGVkLXByb2Zlc3Npb25hbC1jZXJ0aWZpY2F0ZS1jaGllZi1kaWdpdGFsLW9mZmljZXKxCT5VQ6Ed8ZwKyAkAyAmKApgLAboLOggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIGugMFdmlhdGzQCxLSDAIQAZoNARKqDQJVU8gNAdINoAJodHRwczovL29ubGluZS5wcm9mZXNzaW9uYWxwcm9ncmFtc21pdC5jb20vYmxlbmRlZC1wcm9mZXNzaW9uYWwtY2VydGlmaWNhdGUtY2hpZWYtZGlnaXRhbC1vZmZpY2VyP3V0bV9zb3VyY2U9R29vZ2xlJnV0bV9tZWRpdW09YyZ1dG1fdGVybT0mdXRtX2xvY2F0aW9uPTkwMDg2NjQmdXRtX25ldHdvcms9eXRpZiZ1dG1fY2FtcGFpZ249Qi0zNjVEX1VTX0dHX1JNX01QRS1DRE8uU0VQT19EaXNjJnV0bV9jb250ZW50PURpc2NvdmVyeV9STSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjE4MTgwNTg4ODS4E____________wGIFAKwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakX4rl2PWw3VUq6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI1OPrxezDmAMVjoYUCB1QdRBCEAEYAyAAEgLG5vD_BwE&num=3&cid=CAASqwHkaGi6vkpbDyJVlYfWCyCIwGWGS3jtMyknRlrwYjgaCQoynRG77iAWSVJY0GFYZaDi2gJcKSFmN6T7L5Afj5bwUPgulBiI0MP7mb-wC6Z4x6GLAoi1gV90fDY5jY1eHqnC0dpJkPozmdHbd4MUhYnKT6vQ6ULBokti6XagcyXRIIdUKLWkLiyNNVwFF6e5tbqfeHPto5_Mt3DkVbIyrBsDhsiPEb8DSenViIk&sig=AOD64_0Y4gVFs04b62T-LvMfXMYmHackyw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "MIT Professional Programs",
+        "thumbnail": "https://lh5.googleusercontent.com/proxy/rGbWSBzC4fpqgwjiwZ5suO3q8pU8CCqHyn3ghpGWUC35lhQqm2fTz935oNDa4sIDmvt9WvwFFTamMcyLP-F9xSmOdwCK-kjRG-G3WwGQACrc49wzF570RKKyU8H6-DGQCCg"
+      },
+      "description": "Spark Technological Innovation with MIT Professional Education's Immersive Program.",
+      "thumbnail": {
+        "static": "https://lh5.googleusercontent.com/proxy/rGbWSBzC4fpqgwjiwZ5suO3q8pU8CCqHyn3ghpGWUC35lhQqm2fTz935oNDa4sIDmvt9WvwFFTamMcyLP-F9xSmOdwCK-kjRG-G3WwGQACrc49wzF570RKKyU8H6-DGQCCg"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Black Friday Software Sale",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cy7KXCP0Xa9S_Ho6N0vAP0OrBkAS73d6rigGo9-iwohawkB8QBCAAYMmGgIDspMQRggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAbyLs-UDqAMEyAMKqgStAk_QqsHQT13po7x0JONQB8ITmVBeFiHL9dq97qkb2Lj9dkGU4Cg4GwCSp10SzgylrPC1wgFFb6AnB9o0Md1Rkwx3HJpOdjd2Gl77L9pS0X0KoXy_ULrCiffXPXP9sW2SwOUiPCrw_Z2gu8XWLlUm7Q4szCAHYNepNNjI2XVHGToiaA6wOAk4aCMMRmAc3vhT7U6qeIFf9pvZSsYagUc4g6p1tKLoo8LsZCByUBIFcz4rYZCpT9Y5AnnbotIEAGZjcO4whFxnPFRYJm7R5zAfQGVH0OoDi9z7P13xCEEs_1ulYGiuTyvwGyx0lTPwm89HZAhLLMIC5EqwOcU_PDLBDnOiqitHjBOGE20soJRKglwz814cNhlGlnFihsMXepI2jEGzUoC3aR4nIyMFPP2IBZ-DkaNWkgUHCBN4_MKNG6AGboAHrPTMGpAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiwt-vF7MOYA2ABmglPaHR0cHM6Ly93d3cubXljaG9pY2Vzb2Z0d2FyZS5jb20vY29sbGVjdGlvbnMvbWljcm9zb2Z0LW9mZmljZS1vZmZpY2UtYXBwcy12aXNpb7EJeP6OEujqkYDICQDICYoCmAsBugs6CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWF0bNALEtIMAhABmg0BEqoNAlVTyA0B0g21A2h0dHBzOi8vd3d3Lm15Y2hvaWNlc29mdHdhcmUuY29tL2NvbGxlY3Rpb25zL21pY3Jvc29mdC1vZmZpY2Utb2ZmaWNlLWFwcHMtdmlzaW8_dXRtX3Rlcm09JnV0bV9jYW1wYWlnbj1EZW1hbmQrR2VuJnV0bV9zb3VyY2U9YWR3b3JkcyZ1dG1fbWVkaXVtPXBwYyZoc2FfYWNjPTEzMjA4OTk4MjAmaHNhX2NhbT0yMzE1OTEyODQ3OSZoc2FfZ3JwPTE4OTAzMjQ4NzQ4NCZoc2FfYWQ9ODMxNTI0NzEwMDEwJmhzYV9zcmM9eXRpZiZoc2FfdGd0PWF1ZC0yNTAzMjQ4MjU1NzI2JmhzYV9rdz0maHNhX210PSZoc2FfbmV0PWFkd29yZHMmaHNhX3Zlcj0zJnR3X3NvdXJjZT1nb29nbGUmdHdfYWRpZD04MzE1MjQ3MTAwMTAmdHdfY2FtcGFpZ249MjMxNTkxMjg0NzkmdHdfa3dkaWQ9YXVkLTI1MDMyNDgyNTU3MjYmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzMTU5MTI4NDc5uBP___________8BsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpFy_dqR3s-sELuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI1OPrxezDmAMVjoYUCB1QdRBCEAEYBCAAEgJBd_D_BwE&num=4&cid=CAASqwHkaGi6vkpbDyJVlYfWCyCIwGWGS3jtMyknRlrwYjgaCQoynRG77iAWSVJY0GFYZaDi2gJcKSFmN6T7L5Afj5bwUPgulBiI0MP7mb-wC6Z4x6GLAoi1gV90fDY5jY1eHqnC0dpJkPozmdHbd4MUhYnKT6vQ6ULBokti6XagcyXRIIdUKLWkLiyNNVwFF6e5tbqfeHPto5_Mt3DkVbIyrBsDhsiPEb8DSenViIk&sig=AOD64_2MQMPkjWtzfsettba-AfnC4tshBg&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "My Choice Software",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/fVAnoqQtvQvzHwLtAYwraETLPFsGj4owzXWLt65Iny_AHFg3ezzDqjxuKpnLD_CcqoyU7lbe0m32KIz2GlMt8zew0LTcLn_BIA7UP5klHgOwdRvcMDR-pK1K3RfEI3jKLLg"
+      },
+      "description": "Save 15% on Windows, Office, Server, SQL, Project, Visio & More This Black Friday",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/fVAnoqQtvQvzHwLtAYwraETLPFsGj4owzXWLt65Iny_AHFg3ezzDqjxuKpnLD_CcqoyU7lbe0m32KIz2GlMt8zew0LTcLn_BIA7UP5klHgOwdRvcMDR-pK1K3RfEI3jKLLg"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Your Marketing. One Report.",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CDic4CP0Xa9S_Ho6N0vAP0OrBkAS2lJCEiwHMuqf9iRawkB8QBSAAYMmGgIDspMQRggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZjBvuUDqAMEyAMKqgStAk_QqsHQT13po7x0JONQB8ITmVBeFiHL9dq97qkb2Lj9dkGU4Cg4GwCSp10SzgylrPC1wgFFb6AnB9o0Md1Rkwx3HJpOdjd2Gl77L9pS0X0KoXy_ULrCiffXPXP9sW2SwOUiPCrw_Z2gu8XWLlUm7Q4szCAHYNepNNjI2XVHGToiaA6wOAk4aCMMRmAc3vhT7U6qeIFf9pvZSsYagUc4g6p1tKLoo8LsZCByUBIFcz4rYZCpT9Y5AnnbotIEAGZjcO4whFxnPFRYJm7R5zAfQGVH0OoDi9z7P13xCEEs_1ulYGiuTyvwGyx0lTPw9eNGZAhLLMIvmnOtOcU_SCyADHOizZqpjBOGE20soJQ9rFJx815hBXxxlnE-hsMXepIm_APZUoC3aR4nOU4sI_2IBZePj_pTkgUHCBN4iNzMGaAGboAH0L7BGpAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiwt-vF7MOYA2ABmgk4aHR0cHM6Ly9nby5pZ25pdGV2aXNpYmlsaXR5LmNvbS9kaWdpdGFsLW1hcmtldGluZy1hdWRpdC-xCattnQsBHy1IyAkAyAmKApgLAboLOggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMFdmlhdGzQCxLSDAIQAZoNARKqDQJVU8gNAdINvAFodHRwczovL2dvLmlnbml0ZXZpc2liaWxpdHkuY29tL2RpZ2l0YWwtbWFya2V0aW5nLWF1ZGl0Lz91dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZ1dG1fY2FtcGFpZ249SVYtREctUmVtYXJrZXRpbmcmdXRtX3Rlcm09Jm5ldD15dGlmJmRldmljZT1jJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMjUzNjI0MzA5NbgT____________AYgUAbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRdhWvcXPodR17oXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI1OPrxezDmAMVjoYUCB1QdRBCEAEYBSAAEgKZrvD_BwE&num=5&cid=CAASqwHkaGi6vkpbDyJVlYfWCyCIwGWGS3jtMyknRlrwYjgaCQoynRG77iAWSVJY0GFYZaDi2gJcKSFmN6T7L5Afj5bwUPgulBiI0MP7mb-wC6Z4x6GLAoi1gV90fDY5jY1eHqnC0dpJkPozmdHbd4MUhYnKT6vQ6ULBokti6XagcyXRIIdUKLWkLiyNNVwFF6e5tbqfeHPto5_Mt3DkVbIyrBsDhsiPEb8DSenViIk&sig=AOD64_1_op_dg3Sl9YHflgEhoRxvHlQ-tA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Ignite Visibility",
+        "thumbnail": "https://lh5.googleusercontent.com/proxy/cfrBYqzFsE3lRm3DXQAMl8uyvdolpiU7A2bHHgFxRk82BwMJ9uA3riRyAeus2ndGfn7PNQ_S2gwZ0qf2I3w1MX7s1STaWhW0LoVe74vBB7i6eJGoGJXigH6k2_sG1oERnSA"
+      },
+      "description": "Understand what's working across your channels and where opportunities are being missed.",
+      "thumbnail": {
+        "static": "https://lh5.googleusercontent.com/proxy/cfrBYqzFsE3lRm3DXQAMl8uyvdolpiU7A2bHHgFxRk82BwMJ9uA3riRyAeus2ndGfn7PNQ_S2gwZ0qf2I3w1MX7s1STaWhW0LoVe74vBB7i6eJGoGJXigH6k2_sG1oERnSA"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "Software Engineering: Crash Course Computer Science #16",
+      "link": "https://www.youtube.com/watch?v=O753uuutqH8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=O753uuutqH8",
+      "video_id": "O753uuutqH8",
+      "channel": {
+        "name": "CrashCourse",
+        "channel_id": "UCX6b17PVsYBQ0ip5gyeme-Q",
+        "link": "https://www.youtube.com/@crashcourse",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/E454zI2spNFZsN_wgJPTHjMsqs1fFqb_qp4PYanWuyaXQJp98wKEV1kIQYlR57epaweO5P8v=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9y ago",
+      "views": 1211100,
+      "length": "10:35",
+      "description": "Today, we're going to talk about how HUGE programs with millions of lines of code like Microsoft Office are built. Programs like ...",
+      "extensions": [
+        "CC",
+        "Next Generation Science Standards"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/O753uuutqH8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBiiGN1Eukv_YubPzjuXDiruL5oA",
+        "rich": "https://i.ytimg.com/an_webp/O753uuutqH8/mqdefault_6s.webp?du=3000&sqp=COTZ39gG&rs=AOn4CLDeOjrqqO8bbi-1bPxxVuFOSZ5rrA"
+      }
+    },
+    {
+      "position_on_page": 5,
+      "title": "If I Wanted to Become a Software Engineer in 2026, This is What I’d Do [FULL BLUEPRINT]",
+      "link": "https://www.youtube.com/watch?v=avdDEZCcluo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=avdDEZCcluo",
+      "video_id": "avdDEZCcluo",
+      "channel": {
+        "name": "Sajjaad Khader",
+        "channel_id": "UC7zZ2-Q_oxbUaoMVL0z51wg",
+        "link": "https://www.youtube.com/@SajjaadKhader",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/cs-8bhqefhiquqoe94NFueqi3z1t4Yrm_sQN09wbKi1fRwWX7GWAi4lfH0QU2bDGomYVsBXp=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 691203,
+      "length": "17:17",
+      "description": "In this video, I reveal the ultimate roadmap to becoming a software engineer in 2025. This is a comprehensive guide that breaks ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/avdDEZCcluo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBNxZzwRRhgMy-w3lueqP1X4N8Mxw",
+        "rich": "https://i.ytimg.com/an_webp/avdDEZCcluo/mqdefault_6s.webp?du=3000&sqp=CMTn39gG&rs=AOn4CLAaPkFSw-80VjHlMVr4cpQ3W2verA"
+      },
+      "chapters": [
+        {
+          "title": "How Much Do We Make?",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_16200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA0ILRWHPYegrsNPGtdPg2n9zzt1A",
+          "time_start": 0
+        },
+        {
+          "title": "Level 1: Learning How to Code",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_32333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCV3L7Ri0apaYKy71JXFH8-PhkrpQ",
+          "time_start": 17
+        },
+        {
+          "title": "Foundational Learning",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_55966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCl_hABYQ_RkIZFioweSZOAU-DVpg",
+          "time_start": 36
+        },
+        {
+          "title": "Languages, Resources, & Simple Projects",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_111866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLANPxh9yhSy2TuL_lFoHj5JB9U4Hw",
+          "time_start": 105
+        },
+        {
+          "title": "Level 2: Building Projects",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_185266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBnmHspolTNCas8KdT4HHyjeW7ZFQ",
+          "time_start": 185
+        },
+        {
+          "title": "Choosing Projects & Complexity",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_195800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOjuhTyHyk6WJLV3B6RuHNC5VbeQ",
+          "time_start": 189
+        },
+        {
+          "title": "Focus on Impact",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_308100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA6BHYreAZ49tS-3lF6a7VTp5fMMA",
+          "time_start": 293
+        },
+        {
+          "title": "Level 3: Resume Building",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_342200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDAsgrzf6tiZfml2TvWVAHfutEfNA",
+          "time_start": 337
+        },
+        {
+          "title": "Header",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_360133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPPL3OxWcFV2xc9j8zugJEA0ZG4Q",
+          "time_start": 360
+        },
+        {
+          "title": "Education",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_396166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtEa0103BZWQuiOH88fRBaDGjH9w",
+          "time_start": 387
+        },
+        {
+          "title": "Experience",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_428766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBa3jsL-mCJfOAGbui2WyFnhoSXNw",
+          "time_start": 428
+        },
+        {
+          "title": "Projects",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_491833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCfi74zAWovnZVmBJ7CPXqeWhABMg",
+          "time_start": 472
+        },
+        {
+          "title": "Activities & Leadership",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_521633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCbxZ043qYnu_6JYIQN1Qq2TWQzcQ",
+          "time_start": 521
+        },
+        {
+          "title": "Skills",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_543633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmzElKaZDi0SV07yD1yh0WWfWNqg",
+          "time_start": 543
+        },
+        {
+          "title": "Level 4: Applications & Referrals",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_588233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDpRHLS0Qt3bm1SvyicXhb60AEuiw",
+          "time_start": 587
+        },
+        {
+          "title": "Job Application Strategies",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_606100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2sfAvrucUDopd0Nh4IVxFt29wdg",
+          "time_start": 591
+        },
+        {
+          "title": "Referral Strategies",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_691100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAfYNlOTrdEmi7Ka77wue7EO3AukQ",
+          "time_start": 683
+        },
+        {
+          "title": "Level 5: Technical Interview Prep",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_785033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBEo_l7kfxu6rANrewndsfyXUzOdQ",
+          "time_start": 783
+        },
+        {
+          "title": "Learning Data Structures & Algorithms",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_791233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCOn5Gq68RiWfP6OsnSkwWJXE55Kw",
+          "time_start": 790
+        },
+        {
+          "title": "Interview Problem-Solving",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_913233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDhCmQmHvCRFveqbg0lRv0iwVaz3Q",
+          "time_start": 886
+        },
+        {
+          "title": "Solving Leetcode Questions When You're Stuck",
+          "thumbnail": "https://i.ytimg.com/vi/avdDEZCcluo/hqdefault_966800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCGcAJ2yj3MgtLpQiEAZZ1SF82bDg",
+          "time_start": 956
+        }
+      ]
+    },
+    {
+      "position_on_page": 6,
+      "title": "So You Want to Be a SOFTWARE ENGINEER | Inside Software Engineering [Ep. 3]",
+      "link": "https://www.youtube.com/watch?v=AlqTPomaSLA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=AlqTPomaSLA",
+      "video_id": "AlqTPomaSLA",
+      "channel": {
+        "name": "Engineering Insiders",
+        "channel_id": "UCBsp9Vhj8RCgo6NRrWkgkhA",
+        "link": "https://www.youtube.com/@EngineeringInsiders",
+        "thumbnail": "https://yt3.ggpht.com/sSPSXOF7M5660LCZbpmA3BagEaK7EEOPilfX2DcaIewf_QFO4c1wmNp3U48Kh2MNPtBJrFhT=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 114392,
+      "length": "12:45",
+      "description": "SoYouWantToBe #softwareengineer #softwareengineering So you want to be a Software Engineer... With professions like data ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/AlqTPomaSLA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMnaJw0hvGpqkv1bHLoEVKbJosJA",
+        "rich": "https://i.ytimg.com/an_webp/AlqTPomaSLA/mqdefault_6s.webp?du=3000&sqp=CIDl39gG&rs=AOn4CLC9efbsx6IHj0KXL_wN2frDbe-_4A"
+      },
+      "chapters": [
+        {
+          "title": "What is Software Engineering?",
+          "thumbnail": "https://i.ytimg.com/vi/AlqTPomaSLA/hqdefault_30000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3F0WKCNaCU9cQWabTDi6dXUnrXQ",
+          "time_start": 0
+        },
+        {
+          "title": "SE Curriculum",
+          "thumbnail": "https://i.ytimg.com/vi/AlqTPomaSLA/hqdefault_121833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBmqqu7CHu5NBwV367xedsteStGfg",
+          "time_start": 99
+        },
+        {
+          "title": "AI and Machine Learning",
+          "thumbnail": "https://i.ytimg.com/vi/AlqTPomaSLA/hqdefault_411800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB0DtnpPpriNJDUdo_IsNPrmTYuxQ",
+          "time_start": 392
+        },
+        {
+          "title": "Cyber Security",
+          "thumbnail": "https://i.ytimg.com/vi/AlqTPomaSLA/hqdefault_435766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_z76KkksGpLmO6GUMgH9YVpClKQ",
+          "time_start": 426
+        },
+        {
+          "title": "App & Website Dev",
+          "thumbnail": "https://i.ytimg.com/vi/AlqTPomaSLA/hqdefault_481266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKTGW2cBpc7rs4N1cJSaGtlTxBfg",
+          "time_start": 474
+        },
+        {
+          "title": "Hardware Related Careers",
+          "thumbnail": "https://i.ytimg.com/vi/AlqTPomaSLA/hqdefault_527233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD7aJUKvUmrNDlumtGcf_nFf760xw",
+          "time_start": 510
+        },
+        {
+          "title": "Pros & Cons of SE",
+          "thumbnail": "https://i.ytimg.com/vi/AlqTPomaSLA/hqdefault_592966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB7ujH62waGw5ZjLtPbzyMRQxUG5g",
+          "time_start": 566
+        }
+      ]
+    },
+    {
+      "position_on_page": 8,
+      "title": "Design Software Systems Like a Senior Engineer – Complete Course",
+      "link": "https://www.youtube.com/watch?v=soTfFFIQQ8U",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=soTfFFIQQ8U",
+      "video_id": "soTfFFIQQ8U",
+      "channel": {
+        "name": "freeCodeCamp.org",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "link": "https://www.youtube.com/@freecodecamp",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1mo ago",
+      "views": 893947,
+      "length": "3:16:48",
+      "description": "Learn software system design and pass interviews. This course provides a practical five-step framework for structuring your ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/soTfFFIQQ8U/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA5T_UK8ESLssDNsYUOLWs2ybigQg",
+        "rich": "https://i.ytimg.com/an_webp/soTfFFIQQ8U/mqdefault_6s.webp?du=3000&sqp=CN_z39gG&rs=AOn4CLDCDqCsqpB5XXOUDKNVqV5QBafp7g"
+      },
+      "chapters": [
+        {
+          "title": "Why System Design Matters",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_1233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJhIunBOJ9OCVBLmZnUHmzMoopjA",
+          "time_start": 0
+        },
+        {
+          "title": "Interview Formats Overview",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_158833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_hMKBFfnU1pfcR8QOz_Th4AMldw",
+          "time_start": 136
+        },
+        {
+          "title": "The 5 Step Framework",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_554300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTisBic6KQlG3X1se6w9I4N9XSgQ",
+          "time_start": 554
+        },
+        {
+          "title": "Tradeoffs and Extensions",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_1106766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCLt41ldffLIzHGMkdzPHoctGCO3A",
+          "time_start": 1104
+        },
+        {
+          "title": "Requirements and Capacity Planning",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_1457866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD9buvX6T2A4twrDZwriawkBlyF4w",
+          "time_start": 1435
+        },
+        {
+          "title": "Architecture and Data Flows",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_1788800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3KDkOmO7EbO5_EWUulm3HHE1wvQ",
+          "time_start": 1764
+        },
+        {
+          "title": "API Design",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_2133200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClu7HgKi25NUuGx3xFcsamyDdCYA",
+          "time_start": 2123
+        },
+        {
+          "title": "Storage and Schema Design",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_2408233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtnRmKbj37kc_VlQjtG_12WylRKw",
+          "time_start": 2404
+        },
+        {
+          "title": "Scaling to Millions",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_2694200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCKABGkyI9bQ2cJt7DmGRkY33nksA",
+          "time_start": 2677
+        },
+        {
+          "title": "Non-Functional Targets",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_3052200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAhhbRRaWPjhzWQfiFJ2g-XTbI6dQ",
+          "time_start": 3052
+        },
+        {
+          "title": "Capacity Math and Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_3531866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBlMPMXyDvEEOxWdVHdGwgh9Ks41g",
+          "time_start": 3502
+        },
+        {
+          "title": "API Design and Idempotency",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_4262033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBF8UxiY7saGj1vLDM1MqwDdvfzhA",
+          "time_start": 4262
+        },
+        {
+          "title": "Data Modeling and Inventory Logic",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_4972000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCVK2oM4U1OVwA0sAX4mIJ605Gnzg",
+          "time_start": 4954
+        },
+        {
+          "title": "Concurrency and Race Conditions",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_5606000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDBCbV8RnYFiduRP_4Tddq1BbwhAQ",
+          "time_start": 5585
+        },
+        {
+          "title": "Sharding, Caching and Scaling",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_5687000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHwXIDmufPcPX55lQnUT_QSTZm3g",
+          "time_start": 5684
+        },
+        {
+          "title": "Search at Scale (Elasticsearch)",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_6065900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDvwYr0TJnnLQgBHHxk-TzbyGORAA",
+          "time_start": 6041
+        },
+        {
+          "title": "Replication and Global Routing",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_6322833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBQljIQ4KTOIPFicGW6xDA-jaGVig",
+          "time_start": 6319
+        },
+        {
+          "title": "Scale Estimation",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_6665800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCNdQepwKW9aw0dteqdjKezK43g8Q",
+          "time_start": 6645
+        },
+        {
+          "title": "Architecture and Real Time Communication",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_6998366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBD1T_2oFXTgy-MbT0Q20VjIDsl3A",
+          "time_start": 6998
+        },
+        {
+          "title": "Data Modeling and API Flows",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_7651233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAYMMA1Bb51LKpgw0nmpwtLzFUdzQ",
+          "time_start": 7624
+        },
+        {
+          "title": "Multi Device Sync and Offline Delivery",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_8013200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB32qwF7aXXmoqZa88HNNW3gmskPA",
+          "time_start": 7990
+        },
+        {
+          "title": "Fanout, Media Storage and CDN Delivery",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_8570733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9Q1vMR_QaFUI9VHa01UxGpEswUw",
+          "time_start": 8557
+        },
+        {
+          "title": "Event Driven Architecture and Batch Processing",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_9119266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDya4RkTvW7hW3AhylwqeLZ2lp_2w",
+          "time_start": 9104
+        },
+        {
+          "title": "Encryption and Rate Limiting",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_9584233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAqmvcP7thLqAvDmphK7fculDwKPA",
+          "time_start": 9558
+        },
+        {
+          "title": "Sharding and Cleanup Jobs",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_10196166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJLgRk8VWGTMXTQ7gFAePsA-BIyg",
+          "time_start": 10185
+        },
+        {
+          "title": "Failure Handling and Global Scaling",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_10673033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAiLXOYREZXJpKClD6h8i3fQwTHpA",
+          "time_start": 10673
+        },
+        {
+          "title": "Feature Flags and Rollouts",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_11377000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBw8ecy5tCZGLLUWrkWXhQr_-C5-w",
+          "time_start": 11348
+        },
+        {
+          "title": "How to Actually Get Better",
+          "thumbnail": "https://i.ytimg.com/vi/soTfFFIQQ8U/hqdefault_11475000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAZ-zljFjIsAZ3z9VPtC8hsGXmgwA",
+          "time_start": 11474
+        }
+      ]
+    },
+    {
+      "position_on_page": 9,
+      "title": "Learning Software Engineering During the Era of AI | Raymond Fu | TEDxCSTU",
+      "link": "https://www.youtube.com/watch?v=w4rG5GY9IlA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=w4rG5GY9IlA",
+      "video_id": "w4rG5GY9IlA",
+      "channel": {
+        "name": "TEDx Talks",
+        "channel_id": "UCsT0YIqwnpJCM-mx7-gSA4Q",
+        "link": "https://www.youtube.com/@TEDx",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 1087322,
+      "length": "12:27",
+      "description": "What happens when the future of your profession is challenged by the very technology it helped create? In this eye-opening ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/w4rG5GY9IlA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAImvkUdRnc1JkBOrfno8Ynapup-w",
+        "rich": "https://i.ytimg.com/an_webp/w4rG5GY9IlA/mqdefault_6s.webp?du=3000&sqp=CIDZ39gG&rs=AOn4CLA5KkED2Y9Kc5MpdaJ23sDAgwB4Cg"
+      }
+    },
+    {
+      "position_on_page": 10,
+      "title": "What Do Software Engineers ACTUALLY Do?",
+      "link": "https://www.youtube.com/watch?v=iIxZrYzJJ7I",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=iIxZrYzJJ7I",
+      "video_id": "iIxZrYzJJ7I",
+      "channel": {
+        "name": "Sajjaad Khader",
+        "channel_id": "UC7zZ2-Q_oxbUaoMVL0z51wg",
+        "link": "https://www.youtube.com/@SajjaadKhader",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/cs-8bhqefhiquqoe94NFueqi3z1t4Yrm_sQN09wbKi1fRwWX7GWAi4lfH0QU2bDGomYVsBXp=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 683501,
+      "length": "9:30",
+      "description": "In this video, I will talk about what software engineers actually do all day. Software engineering is much more than just sitting ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/iIxZrYzJJ7I/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAR7w1_bhK4AF_Oq_oUxCR7I1c9lQ",
+        "rich": "https://i.ytimg.com/an_webp/iIxZrYzJJ7I/mqdefault_6s.webp?du=3000&sqp=CKrN39gG&rs=AOn4CLCHQPny8_5i-EwVUT6zpMI8m50oAg"
+      },
+      "chapters": [
+        {
+          "title": "What Do Software Engineers Actually Do?",
+          "thumbnail": "https://i.ytimg.com/vi/iIxZrYzJJ7I/hqdefault_12900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXLmnTMUx7cLCTUgFV5oC99hvKYA",
+          "time_start": 0
+        },
+        {
+          "title": "Writing Code As A Software Engineer",
+          "thumbnail": "https://i.ytimg.com/vi/iIxZrYzJJ7I/hqdefault_56833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAS_1z8Ba8JN5O1UencHg0I_DifEA",
+          "time_start": 35
+        },
+        {
+          "title": "Testing Code",
+          "thumbnail": "https://i.ytimg.com/vi/iIxZrYzJJ7I/hqdefault_122266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPFWkOsu-251ILiJorJMu3KhfDug",
+          "time_start": 122
+        },
+        {
+          "title": "Maintaining & Innovating",
+          "thumbnail": "https://i.ytimg.com/vi/iIxZrYzJJ7I/hqdefault_215866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxDBuVwjV8azJeRA7HUFpnHXKuqw",
+          "time_start": 187
+        },
+        {
+          "title": "Designing The Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/iIxZrYzJJ7I/hqdefault_298800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCiKAmo5IuSgPK7_FzMX6eG9kiRow",
+          "time_start": 287
+        },
+        {
+          "title": "On Call Support",
+          "thumbnail": "https://i.ytimg.com/vi/iIxZrYzJJ7I/hqdefault_403766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDwFia0YFfm0NOdZ7NMIXXO35aNrA",
+          "time_start": 374
+        },
+        {
+          "title": "The Global Impact of Software Engineering",
+          "thumbnail": "https://i.ytimg.com/vi/iIxZrYzJJ7I/hqdefault_436033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBRakKsS0jF0kVvdxKNhXKKcKazxQ",
+          "time_start": 435
+        },
+        {
+          "title": "Software Engineering Perks",
+          "thumbnail": "https://i.ytimg.com/vi/iIxZrYzJJ7I/hqdefault_503966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTEu_LizcBklQyWKRqE7qWx2K8QQ",
+          "time_start": 475
+        }
+      ]
+    },
+    {
+      "position_on_page": 16,
+      "title": "If You Want To Become A Software Engineer In 2027, Do This",
+      "link": "https://www.youtube.com/watch?v=F703uMEjubY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=F703uMEjubY",
+      "video_id": "F703uMEjubY",
+      "channel": {
+        "name": "Erik Cupsa",
+        "channel_id": "UCgKFOz_KrMbmypWrawtzDQg",
+        "link": "https://www.youtube.com/@SWErikCodes",
+        "thumbnail": "https://yt3.ggpht.com/JXUMAs_77dmgZyfoZ2hNH3wgbQSk5N5cSuFctiBMQJDQR-I0wWVGJQqhb4H1eOOtmEte-57szg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2mo ago",
+      "views": 166578,
+      "length": "12:25",
+      "description": "This is everything you need to do to land a high-paying software engineering job in 2027. The tech job market is incredibly ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/F703uMEjubY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-dxFSsbpp3c2sssqKuJUdp5X0pg",
+        "rich": "https://i.ytimg.com/an_webp/F703uMEjubY/mqdefault_6s.webp?du=3000&sqp=CKzd39gG&rs=AOn4CLCXKCy5RX1iWnm55IjB5nt8VRfcUw"
+      }
+    },
+    {
+      "position_on_page": 18,
+      "title": "How to Become a Software Engineer in 2026 (Full Roadmap)",
+      "link": "https://www.youtube.com/watch?v=0mi3IrUH6P0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=0mi3IrUH6P0",
+      "video_id": "0mi3IrUH6P0",
+      "channel": {
+        "name": "James Blue",
+        "channel_id": "UCAIrvLzg19ny6ymCUjQ0Txg",
+        "link": "https://www.youtube.com/@jamesblueai",
+        "thumbnail": "https://yt3.ggpht.com/z_o_xLDMaUJ8D6nAB1tytIY2fD1pu0gPwm_FhrCnChWf35hLGB68szQF-v9cI4WSGsUdELDyVA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5mo ago",
+      "views": 39767,
+      "length": "9:14",
+      "description": "Access The Complete Web Developer Bootcamp in Zero to Mastery ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/0mi3IrUH6P0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBGK1CnM8AUFu_A2Pn8w7yT2NG41A",
+        "rich": "https://i.ytimg.com/an_webp/0mi3IrUH6P0/mqdefault_6s.webp?du=3000&sqp=CLHi39gG&rs=AOn4CLB82mHAYXuMPWZe4xinelW-i1_kzw"
+      }
+    },
+    {
+      "position_on_page": 26,
+      "title": "How to Master Software Engineering (From Junior to Architect)",
+      "link": "https://www.youtube.com/watch?v=pNtkOZuWetg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=pNtkOZuWetg",
+      "video_id": "pNtkOZuWetg",
+      "channel": {
+        "name": "Beyond Coding",
+        "channel_id": "UCdMz6KKEDW_1Qqas-ya7S6w",
+        "link": "https://www.youtube.com/@BeyondCoding",
+        "thumbnail": "https://yt3.ggpht.com/9JOjIatx5tloU7L5AOoTXJxyyrLpoTIrZTJq_3YJy-A8eAPg5GXkDxEZA5xtOuAM5QHeRZxulg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 237857,
+      "length": "52:50",
+      "description": "Feeling overwhelmed by the constant change in software engineering? After 25 years in the industry, CTO Joris Kuipers shares a ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/pNtkOZuWetg/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDAi0t_6CkxHrptiaczLcUVDeAKRA",
+        "rich": "https://i.ytimg.com/an_webp/pNtkOZuWetg/mqdefault_6s.webp?du=3000&sqp=CKjW39gG&rs=AOn4CLAVQJMXmVO9CEZTpj7ryT1tclwbJQ"
+      },
+      "chapters": [
+        {
+          "title": "The #1 Thing That Gives a 25-Year CTO Energy",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_17933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD19tOJPBertZ1L2pjqJNtpmId6Iw",
+          "time_start": 0
+        },
+        {
+          "title": "How to Maintain Mastery When Tech Constantly Changes",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_161833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5X_0_3oOoEi7zVLyzphjxesMm7Q",
+          "time_start": 159
+        },
+        {
+          "title": "The Chicken-and-Egg Problem of Learning on the Job",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_330266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCgx_66fs-_CYt1KU41piPVWJvwdw",
+          "time_start": 330
+        },
+        {
+          "title": "What Junior Developers Should Master First",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_541166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAY2W_JAOFjkX_MPK5gBFli3Z1BjA",
+          "time_start": 529
+        },
+        {
+          "title": "The Danger of Starting Your Career at a Small Startup",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_720800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD4pXh9z8bpsap0oCBZLF-mqV7-dA",
+          "time_start": 699
+        },
+        {
+          "title": "How to Persuade Senior Engineers to Change Their Ways",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_907733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDcTd0X0JBmm5Fw7MQfUDNPRsgVpw",
+          "time_start": 885
+        },
+        {
+          "title": "Why I Don't Want to Be a Full-Time Coder Anymore",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_1081933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBdk2XdXJBBmXltVsCXWx9VEUM6LA",
+          "time_start": 1053
+        },
+        {
+          "title": "The Right Way to Ask Your Senior for Help",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_1238800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHajr674YKa8ZP0GhfMsCeAODV_w",
+          "time_start": 1214
+        },
+        {
+          "title": "Why We Stopped Doing Story Point Estimations",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_1383033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAe78SFh7zcMwxvyHWNlG7H2T3CBg",
+          "time_start": 1362
+        },
+        {
+          "title": "The Problem with Managers Who Lack Technical Depth",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_1558200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCdOjXqjF9oM0cQP6aG52DQIwLBqQ",
+          "time_start": 1539
+        },
+        {
+          "title": "Why Integration is the Future of Software Engineering",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_1795366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5CjCphWnDWl-G9q2wHXziG1izhQ",
+          "time_start": 1766
+        },
+        {
+          "title": "The Dark Side of Accessible Cloud Infrastructure",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_2014200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqTDTsY6TKOWfsCIjk9jKa4T3A8g",
+          "time_start": 1991
+        },
+        {
+          "title": "Why You MUST See Your Code Running in Production",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_2142733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLALX9-Uu2mi2_Wtty27Z5MFV47Zjg",
+          "time_start": 2134
+        },
+        {
+          "title": "Should Developers Be On-Call for Their Own Code?",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_2255200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1wKomI3LcGUl_QiyN_frhEwjIhQ",
+          "time_start": 2255
+        },
+        {
+          "title": "The Surprising Reason Faster Deployments Are Safer",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_2518066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkSH6jzTjoCkQPvT3AzBkU1IV8AA",
+          "time_start": 2498
+        },
+        {
+          "title": "Why Small, Frequent Changes Reduce Your Risk",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_2761866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByz9-Hd_B3v-a94aogTWXcK0OBxw",
+          "time_start": 2757
+        },
+        {
+          "title": "How Your Environment Makes or Breaks Your Career",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_2964166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBU9wAToodwSaEThLr4dXhRy4VfOw",
+          "time_start": 2949
+        },
+        {
+          "title": "The Good News: Learning Gets Easier Over Time",
+          "thumbnail": "https://i.ytimg.com/vi/pNtkOZuWetg/hqdefault_3149166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDdmTfMNxfNOOF5k-Z2fWq3xxme_Q",
+          "time_start": 3130
+        }
+      ]
+    },
+    {
+      "position_on_page": 27,
+      "title": "If You Want To Become A Software Engineer In 2026, Do This",
+      "link": "https://www.youtube.com/watch?v=CHzha4Fxlg0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=CHzha4Fxlg0",
+      "video_id": "CHzha4Fxlg0",
+      "channel": {
+        "name": "Erik Cupsa",
+        "channel_id": "UCgKFOz_KrMbmypWrawtzDQg",
+        "link": "https://www.youtube.com/@SWErikCodes",
+        "thumbnail": "https://yt3.ggpht.com/JXUMAs_77dmgZyfoZ2hNH3wgbQSk5N5cSuFctiBMQJDQR-I0wWVGJQqhb4H1eOOtmEte-57szg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 265365,
+      "length": "14:56",
+      "description": "This is everything you need to do to land a high-paying software engineering job in 2026. The tech job market is incredibly ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/CHzha4Fxlg0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCocyg8K9_MgbrFiq4-OsvZisD4-w",
+        "rich": "https://i.ytimg.com/an_webp/CHzha4Fxlg0/mqdefault_6s.webp?du=3000&sqp=CPbq39gG&rs=AOn4CLB4tzA8R_iXc8yMPSRQTZ8oT0GG4Q"
+      }
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 3,
+      "title": "Software Engineering Full Course",
+      "link": "https://www.youtube.com/playlist?list=PL_pbwdIyffslgxMVyXhnHiSn_EWTvx1G-",
+      "channel": {
+        "name": "SECourses",
+        "channel_id": "UCKzrgTDEZjOolJAshjgvSKw",
+        "link": "https://www.youtube.com/@SECourses"
+      },
+      "videos": [
+        {
+          "title": "#Software #Engineering - Lecture 1 : Introduction, Software Products, Process Activities & Ethics",
+          "length": "53:19",
+          "link": "https://www.youtube.com/watch?v=8jH07r6135o&list=PL_pbwdIyffslgxMVyXhnHiSn_EWTvx1G-"
+        },
+        {
+          "title": "#Software #Engineering - Lecture 2 : Software Processes, Activities, The Rational Unified Process",
+          "length": "1:03:49",
+          "link": "https://www.youtube.com/watch?v=BBMEOagnBCU&list=PL_pbwdIyffslgxMVyXhnHiSn_EWTvx1G-"
+        }
+      ],
+      "video_count": 15,
+      "thumbnail": "https://i.ytimg.com/vi/8jH07r6135o/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB-CoH77wQN5nkFvHYvOqjdqkO-BQ"
+    },
+    {
+      "position_on_page": 11,
+      "title": "Software Engineering (SE / SEPM)",
+      "link": "https://www.youtube.com/playlist?list=PLQ-nEJNYlEV29CBLzIDxcogm6CEZjVad2",
+      "channel": {
+        "name": "CS & IT Tutorials by Vrushali 👩‍🎓",
+        "channel_id": "UCapyHygDZ_pEJ5pwwZZKV3w",
+        "link": "https://www.youtube.com/@csittutorialsbyvrushali"
+      },
+      "videos": [
+        {
+          "title": "SE 1 : Learn Software Engineering from Scratch | | Software Engineering Full Course",
+          "length": "14:53",
+          "link": "https://www.youtube.com/watch?v=IHx9ImEMuzQ&list=PLQ-nEJNYlEV29CBLzIDxcogm6CEZjVad2"
+        },
+        {
+          "title": "SE 2 : Generic Process Model | Process Framework Activities with Example @csittutorialsbyvrushali",
+          "length": "12:40",
+          "link": "https://www.youtube.com/watch?v=NDZ0r-__rS4&list=PLQ-nEJNYlEV29CBLzIDxcogm6CEZjVad2"
+        }
+      ],
+      "video_count": 54,
+      "thumbnail": "https://i.ytimg.com/vi/IHx9ImEMuzQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAX7ug1JJiqNOJSHlmqWfnYxehNNA"
+    },
+    {
+      "position_on_page": 12,
+      "title": "Software Engineering",
+      "link": "https://www.youtube.com/playlist?list=PLWPirh4EWFpG2b1L3CL-OAPYcM25jLjXH",
+      "channel": {
+        "name": "TutorialsPoint",
+        "channel_id": "UCVLbzhxVTiTLiVKeGV7WEBg",
+        "link": "https://www.youtube.com/@TutorialsPoint_"
+      },
+      "videos": [
+        {
+          "title": "Software Engineering Basics",
+          "length": "1:29",
+          "link": "https://www.youtube.com/watch?v=4b1D1QFEel0&list=PLWPirh4EWFpG2b1L3CL-OAPYcM25jLjXH"
+        },
+        {
+          "title": "Overview of Software Engineering",
+          "length": "5:07",
+          "link": "https://www.youtube.com/watch?v=ITlyBV4ttts&list=PLWPirh4EWFpG2b1L3CL-OAPYcM25jLjXH&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 80,
+      "thumbnail": "https://i.ytimg.com/vi/4b1D1QFEel0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCYgPuwDHk4Urvxq6cD2xvElGRsWQ"
+    },
+    {
+      "position_on_page": 14,
+      "title": "Software Engineering",
+      "link": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2",
+      "channel": {
+        "name": "Gate Smashers",
+        "channel_id": "UCJihyK0A38SZ6SdJirEdIOw",
+        "link": "https://www.youtube.com/@GateSmashers"
+      },
+      "videos": [
+        {
+          "title": "Software Engineering Syllabus Discussion | Imp. for Competitive, College/University & Placements",
+          "length": "14:21",
+          "link": "https://www.youtube.com/watch?v=uJpQlyT_CK4&list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "What is Software Engineering and its Evolution in Hindi with examples",
+          "length": "10:34",
+          "link": "https://www.youtube.com/watch?v=kcvEiMFOcoE&list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2"
+        }
+      ],
+      "video_count": 62,
+      "thumbnail": "https://i.ytimg.com/vi/uJpQlyT_CK4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCLpcmlqJRCc4hTJmDbJs_HiSJc-Q"
+    },
+    {
+      "position_on_page": 15,
+      "title": "Software Development Course 2027 [2027 Updated]",
+      "link": "https://www.youtube.com/playlist?list=PLEiEAq2VkUUJfeP9bgWAEs-NbGJyYXc-v",
+      "channel": {
+        "name": "Simplilearn",
+        "channel_id": "UCsvqVGtbbyHaMoevxPAq9Fg",
+        "link": "https://www.youtube.com/@SimplilearnOfficial"
+      },
+      "videos": [
+        {
+          "title": "Software Development Course Day - 1 | Data Structures & Algorithms | Software Developer |Simplilearn",
+          "length": "11:39:13",
+          "link": "https://www.youtube.com/watch?v=Ubg3PenEdNw&list=PLEiEAq2VkUUJfeP9bgWAEs-NbGJyYXc-v"
+        },
+        {
+          "title": "Software Development Course Day - 2 | Data Structures & Algorithms | Software Developer |Simplilearn",
+          "length": "11:14:38",
+          "link": "https://www.youtube.com/watch?v=hOKCRusCSaA&list=PLEiEAq2VkUUJfeP9bgWAEs-NbGJyYXc-v"
+        }
+      ],
+      "video_count": 31,
+      "thumbnail": "https://i.ytimg.com/vi/Ubg3PenEdNw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBn-Qc0F1rPsYX5Kv1fFtB3HIacPQ"
+    },
+    {
+      "position_on_page": 17,
+      "title": "Software Engineering",
+      "link": "https://www.youtube.com/playlist?list=PLmXKhU9FNesTrw7n8ouPsSLEcduRlENHr",
+      "channel": {
+        "name": "KnowledgeGATE by Sanchit Sir",
+        "channel_id": "UCA6yfpYhy5sWMjRGOT-OAIQ",
+        "link": "https://www.youtube.com/@KNOWLEDGEGATE_kg"
+      },
+      "videos": [
+        {
+          "title": "Complete Software Engineering in one shot | Semester Exam | Hindi",
+          "length": "5:57:54",
+          "link": "https://www.youtube.com/watch?v=NlLM3sVF8wY&list=PLmXKhU9FNesTrw7n8ouPsSLEcduRlENHr"
+        },
+        {
+          "title": "GATE 2026 CSE Batch Launch | #knowledgegate #withsanchitsir",
+          "length": "18:28",
+          "link": "https://www.youtube.com/watch?v=ebDJJKb_zDo&list=PLmXKhU9FNesTrw7n8ouPsSLEcduRlENHr"
+        }
+      ],
+      "video_count": 37,
+      "thumbnail": "https://i.ytimg.com/vi/NlLM3sVF8wY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB1FqUW2m-EsR_z9dgH41CV1halPQ"
+    },
+    {
+      "position_on_page": 21,
+      "title": "Software Engineering — Ian Sommerville",
+      "link": "https://www.youtube.com/playlist?list=PLEDRZEbu43tstZNWYeUEwVeLJBuNFzJUX",
+      "channel": {
+        "name": "BookSpokify",
+        "channel_id": "UCaF9Z831XzQPTQgSG8pSvEw",
+        "link": "https://www.youtube.com/@BookSpokify"
+      },
+      "videos": [
+        {
+          "title": "Introduction to Software Engineering | Chapter 1 — Software Engineering (Ian Sommerville)",
+          "length": "10:22",
+          "link": "https://www.youtube.com/watch?v=GVDsxArvG2A&list=PLEDRZEbu43tstZNWYeUEwVeLJBuNFzJUX"
+        },
+        {
+          "title": "Software Processes | Chapter 2 — Software Engineering (Ian Sommerville)",
+          "length": "11:25",
+          "link": "https://www.youtube.com/watch?v=DWuBvpIEKCs&list=PLEDRZEbu43tstZNWYeUEwVeLJBuNFzJUX"
+        }
+      ],
+      "video_count": 25,
+      "thumbnail": "https://i.ytimg.com/vi/GVDsxArvG2A/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCTyg9Xz2myUPtG1eUHLAmZKQcxWg"
+    },
+    {
+      "position_on_page": 22,
+      "title": "Software Engineering",
+      "link": "https://www.youtube.com/playlist?list=PLqleLpAMfxGB1g0xlYj2H6lyY2Q2ku7p9",
+      "channel": {
+        "name": "Learn Coding",
+        "channel_id": "UCV7cZwHMX_0vk8DSYrS7GCg",
+        "link": "https://www.youtube.com/@LearnCodingOfficial"
+      },
+      "videos": [
+        {
+          "title": "introduction to software engineering in hindi | Learn Coding",
+          "length": "12:14",
+          "link": "https://www.youtube.com/watch?v=b7hmU72GRaE&list=PLqleLpAMfxGB1g0xlYj2H6lyY2Q2ku7p9&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "What is SDLC? full Explanation | software development life cycle model in hindi",
+          "length": "3:00",
+          "link": "https://www.youtube.com/watch?v=tK9O2Pr9zW0&list=PLqleLpAMfxGB1g0xlYj2H6lyY2Q2ku7p9"
+        }
+      ],
+      "video_count": 23,
+      "thumbnail": "https://i.ytimg.com/vi/b7hmU72GRaE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCUYtxGXiXhK3wChUYTSTJ_Y5pnig"
+    },
+    {
+      "position_on_page": 23,
+      "title": "Software Engineering by Prof. Rajib Mall",
+      "link": "https://www.youtube.com/playlist?list=PLbRMhDVUMngf8oZR3DpKMvYhZKga90JVt",
+      "channel": {
+        "name": "NPTEL IIT Kharagpur",
+        "channel_id": "UCgp23vdLNaUitOkCxxVnRrg",
+        "link": "https://www.youtube.com/@IITKharagpurJuly-is9ie"
+      },
+      "videos": [
+        {
+          "title": "Lecture 01: Introduction- I",
+          "length": "28:01",
+          "link": "https://www.youtube.com/watch?v=Ln_LP7c23WM&list=PLbRMhDVUMngf8oZR3DpKMvYhZKga90JVt"
+        },
+        {
+          "title": "Lecture 02: Introduction- II",
+          "length": "28:08",
+          "link": "https://www.youtube.com/watch?v=PM73z4SwvIQ&list=PLbRMhDVUMngf8oZR3DpKMvYhZKga90JVt&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 60,
+      "thumbnail": "https://i.ytimg.com/vi/Ln_LP7c23WM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCyX5jiNJlKQbL9V0G7rXszYSjQ3Q"
+    },
+    {
+      "position_on_page": 25,
+      "title": "Complete Course Software Engineering rgpv",
+      "link": "https://www.youtube.com/playlist?list=PL7kAvTwKooxcfnnYZKTCPV3eBFcTkW6tv",
+      "channel": {
+        "name": "Engineer dude learning ",
+        "channel_id": "UCBdrWLomswF4-sqwg9sY3Uw",
+        "link": "https://www.youtube.com/@Engineerdude-g6m"
+      },
+      "videos": [
+        {
+          "title": "Software Engineering Explained in Hindi | Lecture 0 (4th Sem) Introduction video @Engineerdude-g6m",
+          "length": "5:00",
+          "link": "https://www.youtube.com/watch?v=Xj65DuHXmkI&list=PL7kAvTwKooxcfnnYZKTCPV3eBFcTkW6tv"
+        },
+        {
+          "title": "What is Software Engineering And It's  Characteristics Lecture-1 @Engineerdude-g6m 4th Semester",
+          "length": "7:11",
+          "link": "https://www.youtube.com/watch?v=eskonetAzpw&list=PL7kAvTwKooxcfnnYZKTCPV3eBFcTkW6tv"
+        }
+      ],
+      "video_count": 54,
+      "thumbnail": "https://i.ytimg.com/vi/Xj65DuHXmkI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBvXRbpdt5g6HNHpPrN-eFEGyq_EA"
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 20,
+      "shorts": [
+        {
+          "title": "How to Become a Software Engineer: Skills Required for Software Engineer | Software Engineer Roadmap",
+          "link": "https://www.youtube.com/shorts/qZpp4VejSbE",
+          "thumbnail": "https://i.ytimg.com/vi/qZpp4VejSbE/frame0.jpg",
+          "views_original": "273K views · 1y ago",
+          "views": 273000,
+          "video_id": "qZpp4VejSbE"
+        },
+        {
+          "title": "Become a Successful Software Engineer with me - Software Engineering Fundamentals Course",
+          "link": "https://www.youtube.com/shorts/h2PWCI5Roh0",
+          "thumbnail": "https://i.ytimg.com/vi/h2PWCI5Roh0/frame0.jpg",
+          "views_original": "5.6K views · 1y ago",
+          "views": 5600,
+          "video_id": "h2PWCI5Roh0"
+        },
+        {
+          "title": "Software Engineering Roadmap 2026 🚀 | Complete Roadmap to Become a Software Engineer",
+          "link": "https://www.youtube.com/shorts/p-KlyClVT54",
+          "thumbnail": "https://i.ytimg.com/vi/p-KlyClVT54/frame0.jpg",
+          "views_original": "19K views · 3mo ago",
+          "views": 19000,
+          "video_id": "p-KlyClVT54"
+        },
+        {
+          "title": "How I’d Learn Software Engineering in 2026",
+          "link": "https://www.youtube.com/shorts/uMc1lU_2eWU",
+          "thumbnail": "https://i.ytimg.com/vi/uMc1lU_2eWU/frame0.jpg",
+          "views_original": "346 views · 1mo ago",
+          "views": 346,
+          "video_id": "uMc1lU_2eWU"
+        },
+        {
+          "title": "Navigating Your Path: The Software Development Roadmap",
+          "link": "https://www.youtube.com/shorts/KPl9v7s9SyE",
+          "thumbnail": "https://i.ytimg.com/vi/KPl9v7s9SyE/frame0.jpg",
+          "views_original": "832K views · 3y ago",
+          "views": 832000,
+          "video_id": "KPl9v7s9SyE"
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "shorts": [
+        {
+          "title": "how I became a software engineer after doing so many other things 👩🏻‍💻 #softwareengineer",
+          "link": "https://www.youtube.com/shorts/cXR7cxQwdRQ",
+          "thumbnail": "https://i.ytimg.com/vi/cXR7cxQwdRQ/frame0.jpg",
+          "views_original": "1.4M views · 1y ago",
+          "views": 1400000,
+          "video_id": "cXR7cxQwdRQ"
+        },
+        {
+          "title": "What Does it Take to Become a Software Engineer?",
+          "link": "https://www.youtube.com/shorts/_1xHseuZL-4",
+          "thumbnail": "https://i.ytimg.com/vi/_1xHseuZL-4/frame0.jpg",
+          "views_original": "83K views · 8mo ago",
+          "views": 83000,
+          "video_id": "_1xHseuZL-4"
+        },
+        {
+          "title": "Complete roadmap for developers #coding #webdesign #roadmap",
+          "link": "https://www.youtube.com/shorts/q5rrUR_-KKE",
+          "thumbnail": "https://i.ytimg.com/vi/q5rrUR_-KKE/frame0.jpg",
+          "views_original": "5M views · 2y ago",
+          "views": 5000000,
+          "video_id": "q5rrUR_-KKE"
+        },
+        {
+          "title": "Will AI Replace Software Engineers? The Future Awaits! 🚀",
+          "link": "https://www.youtube.com/shorts/LV-Uu7GvpUo",
+          "thumbnail": "https://i.ytimg.com/vi/LV-Uu7GvpUo/frame0.jpg",
+          "views_original": "1.6M views · 1y ago",
+          "views": 1600000,
+          "video_id": "LV-Uu7GvpUo"
+        },
+        {
+          "title": "How To Become A Software Developer ? | How To Learn Coding ? | Simplilearn #Shorts",
+          "link": "https://www.youtube.com/shorts/25X9vmDKTaE",
+          "thumbnail": "https://i.ytimg.com/vi/25X9vmDKTaE/frame0.jpg",
+          "views_original": "1.2M views · 2y ago",
+          "views": 1200000,
+          "video_id": "25X9vmDKTaE"
+        },
+        {
+          "title": "How I Became a Software Engineer #selftaught",
+          "link": "https://www.youtube.com/shorts/Kusnc5UcZfU",
+          "thumbnail": "https://i.ytimg.com/vi/Kusnc5UcZfU/frame0.jpg",
+          "views_original": "161K views · 3y ago",
+          "views": 161000,
+          "video_id": "Kusnc5UcZfU"
+        },
+        {
+          "title": "What Do Software Engineers ACTUALLY Do?",
+          "link": "https://www.youtube.com/shorts/BM2pl8ho4P8",
+          "thumbnail": "https://i.ytimg.com/vi/BM2pl8ho4P8/frame0.jpg",
+          "views_original": "325K views · 1y ago",
+          "views": 325000,
+          "video_id": "BM2pl8ho4P8"
+        },
+        {
+          "title": "How much money Software Engineers make? 💰 ft. Maddy",
+          "link": "https://www.youtube.com/shorts/jfOmPvZ7cSQ",
+          "thumbnail": "https://i.ytimg.com/vi/jfOmPvZ7cSQ/frame0.jpg",
+          "views_original": "4.9M views · 2y ago",
+          "views": 4900000,
+          "video_id": "jfOmPvZ7cSQ"
+        },
+        {
+          "title": "How much does a BACKEND SOFTWARE ENGINEER make? #shorts #ytshorts #techjobsin2minutes",
+          "link": "https://www.youtube.com/shorts/naKSTWu-z8I",
+          "thumbnail": "https://i.ytimg.com/vi/naKSTWu-z8I/frame0.jpg",
+          "views_original": "1.5M views · 2y ago",
+          "views": 1500000,
+          "video_id": "naKSTWu-z8I"
+        },
+        {
+          "title": "Software developer salary/career progression #programming #softwaredeveloper",
+          "link": "https://www.youtube.com/shorts/_yo19o26V4o",
+          "thumbnail": "https://i.ytimg.com/vi/_yo19o26V4o/frame0.jpg",
+          "views_original": "1.8M views · 2y ago",
+          "views": 1800000,
+          "video_id": "_yo19o26V4o"
+        },
+        {
+          "title": "SDE 1 vs SDE 2 vs SDE 3 Explained | Roles, Responsibilities & Career Growth in Software Engineering",
+          "link": "https://www.youtube.com/shorts/iLIR0EIFauE",
+          "thumbnail": "https://i.ytimg.com/vi/iLIR0EIFauE/frame0.jpg",
+          "views_original": "3.4K views · 22h ago",
+          "views": 3400,
+          "video_id": "iLIR0EIFauE"
+        },
+        {
+          "title": "Software Engineer Vs Data Science in 2025 👀 @meglovesdata",
+          "link": "https://www.youtube.com/shorts/d8ob3mdgqBI",
+          "thumbnail": "https://i.ytimg.com/vi/d8ob3mdgqBI/frame0.jpg",
+          "views_original": "3M views · 1y ago",
+          "views": 3000000,
+          "video_id": "d8ob3mdgqBI"
+        },
+        {
+          "title": "Day 1 as a Software Engineer #programming #coding #codingmemes",
+          "link": "https://www.youtube.com/shorts/c3Zdk8KaOik",
+          "thumbnail": "https://i.ytimg.com/vi/c3Zdk8KaOik/frame0.jpg",
+          "views_original": "1.9M views · 3y ago",
+          "views": 1900000,
+          "video_id": "c3Zdk8KaOik"
+        },
+        {
+          "title": "DAE Software Engineering Course Best Computer Institute in Orangi Town Karachi ITBW COLLEGE OF IT",
+          "link": "https://www.youtube.com/shorts/oiw-sNIu9bc",
+          "thumbnail": "https://i.ytimg.com/vi/oiw-sNIu9bc/frame0.jpg",
+          "views_original": "79 views · 2d ago",
+          "views": 79,
+          "video_id": "oiw-sNIu9bc"
+        },
+        {
+          "title": "The Best Way To Learn Programming",
+          "link": "https://www.youtube.com/shorts/u1AN5n6jo_w",
+          "thumbnail": "https://i.ytimg.com/vi/u1AN5n6jo_w/frame0.jpg",
+          "views_original": "2.9M views · 2y ago",
+          "views": 2900000,
+          "video_id": "u1AN5n6jo_w"
+        },
+        {
+          "title": "How to Become Software Developer in 2025? | BEST Software Development Raodmap | Intellipaat #Shorts",
+          "link": "https://www.youtube.com/shorts/Hmg8LARn-4c",
+          "thumbnail": "https://i.ytimg.com/vi/Hmg8LARn-4c/frame0.jpg",
+          "views_original": "242K views · 1y ago",
+          "views": 242000,
+          "video_id": "Hmg8LARn-4c"
+        },
+        {
+          "title": "Modern Software Engineering",
+          "link": "https://www.youtube.com/shorts/WCwD_1Qm218",
+          "thumbnail": "https://i.ytimg.com/vi/WCwD_1Qm218/frame0.jpg",
+          "views_original": "2M views · 2y ago",
+          "views": 2000000,
+          "video_id": "WCwD_1Qm218"
+        },
+        {
+          "title": "$80k Software Engineer - Full Roadmap",
+          "link": "https://www.youtube.com/shorts/HsuN6ufvwv8",
+          "thumbnail": "https://i.ytimg.com/vi/HsuN6ufvwv8/frame0.jpg",
+          "views_original": "1.4K views · 10mo ago",
+          "views": 1400,
+          "video_id": "HsuN6ufvwv8"
+        },
+        {
+          "title": "Level 1 ($0) vs Level 7 ($1.5M) Software Engineer",
+          "link": "https://www.youtube.com/shorts/BKtnZb-2jHk",
+          "thumbnail": "https://i.ytimg.com/vi/BKtnZb-2jHk/frame0.jpg",
+          "views_original": "22 views · 16h ago",
+          "views": 22,
+          "video_id": "BKtnZb-2jHk"
+        },
+        {
+          "title": "How much does a SOFTWARE ENGINEER make?",
+          "link": "https://www.youtube.com/shorts/XkzPmtzdIEY",
+          "thumbnail": "https://i.ytimg.com/vi/XkzPmtzdIEY/frame0.jpg",
+          "views_original": "9.6M views · 3y ago",
+          "views": 9600000,
+          "video_id": "XkzPmtzdIEY"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Software+Engineering+Full+Course",
+    "next": "https://www.youtube.com/results?search_query=Software%20Engineering%20Full%20Course&sp=SBSCAQtPNzUzdXV1dHFIOIIBIlBMX3Bid2RJeWZmc2xneE1WeVhobkhpU25fRVdUdngxRy2CAQthdmRERVpDY2x1b4IBC0FscVRQb21hU0xBggELc29UZkZGSVFROFWCAQt3NHJHNUdZOUlsQYIBC2lJeFpyWXpKSjdJggEiUExRLW5FSk5ZbEVWMjlDQkx6SUR4Y29nbTZDRVpqVmFkMoIBIlBMV1Bpcmg0RVdGcEcyYjFMM0NMLU9BUFljTTI1akxqWEiCASJQTHhDekNPV2Q3YWlFZWQ3U0taQm5DNnlwRkRXWUxSdkIyggEiUExFaUVBcTJWa1VVSmZlUDliZ1dBRXMtTmJHSnlZWGMtdoIBC0Y3MDN1TUVqdWJZggEiUExtWEtoVTlGTmVzVHJ3N244b3VQc1NMRWNkdVJsRU5IcoIBCzBtaTNJclVINlAwggEiUExFRFJaRWJ1NDN0c3RaTldZZVVFd1ZlTEpCdU5GekpVWIIBIlBMcWxlTHBBTWZ4R0IxZzB4bFlqMkg2bHlZMlEya3U3cDmCASJQTGJSTWhEVlVNbmdmOG9aUjNEcEtNdlloWktnYTkwSlZ0ggEiUEw3a0F2VHdLb294Y2ZubllaS1RDUFYzZUJGY1RrVzZ0doIBC3BOdGtPWnVXZXRnggELQ0h6aGE0RnhsZzCyAQYKBAgbEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQtPNzUzdXV1dHFIOIIBIlBMX3Bid2RJeWZmc2xneE1WeVhobkhpU25fRVdUdngxRy2CAQthdmRERVpDY2x1b4IBC0FscVRQb21hU0xBggELc29UZkZGSVFROFWCAQt3NHJHNUdZOUlsQYIBC2lJeFpyWXpKSjdJggEiUExRLW5FSk5ZbEVWMjlDQkx6SUR4Y29nbTZDRVpqVmFkMoIBIlBMV1Bpcmg0RVdGcEcyYjFMM0NMLU9BUFljTTI1akxqWEiCASJQTHhDekNPV2Q3YWlFZWQ3U0taQm5DNnlwRkRXWUxSdkIyggEiUExFaUVBcTJWa1VVSmZlUDliZ1dBRXMtTmJHSnlZWGMtdoIBC0Y3MDN1TUVqdWJZggEiUExtWEtoVTlGTmVzVHJ3N244b3VQc1NMRWNkdVJsRU5IcoIBCzBtaTNJclVINlAwggEiUExFRFJaRWJ1NDN0c3RaTldZZVVFd1ZlTEpCdU5GekpVWIIBIlBMcWxlTHBBTWZ4R0IxZzB4bFlqMkg2bHlZMlEya3U3cDmCASJQTGJSTWhEVlVNbmdmOG9aUjNEcEtNdlloWktnYTkwSlZ0ggEiUEw3a0F2VHdLb294Y2ZubllaS1RDUFYzZUJGY1RrVzZ0doIBC3BOdGtPWnVXZXRnggELQ0h6aGE0RnhsZzCyAQYKBAgbEALqAQQIAhAZ"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&search_query=Software+Engineering+Full+Course",
+    "next": "https://serpapi.com/search.json?engine=youtube&search_query=Software+Engineering+Full+Course&sp=SBSCAQtPNzUzdXV1dHFIOIIBIlBMX3Bid2RJeWZmc2xneE1WeVhobkhpU25fRVdUdngxRy2CAQthdmRERVpDY2x1b4IBC0FscVRQb21hU0xBggELc29UZkZGSVFROFWCAQt3NHJHNUdZOUlsQYIBC2lJeFpyWXpKSjdJggEiUExRLW5FSk5ZbEVWMjlDQkx6SUR4Y29nbTZDRVpqVmFkMoIBIlBMV1Bpcmg0RVdGcEcyYjFMM0NMLU9BUFljTTI1akxqWEiCASJQTHhDekNPV2Q3YWlFZWQ3U0taQm5DNnlwRkRXWUxSdkIyggEiUExFaUVBcTJWa1VVSmZlUDliZ1dBRXMtTmJHSnlZWGMtdoIBC0Y3MDN1TUVqdWJZggEiUExtWEtoVTlGTmVzVHJ3N244b3VQc1NMRWNkdVJsRU5IcoIBCzBtaTNJclVINlAwggEiUExFRFJaRWJ1NDN0c3RaTldZZVVFd1ZlTEpCdU5GekpVWIIBIlBMcWxlTHBBTWZ4R0IxZzB4bFlqMkg2bHlZMlEya3U3cDmCASJQTGJSTWhEVlVNbmdmOG9aUjNEcEtNdlloWktnYTkwSlZ0ggEiUEw3a0F2VHdLb294Y2ZubllaS1RDUFYzZUJGY1RrVzZ0doIBC3BOdGtPWnVXZXRnggELQ0h6aGE0RnhsZzCyAQYKBAgbEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQtPNzUzdXV1dHFIOIIBIlBMX3Bid2RJeWZmc2xneE1WeVhobkhpU25fRVdUdngxRy2CAQthdmRERVpDY2x1b4IBC0FscVRQb21hU0xBggELc29UZkZGSVFROFWCAQt3NHJHNUdZOUlsQYIBC2lJeFpyWXpKSjdJggEiUExRLW5FSk5ZbEVWMjlDQkx6SUR4Y29nbTZDRVpqVmFkMoIBIlBMV1Bpcmg0RVdGcEcyYjFMM0NMLU9BUFljTTI1akxqWEiCASJQTHhDekNPV2Q3YWlFZWQ3U0taQm5DNnlwRkRXWUxSdkIyggEiUExFaUVBcTJWa1VVSmZlUDliZ1dBRXMtTmJHSnlZWGMtdoIBC0Y3MDN1TUVqdWJZggEiUExtWEtoVTlGTmVzVHJ3N244b3VQc1NMRWNkdVJsRU5IcoIBCzBtaTNJclVINlAwggEiUExFRFJaRWJ1NDN0c3RaTldZZVVFd1ZlTEpCdU5GekpVWIIBIlBMcWxlTHBBTWZ4R0IxZzB4bFlqMkg2bHlZMlEya3U3cDmCASJQTGJSTWhEVlVNbmdmOG9aUjNEcEtNdlloWktnYTkwSlZ0ggEiUEw3a0F2VHdLb294Y2ZubllaS1RDUFYzZUJGY1RrVzZ0doIBC3BOdGtPWnVXZXRnggELQ0h6aGE0RnhsZzCyAQYKBAgbEALqAQQIAhAZ"
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "search_metadata": {
+    "id": "6b17fea5b69cbeba165fd861",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/hW1MJRsYdwVSOC4FAWuKG7x3BSxKk2FGxNHFg33jQmo/6b17fea5b69cbeba165fd861.json",
+    "markdown_endpoint": "https://serpapi.com/searches/hW1MJRsYdwVSOC4FAWuKG7x3BSxKk2FGxNHFg33jQmo/6b17fea5b69cbeba165fd861.md",
+    "created_at": "2026-12-08 12:57:09 UTC",
+    "processed_at": "2026-12-08 12:57:09 UTC",
+    "google_url": "https://www.google.co.in/search?q=%27DPGNotes%27+and+%27Codagenda%27&oq=%27DPGNotes%27+and+%27Codagenda%27&hl=hi&gl=in&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIFSW5kaWE",
+    "raw_html_file": "https://serpapi.com/searches/hW1MJRsYdwVSOC4FAWuKG7x3BSxKk2FGxNHFg33jQmo/6b17fea5b69cbeba165fd861.html",
+    "total_time_taken": 1.49
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "'DPGNotes' and 'Codagenda'",
+    "location_requested": "India",
+    "location_used": "India",
+    "google_domain": "google.co.in",
+    "hl": "hi",
+    "gl": "in",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "'DPGNotes' and 'Codagenda'",
+    "total_results": 403000,
+    "time_taken_displayed": 0.27,
+    "organic_results_state": "Some results for exact spelling but showing fixed spelling",
+    "spelling_fix": "'DPG Notes' and 'Code Agenda'",
+    "showing_results_for": "'DPG Notes' and 'Code Agenda'"
+  },
+  "inline_images": [
+    {
+      "source": "https://www.studocu.com/in/document/dn-polytechnic-meerut/web-technologies/agenda-and-discussion-points-for-academic-progress-and-discipline/153333701",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLqKzl8VgM9V1Ja7FLFKPKR-FUdCdclfvUXEafNoJiwCH2tHSoarTxTJzXNw&s",
+      "original": "https://website-assets.studocu.com/img/document_thumbnails/c8f37d73ad752418db3465568742efdf/thumb_1200_1696.png",
+      "title": "Agenda and Discussion Points for Academic Progress and ...",
+      "source_name": "Studocu"
+    },
+    {
+      "source": "https://www.digitalpublicgoods.net/blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfo3bvPnZYK7GgYtJT9hmSfGq7PzMZU96zTIZz-gc6-YQnu08FoBOLkZU&s",
+      "original": "https://content.digitalpublicgoods.net/large_A_Practical_Guide_to_the_DPG_Standard_a7fe8d08ed.png",
+      "title": "Digital Public Goods Alliance",
+      "source_name": "Digital Public Goods Alliance"
+    },
+    {
+      "source": "https://www.digitalpublicgoods.net/blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKnZb1naaTyrdVO94OGj7jN0jo22MJ5JQvvkoBYPR4I_CrMw--8usaRQI&s",
+      "original": "https://content.digitalpublicgoods.net/large_ODI_DPG_Amember_906727b5f2.png",
+      "title": "DPGA Blog",
+      "source_name": "Digital Public Goods Alliance"
+    },
+    {
+      "source": "https://www.underratedcoder.com/blog/coding-notes",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_8znLu-6N4j9hU0Hx6Fu63xjLyRnhpGPgfVOpEf0IGm5A7Eo7dJDcQ0Q&s",
+      "original": "https://cdn.sanity.io/images/g9oc2q0v/production/fb96807f0f871fad55de0714ad96b09682bd039a-1248x702.png?w=1440&auto=format&q=82",
+      "title": "Coding Notes: Complete Programming… | Underrated Coder",
+      "source_name": "Underrated Coder"
+    },
+    {
+      "source": "https://www.digitalpublicgoods.net/blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6MOcQ6uuIPsmXfAW9Gv-4iR9IqbBJe9vawhBS3Zhb7s7eTU1S4upQoxk&s",
+      "original": "https://content.digitalpublicgoods.net/large_DPG_4_AI_0d1e7df7bb.jpg",
+      "title": "DPGA Blog",
+      "source_name": "Digital Public Goods Alliance"
+    },
+    {
+      "source": "https://www.digitalpublicgoods.net/blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe2yIbV05yRZexmmG6J2Xfd86qf9fW9oGAnIY8mF5jlajMB8i3HNI527o&s",
+      "original": "https://content.digitalpublicgoods.net/large_Understanding_Where_DP_Gs_Are_Deployed_8059f423a2.png",
+      "title": "DPGA Blog",
+      "source_name": "Digital Public Goods Alliance"
+    },
+    {
+      "source": "https://www.studocu.com/in/document/jntua-college-of-engineering-anantapuram/masters-of-technology/dmgt-v23-cse/112807348",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrGWxB3gOL_XJvyiTXnjJ6vWHeOOgXv69yGEo9jr4TDpzrJgG8wQbECS8&s",
+      "original": "https://website-assets.studocu.com/img/document_thumbnails/7e730f219d549a79cf03184efc13a3f4/thumb_1200_1553.png",
+      "title": "DM&GT-V23 Academic Council Agenda Notes - Discrete ...",
+      "source_name": "Studocu"
+    },
+    {
+      "source": "https://dpgnotes.web.app/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRljRVyNtdSEviy8siRbLPJKdkTVFbrc_1r4EcI8R1bq3YX5_hW3JaV8As&s",
+      "original": "https://dpgnotes.web.app/ANH.png",
+      "title": "DPGNotes | Academic Notes, Exam PYQs & Placement Hub | By ...",
+      "source_name": "dpgnotes.web.app"
+    },
+    {
+      "source": "https://www.digitalpublicgoods.net/blog",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1dCQmxzsViDZ6NQ9XSyNtVg9GXF8VM6JiIuArc3byj-MbR12Na_uSVok&s",
+      "original": "https://content.digitalpublicgoods.net/large_CHTAI_Use_Case_Banner_f5f0f7225c.jpg",
+      "title": "Digital Public Goods Alliance",
+      "source_name": "Digital Public Goods Alliance"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "U5FdJHicjVFdjpswGJR6id7AqZQNCQECG8mqDNnuboAk5Eeb7AsytmNIABMMIexjz9K-9DA9QA9TFW17gD58-qRvRjOfZr5-S5P8_OvDp7iqCjkdDpumUbgQPGUKEUqSD7FsczI8ilSWJP4sRV0SBklciowpIgI8hUkO4hTGCfgLJvQfDNor1ACRcARYAoujvsfGeODVk_l9ba1Oryy3kA_e9WF4zKpphml6FyZ0ao_nVUvvwu4gpoyCC-zNVo_9haiY7PVxTvs9R1DWR5zlFPdAlpYCjrBpuleWzoKHQWSXm11izVBdc7r05ZKHpUbPBjefT46hXQbtbY3z_aY9oJUXuY2_9V_Y5c17LmOX7nCaWFZWTU7rKDjcNpWX7XVXd0Udjs3c2W-oSdeGNO59ufO33DlOyJrsHg2XvBbaonj_RsLtpNlstaK-FBbISgIdhHSOFgF6QQijLw2acxu5yF5fuu0hG0XCRsHTAQUz3o1AAQKS4JDJKyQao6ZuqXikTowxjUDGq7aAug5kXkIVEFwxLsoWSoa7lgbqSAVXRrtI4p370JxosVq6plwe0G1fx6vR09NB85ytHhg6DzpmBdX_oipK8oOUrHOjIa5-nj_-_v4H52LDeQ",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=U5FdJHicjVFdjpswGJR6id7AqZQNCQECG8mqDNnuboAk5Eeb7AsytmNIABMMIexjz9K-9DA9QA9TFW17gD58-qRvRjOfZr5-S5P8_OvDp7iqCjkdDpumUbgQPGUKEUqSD7FsczI8ilSWJP4sRV0SBklciowpIgI8hUkO4hTGCfgLJvQfDNor1ACRcARYAoujvsfGeODVk_l9ba1Oryy3kA_e9WF4zKpphml6FyZ0ao_nVUvvwu4gpoyCC-zNVo_9haiY7PVxTvs9R1DWR5zlFPdAlpYCjrBpuleWzoKHQWSXm11izVBdc7r05ZKHpUbPBjefT46hXQbtbY3z_aY9oJUXuY2_9V_Y5c17LmOX7nCaWFZWTU7rKDjcNpWX7XVXd0Udjs3c2W-oSdeGNO59ufO33DlOyJrsHg2XvBbaonj_RsLtpNlstaK-FBbISgIdhHSOFgF6QQijLw2acxu5yF5fuu0hG0XCRsHTAQUz3o1AAQKS4JDJKyQao6ZuqXikTowxjUDGq7aAug5kXkIVEFwxLsoWSoa7lgbqSAVXRrtI4p370JxosVq6plwe0G1fx6vR09NB85ytHhg6DzpmBdX_oipK8oOUrHOjIa5-nj_-_v4H52LDeQ"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "DPGNotes | Academic Notes, Exam PYQs & Placement Hub ...",
+      "link": "https://dpgnotes.web.app/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://dpgnotes.web.app/&usg=AOvVaw2V8P3_CVG4cpB6CGMRVcTi",
+      "displayed_link": "https://dpgnotes.web.app",
+      "favicon": "https://serpapi.com/searches/6b17fea5b69cbeba165fd861/images/GctXfOaiQQJePqt3Tw5pg76dxxxVi-_QYUU3fmY65vM.png",
+      "snippet": "Lecture slides and peer-curated semester notes designed to condense complex syllabus topics into bite-sized explanations with real code snippets, syntax charts, ...",
+      "snippet_highlighted_words": [
+        "Lecture slides and peer-curated semester notes"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Lecture slides and peer-curated semester notes designed to condense complex syllabus topics into bite-sized explanations with real code snippets, syntax charts, ...",
+          "source_info_link": "https://dpgnotes.web.app/",
+          "icon": "https://serpapi.com/searches/6b17fea5b69cbeba165fd861/images/GctXfOaiQQJePqt3Tw5pg4BABGjvsTMUKGh4C3ElJ_a1I48Oq3R_T21wXV-xYqsO.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=ChlodHRwczovL2RwZ25vdGVzLndlYi5hcHAvEgQaAggAGv0FEgIIABoAIgAqADIGCAESAmluOgBCBAgCECNKAFoAcgB6AIJA1wUIABAAGAAgACp7CgNkcGcVMKrOPhoDZGdwGgNkb2caBuCkoeCkqhoJ4KSh4KSq4KSXGhLgpKHgpYDgpKrgpYDgpJzgpYAaCeCkoeClieCklxoM4KSh4KWN4KSw4KSXGghpdjtkO2RwZxoIaXY7ZDtkb2caB2RpcGxvbWEaA2RwcBoDZGFnKkQKBW5vdGVzFVx7HUAaBG5vdGUaCHR1dG9yaWFsGg_gpKjgpYvgpJ_gpY3gpLgaCml2O2Q7bm90ZXMaCWl2O2Q7bm90ZSoKCgNhbmQVAAAAACo8CgRjb2RlFR3ZGT8aBWNvZGVzGgZjb2RpbmcaCeCkleCli-CkoRoJaXY7ZDtjb2RlGgppdjtkO2NvZGVzKqcBCgZhZ2VuZGEVAAAAABoHYWdlbmRhcxoP4KSP4KSc4KWH4KSC4KSfGhLgpI_gpJzgpYfgpILgpKHgpL4aEuCkj-CknOClh-CkguCkuOClgBoP4KSc4KWH4KSC4KSh4KSwGgtpdjtkO2FnZW5kYRoIc2NoZWR1bGUaCHBsYW5uaW5nGghtZWV0aW5ncxoHbWVldGluZxoIY2FsZW5kYXIaB21pbnV0ZXMyGWh0dHBzOi8vZHBnbm90ZXMud2ViLmFwcC86Q0RQR05vdGVzIHwgQWNhZGVtaWMgPGI-Tm90ZXM8L2I-LCBFeGFtIFBZUXMgJmFtcDsgUGxhY2VtZW50IEh1YiAuLi5CsAE8Yj5MZWN0dXJlIHNsaWRlcyBhbmQgcGVlci1jdXJhdGVkIHNlbWVzdGVyIG5vdGVzPC9iPiBkZXNpZ25lZCB0byBjb25kZW5zZSBjb21wbGV4IHN5bGxhYnVzIHRvcGljcyBpbnRvIGJpdGUtc2l6ZWQgZXhwbGFuYXRpb25zIHdpdGggcmVhbCBjb2RlIHNuaXBwZXRzLCBzeW50YXggY2hhcnRzLCZuYnNwOy4uLkoDYW5kIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=ChlodHRwczovL2RwZ25vdGVzLndlYi5hcHAvEgQaAggAGv0FEgIIABoAIgAqADIGCAESAmluOgBCBAgCECNKAFoAcgB6AIJA1wUIABAAGAAgACp7CgNkcGcVMKrOPhoDZGdwGgNkb2caBuCkoeCkqhoJ4KSh4KSq4KSXGhLgpKHgpYDgpKrgpYDgpJzgpYAaCeCkoeClieCklxoM4KSh4KWN4KSw4KSXGghpdjtkO2RwZxoIaXY7ZDtkb2caB2RpcGxvbWEaA2RwcBoDZGFnKkQKBW5vdGVzFVx7HUAaBG5vdGUaCHR1dG9yaWFsGg_gpKjgpYvgpJ_gpY3gpLgaCml2O2Q7bm90ZXMaCWl2O2Q7bm90ZSoKCgNhbmQVAAAAACo8CgRjb2RlFR3ZGT8aBWNvZGVzGgZjb2RpbmcaCeCkleCli-CkoRoJaXY7ZDtjb2RlGgppdjtkO2NvZGVzKqcBCgZhZ2VuZGEVAAAAABoHYWdlbmRhcxoP4KSP4KSc4KWH4KSC4KSfGhLgpI_gpJzgpYfgpILgpKHgpL4aEuCkj-CknOClh-CkguCkuOClgBoP4KSc4KWH4KSC4KSh4KSwGgtpdjtkO2FnZW5kYRoIc2NoZWR1bGUaCHBsYW5uaW5nGghtZWV0aW5ncxoHbWVldGluZxoIY2FsZW5kYXIaB21pbnV0ZXMyGWh0dHBzOi8vZHBnbm90ZXMud2ViLmFwcC86Q0RQR05vdGVzIHwgQWNhZGVtaWMgPGI-Tm90ZXM8L2I-LCBFeGFtIFBZUXMgJmFtcDsgUGxhY2VtZW50IEh1YiAuLi5CsAE8Yj5MZWN0dXJlIHNsaWRlcyBhbmQgcGVlci1jdXJhdGVkIHNlbWVzdGVyIG5vdGVzPC9iPiBkZXNpZ25lZCB0byBjb25kZW5zZSBjb21wbGV4IHN5bGxhYnVzIHRvcGljcyBpbnRvIGJpdGUtc2l6ZWQgZXhwbGFuYXRpb25zIHdpdGggcmVhbCBjb2RlIHNuaXBwZXRzLCBzeW50YXggY2hhcnRzLCZuYnNwOy4uLkoDYW5kIgIQAUgAWABoAA",
+      "source": "Google"
+    },
+    {
+      "position": 2,
+      "title": "dpg-standard/expert-groups.md at main",
+      "link": "https://github.com/DPGAlliance/DPG-Standard/blob/main/expert-groups.md",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://github.com/DPGAlliance/DPG-Standard/blob/main/expert-groups.md&usg=AOvVaw1Jouc6rVHjZ8FgFXItdX2V",
+      "displayed_link": "https://github.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "6b.) Agenda Setting: Agendas for expert group meetings are established in advance to provide structure and direction to discussions. These agendas are ...",
+      "snippet_highlighted_words": [
+        "Agendas for expert group meetings are established in advance"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "6b.) Agenda Setting: Agendas for expert group meetings are established in advance to provide structure and direction to discussions. These agendas are ...",
+          "source_info_link": "https://github.com/DPGAlliance/DPG-Standard/blob/main/expert-groups.md",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CkZodHRwczovL2dpdGh1Yi5jb20vRFBHQWxsaWFuY2UvRFBHLVN0YW5kYXJkL2Jsb2IvbWFpbi9leHBlcnQtZ3JvdXBzLm1kEgQaAggAGpAGEgAaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQOwFCAAQABgAIAAqewoDZHBnFfIgakAaA2RncBoDZG9nGgbgpKHgpKoaCeCkoeCkquCklxoS4KSh4KWA4KSq4KWA4KSc4KWAGgngpKHgpYngpJcaDOCkoeCljeCksOCklxoIaXY7ZDtkcGcaCGl2O2Q7ZG9nGgdkaXBsb21hGgNkcHAaA2RhZypECgVub3RlcxUpJ8k9GgRub3RlGgh0dXRvcmlhbBoP4KSo4KWL4KSf4KWN4KS4GgppdjtkO25vdGVzGglpdjtkO25vdGUqCgoDYW5kFQAAAAAqPAoEY29kZRUh8KM_GgVjb2RlcxoGY29kaW5nGgngpJXgpYvgpKEaCWl2O2Q7Y29kZRoKaXY7ZDtjb2RlcyqnAQoGYWdlbmRhFQWmcD4aB2FnZW5kYXMaD-Ckj-CknOClh-CkguCknxoS4KSP4KSc4KWH4KSC4KSh4KS-GhLgpI_gpJzgpYfgpILgpLjgpYAaD-CknOClh-CkguCkoeCksBoLaXY7ZDthZ2VuZGEaCHNjaGVkdWxlGghwbGFubmluZxoIbWVldGluZ3MaB21lZXRpbmcaCGNhbGVuZGFyGgdtaW51dGVzMkZodHRwczovL2dpdGh1Yi5jb20vRFBHQWxsaWFuY2UvRFBHLVN0YW5kYXJkL2Jsb2IvbWFpbi9leHBlcnQtZ3JvdXBzLm1kOjU8Yj5kcGc8L2I-LXN0YW5kYXJkL2V4cGVydC1ncm91cHMubWQgYXQgbWFpbiAtIEdpdEh1YkKmATZiLikgQWdlbmRhIFNldHRpbmc6IDxiPkFnZW5kYXMgZm9yIGV4cGVydCBncm91cCBtZWV0aW5ncyBhcmUgZXN0YWJsaXNoZWQgaW4gYWR2YW5jZTwvYj4gdG8gcHJvdmlkZSBzdHJ1Y3R1cmUgYW5kIGRpcmVjdGlvbiB0byBkaXNjdXNzaW9ucy4gVGhlc2UgYWdlbmRhcyBhcmUmbmJzcDsuLi5KA2FuZCICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CkZodHRwczovL2dpdGh1Yi5jb20vRFBHQWxsaWFuY2UvRFBHLVN0YW5kYXJkL2Jsb2IvbWFpbi9leHBlcnQtZ3JvdXBzLm1kEgQaAggAGpAGEgAaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQOwFCAAQABgAIAAqewoDZHBnFfIgakAaA2RncBoDZG9nGgbgpKHgpKoaCeCkoeCkquCklxoS4KSh4KWA4KSq4KWA4KSc4KWAGgngpKHgpYngpJcaDOCkoeCljeCksOCklxoIaXY7ZDtkcGcaCGl2O2Q7ZG9nGgdkaXBsb21hGgNkcHAaA2RhZypECgVub3RlcxUpJ8k9GgRub3RlGgh0dXRvcmlhbBoP4KSo4KWL4KSf4KWN4KS4GgppdjtkO25vdGVzGglpdjtkO25vdGUqCgoDYW5kFQAAAAAqPAoEY29kZRUh8KM_GgVjb2RlcxoGY29kaW5nGgngpJXgpYvgpKEaCWl2O2Q7Y29kZRoKaXY7ZDtjb2RlcyqnAQoGYWdlbmRhFQWmcD4aB2FnZW5kYXMaD-Ckj-CknOClh-CkguCknxoS4KSP4KSc4KWH4KSC4KSh4KS-GhLgpI_gpJzgpYfgpILgpLjgpYAaD-CknOClh-CkguCkoeCksBoLaXY7ZDthZ2VuZGEaCHNjaGVkdWxlGghwbGFubmluZxoIbWVldGluZ3MaB21lZXRpbmcaCGNhbGVuZGFyGgdtaW51dGVzMkZodHRwczovL2dpdGh1Yi5jb20vRFBHQWxsaWFuY2UvRFBHLVN0YW5kYXJkL2Jsb2IvbWFpbi9leHBlcnQtZ3JvdXBzLm1kOjU8Yj5kcGc8L2I-LXN0YW5kYXJkL2V4cGVydC1ncm91cHMubWQgYXQgbWFpbiAtIEdpdEh1YkKmATZiLikgQWdlbmRhIFNldHRpbmc6IDxiPkFnZW5kYXMgZm9yIGV4cGVydCBncm91cCBtZWV0aW5ncyBhcmUgZXN0YWJsaXNoZWQgaW4gYWR2YW5jZTwvYj4gdG8gcHJvdmlkZSBzdHJ1Y3R1cmUgYW5kIGRpcmVjdGlvbiB0byBkaXNjdXNzaW9ucy4gVGhlc2UgYWdlbmRhcyBhcmUmbmJzcDsuLi5KA2FuZCICEAFIAFgAaAA",
+      "source": "GitHub"
+    },
+    {
+      "position": 3,
+      "title": "Standard format/template for agenda notes to be submitted ...",
+      "link": "https://dsndharyana.gov.in/document/standard-format-template-for-agenda-notes-to-be-submitted-by-various-govt-departments-agencies-oganisation-for-placing-before-hppc-dhppc-or-any-other-high-powered-competent-authority-for-their-consi/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://dsndharyana.gov.in/document/standard-format-template-for-agenda-notes-to-be-submitted-by-various-govt-departments-agencies-oganisation-for-placing-before-hppc-dhppc-or-any-other-high-powered-competent-authority-for-their-consi/&usg=AOvVaw2MU4ZgU-0kSMt_r2fDixXr",
+      "displayed_link": "https://dsndharyana.gov.in › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEX_mTP_u3f____S0uqEhMaMjMq1tdzOzui0tNyTk82Vlc1UVK9hsFoSiAfVW9AIAAAAQUlEQVR4AWMYOkAQDTAoQYCyEZQBE3ANQRVQS69IQhHQNHGehCKglb1tEYYAfi1q7RVJOKzFdNgZNMBwFw0MWgEAC2Kz-S0-y7YAAAAASUVORK5CYII.png",
+      "date": "23 अप्रैल 2021",
+      "snippet": "Standard format/template for agenda notes to be submitted by various Govt. Departments /Agencies/Oganisation for placing before HPPC/DHPPC ...",
+      "snippet_highlighted_words": [
+        "agenda notes"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Standard format/template for agenda notes to be submitted by various Govt. Departments /Agencies/Oganisation for placing before HPPC/DHPPC ...",
+          "source_info_link": "https://dsndharyana.gov.in/document/standard-format-template-for-agenda-notes-to-be-submitted-by-various-govt-departments-agencies-oganisation-for-placing-before-hppc-dhppc-or-any-other-high-powered-competent-authority-for-their-consi/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEX_mTP_u3f____S0uqEhMaMjMq1tdzOzui0tNyTk82Vlc1UVK9hsFoSiAfVW9AIAAAAQUlEQVR4AWMYOkAQDTAoQYCyEZQBE3ANQRVQS69IQhHQNHGehCKglb1tEYYAfi1q7RVJOKzFdNgZNMBwFw0MWgEAC2Kz-S0-y7YAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CusBaHR0cHM6Ly9kc25kaGFyeWFuYS5nb3YuaW4vZG9jdW1lbnQvc3RhbmRhcmQtZm9ybWF0LXRlbXBsYXRlLWZvci1hZ2VuZGEtbm90ZXMtdG8tYmUtc3VibWl0dGVkLWJ5LXZhcmlvdXMtZ292dC1kZXBhcnRtZW50cy1hZ2VuY2llcy1vZ2FuaXNhdGlvbi1mb3ItcGxhY2luZy1iZWZvcmUtaHBwYy1kaHBwYy1vci1hbnktb3RoZXItaGlnaC1wb3dlcmVkLWNvbXBldGVudC1hdXRob3JpdHktZm9yLXRoZWlyLWNvbnNpLxIEGgIIABq8BxIAGgAiACoAMgYIARICaW46AEIECAIQI0oAWgByAHoAgkCYBwgAEAAYACAAKnsKA2RwZxUAAAAAGgNkZ3AaA2RvZxoG4KSh4KSqGgngpKHgpKrgpJcaEuCkoeClgOCkquClgOCknOClgBoJ4KSh4KWJ4KSXGgzgpKHgpY3gpLDgpJcaCGl2O2Q7ZHBnGghpdjtkO2RvZxoHZGlwbG9tYRoDZHBwGgNkYWcqRAoFbm90ZXMV-sBfQBoEbm90ZRoIdHV0b3JpYWwaD-CkqOCli-Ckn-CljeCkuBoKaXY7ZDtub3RlcxoJaXY7ZDtub3RlKgoKA2FuZBUAAAAAKjwKBGNvZGUVAAAAABoFY29kZXMaBmNvZGluZxoJ4KSV4KWL4KShGglpdjtkO2NvZGUaCml2O2Q7Y29kZXMqpwEKBmFnZW5kYRX6wF9AGgdhZ2VuZGFzGg_gpI_gpJzgpYfgpILgpJ8aEuCkj-CknOClh-CkguCkoeCkvhoS4KSP4KSc4KWH4KSC4KS44KWAGg_gpJzgpYfgpILgpKHgpLAaC2l2O2Q7YWdlbmRhGghzY2hlZHVsZRoIcGxhbm5pbmcaCG1lZXRpbmdzGgdtZWV0aW5nGghjYWxlbmRhchoHbWludXRlczLrAWh0dHBzOi8vZHNuZGhhcnlhbmEuZ292LmluL2RvY3VtZW50L3N0YW5kYXJkLWZvcm1hdC10ZW1wbGF0ZS1mb3ItYWdlbmRhLW5vdGVzLXRvLWJlLXN1Ym1pdHRlZC1ieS12YXJpb3VzLWdvdnQtZGVwYXJ0bWVudHMtYWdlbmNpZXMtb2dhbmlzYXRpb24tZm9yLXBsYWNpbmctYmVmb3JlLWhwcGMtZGhwcGMtb3ItYW55LW90aGVyLWhpZ2gtcG93ZXJlZC1jb21wZXRlbnQtYXV0aG9yaXR5LWZvci10aGVpci1jb25zaS86R1N0YW5kYXJkIGZvcm1hdC90ZW1wbGF0ZSBmb3IgPGI-YWdlbmRhIG5vdGVzPC9iPiB0byBiZSBzdWJtaXR0ZWQgYnkgLi4uQpoBU3RhbmRhcmQgZm9ybWF0L3RlbXBsYXRlIGZvciA8Yj5hZ2VuZGEgbm90ZXM8L2I-IHRvIGJlIHN1Ym1pdHRlZCBieSB2YXJpb3VzIEdvdnQuIERlcGFydG1lbnRzIC9BZ2VuY2llcy9PZ2FuaXNhdGlvbiBmb3IgcGxhY2luZyBiZWZvcmUgSFBQQy9ESFBQQyZuYnNwOy4uLkoDYW5kIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CusBaHR0cHM6Ly9kc25kaGFyeWFuYS5nb3YuaW4vZG9jdW1lbnQvc3RhbmRhcmQtZm9ybWF0LXRlbXBsYXRlLWZvci1hZ2VuZGEtbm90ZXMtdG8tYmUtc3VibWl0dGVkLWJ5LXZhcmlvdXMtZ292dC1kZXBhcnRtZW50cy1hZ2VuY2llcy1vZ2FuaXNhdGlvbi1mb3ItcGxhY2luZy1iZWZvcmUtaHBwYy1kaHBwYy1vci1hbnktb3RoZXItaGlnaC1wb3dlcmVkLWNvbXBldGVudC1hdXRob3JpdHktZm9yLXRoZWlyLWNvbnNpLxIEGgIIABq8BxIAGgAiACoAMgYIARICaW46AEIECAIQI0oAWgByAHoAgkCYBwgAEAAYACAAKnsKA2RwZxUAAAAAGgNkZ3AaA2RvZxoG4KSh4KSqGgngpKHgpKrgpJcaEuCkoeClgOCkquClgOCknOClgBoJ4KSh4KWJ4KSXGgzgpKHgpY3gpLDgpJcaCGl2O2Q7ZHBnGghpdjtkO2RvZxoHZGlwbG9tYRoDZHBwGgNkYWcqRAoFbm90ZXMV-sBfQBoEbm90ZRoIdHV0b3JpYWwaD-CkqOCli-Ckn-CljeCkuBoKaXY7ZDtub3RlcxoJaXY7ZDtub3RlKgoKA2FuZBUAAAAAKjwKBGNvZGUVAAAAABoFY29kZXMaBmNvZGluZxoJ4KSV4KWL4KShGglpdjtkO2NvZGUaCml2O2Q7Y29kZXMqpwEKBmFnZW5kYRX6wF9AGgdhZ2VuZGFzGg_gpI_gpJzgpYfgpILgpJ8aEuCkj-CknOClh-CkguCkoeCkvhoS4KSP4KSc4KWH4KSC4KS44KWAGg_gpJzgpYfgpILgpKHgpLAaC2l2O2Q7YWdlbmRhGghzY2hlZHVsZRoIcGxhbm5pbmcaCG1lZXRpbmdzGgdtZWV0aW5nGghjYWxlbmRhchoHbWludXRlczLrAWh0dHBzOi8vZHNuZGhhcnlhbmEuZ292LmluL2RvY3VtZW50L3N0YW5kYXJkLWZvcm1hdC10ZW1wbGF0ZS1mb3ItYWdlbmRhLW5vdGVzLXRvLWJlLXN1Ym1pdHRlZC1ieS12YXJpb3VzLWdvdnQtZGVwYXJ0bWVudHMtYWdlbmNpZXMtb2dhbmlzYXRpb24tZm9yLXBsYWNpbmctYmVmb3JlLWhwcGMtZGhwcGMtb3ItYW55LW90aGVyLWhpZ2gtcG93ZXJlZC1jb21wZXRlbnQtYXV0aG9yaXR5LWZvci10aGVpci1jb25zaS86R1N0YW5kYXJkIGZvcm1hdC90ZW1wbGF0ZSBmb3IgPGI-YWdlbmRhIG5vdGVzPC9iPiB0byBiZSBzdWJtaXR0ZWQgYnkgLi4uQpoBU3RhbmRhcmQgZm9ybWF0L3RlbXBsYXRlIGZvciA8Yj5hZ2VuZGEgbm90ZXM8L2I-IHRvIGJlIHN1Ym1pdHRlZCBieSB2YXJpb3VzIEdvdnQuIERlcGFydG1lbnRzIC9BZ2VuY2llcy9PZ2FuaXNhdGlvbiBmb3IgcGxhY2luZyBiZWZvcmUgSFBQQy9ESFBQQyZuYnNwOy4uLkoDYW5kIgIQAUgAWABoAA",
+      "source": "Directorate of Supplies & Disposals | Haryana"
+    },
+    {
+      "position": 4,
+      "title": "Agenda and Agenda Notes SAMPLE | PDF | Business Law",
+      "link": "https://www.scribd.com/document/1020124728/Agenda-and-Agenda-Notes-SAMPLE",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.scribd.com/document/1020124728/Agenda-and-Agenda-Notes-SAMPLE&usg=AOvVaw2d9n_cCu6Ea6I18LGR5cgo",
+      "displayed_link": "https://www.scribd.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAflBMVEUJhkcIhkcIhkYAh0dRo3aJwKKOwaWMwaRKonMAhUXt9_L4_Prz-_h-vp0AhEP____T6t_M5tlqtI7p9e83k18di1AojlVcroSz2sbb7-Wm1L0okVqezLR4tpWp0LtnrYaZya9AnGpyr4uJuZxZpXoellzB4NC8384AjU-x2cTZS5WPAAABBUlEQVR4AYWSBQLDIAxFG6ildEnddb77X3DMhcmvIA-JWf8EQgu-jEFq3eHLGMB2XNfz8cbQ91zXseGEhXQCpcIFXfcCLUKlAkeKM3QVR3GCunt-KYkjVu4dplluCaSzQFh5lj7DggTmZVXXjZ2joOIVIradYq3AyxHfIMk-5Lgbak5HpHeYd1z7RGPIU27sLBquZ6J8uVobEMFjrqtkI4mEAXHeanNUsC0lmDspT3apNjjspQklktz7XcDbzLC27ac1aD5pow2YxRxpa9udbt4hWp7ieOi2iqfcgNg2ik-qZjN82v7yUNe7pAXQO7-kjN5T9pJsfEn2jzL5UWA_SvN3Uf_WEWKkGjSp2MmkAAAAAElFTkSuQmCC.png",
+      "snippet": "The document outlines the agenda for the Board Meeting of a company scheduled for 10:00 AM at its registered office. It includes routine items such as ...",
+      "snippet_highlighted_words": [
+        "agenda"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The document outlines the agenda for the Board Meeting of a company scheduled for 10:00 AM at its registered office. It includes routine items such as ...",
+          "source_info_link": "https://www.scribd.com/document/1020124728/Agenda-and-Agenda-Notes-SAMPLE",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAflBMVEUJhkcIhkcIhkYAh0dRo3aJwKKOwaWMwaRKonMAhUXt9_L4_Prz-_h-vp0AhEP____T6t_M5tlqtI7p9e83k18di1AojlVcroSz2sbb7-Wm1L0okVqezLR4tpWp0LtnrYaZya9AnGpyr4uJuZxZpXoellzB4NC8384AjU-x2cTZS5WPAAABBUlEQVR4AYWSBQLDIAxFG6ildEnddb77X3DMhcmvIA-JWf8EQgu-jEFq3eHLGMB2XNfz8cbQ91zXseGEhXQCpcIFXfcCLUKlAkeKM3QVR3GCunt-KYkjVu4dplluCaSzQFh5lj7DggTmZVXXjZ2joOIVIradYq3AyxHfIMk-5Lgbak5HpHeYd1z7RGPIU27sLBquZ6J8uVobEMFjrqtkI4mEAXHeanNUsC0lmDspT3apNjjspQklktz7XcDbzLC27ac1aD5pow2YxRxpa9udbt4hWp7ieOi2iqfcgNg2ik-qZjN82v7yUNe7pAXQO7-kjN5T9pJsfEn2jzL5UWA_SvN3Uf_WEWKkGjSp2MmkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CklodHRwczovL3d3dy5zY3JpYmQuY29tL2RvY3VtZW50LzEwMjAxMjQ3MjgvQWdlbmRhLWFuZC1BZ2VuZGEtTm90ZXMtU0FNUExFEgQaAggAGqEGEgIIABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA-wUIABAAGAAgACp7CgNkcGcVAAAAABoDZGdwGgNkb2caBuCkoeCkqhoJ4KSh4KSq4KSXGhLgpKHgpYDgpKrgpYDgpJzgpYAaCeCkoeClieCklxoM4KSh4KWN4KSw4KSXGghpdjtkO2RwZxoIaXY7ZDtkb2caB2RpcGxvbWEaA2RwcBoDZGFnKkQKBW5vdGVzFWgFPEAaBG5vdGUaCHR1dG9yaWFsGg_gpKjgpYvgpJ_gpY3gpLgaCml2O2Q7bm90ZXMaCWl2O2Q7bm90ZSoKCgNhbmQVAAAAACo8CgRjb2RlFQAAAAAaBWNvZGVzGgZjb2RpbmcaCeCkleCli-CkoRoJaXY7ZDtjb2RlGgppdjtkO2NvZGVzKqcBCgZhZ2VuZGEVyKaEQBoHYWdlbmRhcxoP4KSP4KSc4KWH4KSC4KSfGhLgpI_gpJzgpYfgpILgpKHgpL4aEuCkj-CknOClh-CkguCkuOClgBoP4KSc4KWH4KSC4KSh4KSwGgtpdjtkO2FnZW5kYRoIc2NoZWR1bGUaCHBsYW5uaW5nGghtZWV0aW5ncxoHbWVldGluZxoIY2FsZW5kYXIaB21pbnV0ZXMySWh0dHBzOi8vd3d3LnNjcmliZC5jb20vZG9jdW1lbnQvMTAyMDEyNDcyOC9BZ2VuZGEtYW5kLUFnZW5kYS1Ob3Rlcy1TQU1QTEU6QTxiPkFnZW5kYTwvYj4gYW5kIDxiPkFnZW5kYSBOb3RlczwvYj4gU0FNUExFIHwgUERGIHwgQnVzaW5lc3MgTGF3QqYBVGhlIGRvY3VtZW50IG91dGxpbmVzIHRoZSA8Yj5hZ2VuZGE8L2I-IGZvciB0aGUgQm9hcmQgTWVldGluZyBvZiBhIGNvbXBhbnkgc2NoZWR1bGVkIGZvciAxMDowMCBBTSBhdCBpdHMgcmVnaXN0ZXJlZCBvZmZpY2UuIEl0IGluY2x1ZGVzIHJvdXRpbmUgaXRlbXMgc3VjaCBhcyZuYnNwOy4uLkoDYW5kIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CklodHRwczovL3d3dy5zY3JpYmQuY29tL2RvY3VtZW50LzEwMjAxMjQ3MjgvQWdlbmRhLWFuZC1BZ2VuZGEtTm90ZXMtU0FNUExFEgQaAggAGqEGEgIIABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA-wUIABAAGAAgACp7CgNkcGcVAAAAABoDZGdwGgNkb2caBuCkoeCkqhoJ4KSh4KSq4KSXGhLgpKHgpYDgpKrgpYDgpJzgpYAaCeCkoeClieCklxoM4KSh4KWN4KSw4KSXGghpdjtkO2RwZxoIaXY7ZDtkb2caB2RpcGxvbWEaA2RwcBoDZGFnKkQKBW5vdGVzFWgFPEAaBG5vdGUaCHR1dG9yaWFsGg_gpKjgpYvgpJ_gpY3gpLgaCml2O2Q7bm90ZXMaCWl2O2Q7bm90ZSoKCgNhbmQVAAAAACo8CgRjb2RlFQAAAAAaBWNvZGVzGgZjb2RpbmcaCeCkleCli-CkoRoJaXY7ZDtjb2RlGgppdjtkO2NvZGVzKqcBCgZhZ2VuZGEVyKaEQBoHYWdlbmRhcxoP4KSP4KSc4KWH4KSC4KSfGhLgpI_gpJzgpYfgpILgpKHgpL4aEuCkj-CknOClh-CkguCkuOClgBoP4KSc4KWH4KSC4KSh4KSwGgtpdjtkO2FnZW5kYRoIc2NoZWR1bGUaCHBsYW5uaW5nGghtZWV0aW5ncxoHbWVldGluZxoIY2FsZW5kYXIaB21pbnV0ZXMySWh0dHBzOi8vd3d3LnNjcmliZC5jb20vZG9jdW1lbnQvMTAyMDEyNDcyOC9BZ2VuZGEtYW5kLUFnZW5kYS1Ob3Rlcy1TQU1QTEU6QTxiPkFnZW5kYTwvYj4gYW5kIDxiPkFnZW5kYSBOb3RlczwvYj4gU0FNUExFIHwgUERGIHwgQnVzaW5lc3MgTGF3QqYBVGhlIGRvY3VtZW50IG91dGxpbmVzIHRoZSA8Yj5hZ2VuZGE8L2I-IGZvciB0aGUgQm9hcmQgTWVldGluZyBvZiBhIGNvbXBhbnkgc2NoZWR1bGVkIGZvciAxMDowMCBBTSBhdCBpdHMgcmVnaXN0ZXJlZCBvZmZpY2UuIEl0IGluY2x1ZGVzIHJvdXRpbmUgaXRlbXMgc3VjaCBhcyZuYnNwOy4uLkoDYW5kIgIQAUgAWABoAA",
+      "source": "Scribd"
+    },
+    {
+      "position": 5,
+      "title": "How to make Notes for Coding? Data Structures & Algorithms",
+      "link": "https://www.youtube.com/watch?v=FKVf1E78Wb8",
+      "displayed_link": "21.2 लाख+ व्यू",
+      "date": "4 वर्ष पहले",
+      "thumbnail": "https://serpapi.com/searches/6b17fea5b69cbeba165fd861/images/GctXfOaiQQJePqt3Tw5pg8ZBQJ5Km1mlfYbGMTMx4hA.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Are you worried about placements/internships? Want to prepare for companies like Microsoft, Amazon & Google? Join ALPHA.",
+      "duration": "19:29",
+      "key_moments": [
+        {
+          "time": "01:12",
+          "title": "Why make notes?",
+          "link": "https://www.youtube.com/watch?v=FKVf1E78Wb8&t=72"
+        },
+        {
+          "time": "05:14",
+          "title": "When to make notes?",
+          "link": "https://www.youtube.com/watch?v=FKVf1E78Wb8&t=314"
+        },
+        {
+          "time": "10:06",
+          "title": "Where to make notes?",
+          "link": "https://www.youtube.com/watch?v=FKVf1E78Wb8&t=606"
+        },
+        {
+          "time": "12:24",
+          "title": "How to make notes?",
+          "link": "https://www.youtube.com/watch?v=FKVf1E78Wb8&t=744"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Are you worried about placements/internships? Want to prepare for companies like Microsoft, Amazon & Google? Join ALPHA.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUZLVmYxRTc4V2I4EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUZLVmYxRTc4V2I4EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQHd5189GSPHdjPz6MPRIKN-nQzSdvLdrjD1Q",
+      "source": "YouTube · Apna College"
+    },
+    {
+      "position": 6,
+      "title": "Download Notes & Cheatsheets",
+      "link": "https://www.codewithharry.com/notes",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.codewithharry.com/notes&usg=AOvVaw2wuSDuyq48wPc1PxfaiLOs",
+      "displayed_link": "https://www.codewithharry.com › ...",
+      "favicon": "https://serpapi.com/searches/6b17fea5b69cbeba165fd861/images/GctXfOaiQQJePqt3Tw5pg6owshkjtqJLMq7nJ5Z0A20.png",
+      "snippet": "Download free programming notes, cheatsheets, and handbooks for Python, Java, C, HTML, CSS, JavaScript and more to enhance your coding skills.",
+      "snippet_highlighted_words": [
+        "Download free programming notes, cheatsheets, and handbooks"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Download free programming notes, cheatsheets, and handbooks for Python, Java, C, HTML, CSS, JavaScript and more to enhance your coding skills.",
+          "source_info_link": "https://www.codewithharry.com/notes",
+          "icon": "https://serpapi.com/searches/6b17fea5b69cbeba165fd861/images/GctXfOaiQQJePqt3Tw5pg8P16wHq1ch6xuBNk6169iHnpEtvSxqpYnZmANb8RR1w.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CiNodHRwczovL3d3dy5jb2Rld2l0aGhhcnJ5LmNvbS9ub3RlcxIEGgIIABrgBRICCAEaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQLoFCAAQABgAIAAqewoDZHBnFQAAAAAaA2RncBoDZG9nGgbgpKHgpKoaCeCkoeCkquCklxoS4KSh4KWA4KSq4KWA4KSc4KWAGgngpKHgpYngpJcaDOCkoeCljeCksOCklxoIaXY7ZDtkcGcaCGl2O2Q7ZG9nGgdkaXBsb21hGgNkcHAaA2RhZypECgVub3RlcxVIQm5AGgRub3RlGgh0dXRvcmlhbBoP4KSo4KWL4KSf4KWN4KS4GgppdjtkO25vdGVzGglpdjtkO25vdGUqCgoDYW5kFQAAAAAqPAoEY29kZRUAAAA_GgVjb2RlcxoGY29kaW5nGgngpJXgpYvgpKEaCWl2O2Q7Y29kZRoKaXY7ZDtjb2RlcyqnAQoGYWdlbmRhFQAAAAAaB2FnZW5kYXMaD-Ckj-CknOClh-CkguCknxoS4KSP4KSc4KWH4KSC4KSh4KS-GhLgpI_gpJzgpYfgpILgpLjgpYAaD-CknOClh-CkguCkoeCksBoLaXY7ZDthZ2VuZGEaCHNjaGVkdWxlGghwbGFubmluZxoIbWVldGluZ3MaB21lZXRpbmcaCGNhbGVuZGFyGgdtaW51dGVzMiNodHRwczovL3d3dy5jb2Rld2l0aGhhcnJ5LmNvbS9ub3Rlczo3RG93bmxvYWQgPGI-Tm90ZXM8L2I-ICZhbXA7IENoZWF0c2hlZXRzIHwgQ29kZVdpdGhIYXJyeUKVATxiPkRvd25sb2FkIGZyZWUgcHJvZ3JhbW1pbmcgbm90ZXMsIGNoZWF0c2hlZXRzLCBhbmQgaGFuZGJvb2tzPC9iPiBmb3IgUHl0aG9uLCBKYXZhLCBDLCBIVE1MLCBDU1MsIEphdmFTY3JpcHQgYW5kIG1vcmUgdG8gZW5oYW5jZSB5b3VyIGNvZGluZyBza2lsbHMuSgNhbmQiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CiNodHRwczovL3d3dy5jb2Rld2l0aGhhcnJ5LmNvbS9ub3RlcxIEGgIIABrgBRICCAEaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQLoFCAAQABgAIAAqewoDZHBnFQAAAAAaA2RncBoDZG9nGgbgpKHgpKoaCeCkoeCkquCklxoS4KSh4KWA4KSq4KWA4KSc4KWAGgngpKHgpYngpJcaDOCkoeCljeCksOCklxoIaXY7ZDtkcGcaCGl2O2Q7ZG9nGgdkaXBsb21hGgNkcHAaA2RhZypECgVub3RlcxVIQm5AGgRub3RlGgh0dXRvcmlhbBoP4KSo4KWL4KSf4KWN4KS4GgppdjtkO25vdGVzGglpdjtkO25vdGUqCgoDYW5kFQAAAAAqPAoEY29kZRUAAAA_GgVjb2RlcxoGY29kaW5nGgngpJXgpYvgpKEaCWl2O2Q7Y29kZRoKaXY7ZDtjb2RlcyqnAQoGYWdlbmRhFQAAAAAaB2FnZW5kYXMaD-Ckj-CknOClh-CkguCknxoS4KSP4KSc4KWH4KSC4KSh4KS-GhLgpI_gpJzgpYfgpILgpLjgpYAaD-CknOClh-CkguCkoeCksBoLaXY7ZDthZ2VuZGEaCHNjaGVkdWxlGghwbGFubmluZxoIbWVldGluZ3MaB21lZXRpbmcaCGNhbGVuZGFyGgdtaW51dGVzMiNodHRwczovL3d3dy5jb2Rld2l0aGhhcnJ5LmNvbS9ub3Rlczo3RG93bmxvYWQgPGI-Tm90ZXM8L2I-ICZhbXA7IENoZWF0c2hlZXRzIHwgQ29kZVdpdGhIYXJyeUKVATxiPkRvd25sb2FkIGZyZWUgcHJvZ3JhbW1pbmcgbm90ZXMsIGNoZWF0c2hlZXRzLCBhbmQgaGFuZGJvb2tzPC9iPiBmb3IgUHl0aG9uLCBKYXZhLCBDLCBIVE1MLCBDU1MsIEphdmFTY3JpcHQgYW5kIG1vcmUgdG8gZW5oYW5jZSB5b3VyIGNvZGluZyBza2lsbHMuSgNhbmQiAhABSABYAGgA",
+      "source": "CodeWithHarry"
+    },
+    {
+      "position": 7,
+      "title": "AGENDA",
+      "link": "https://brill.com/fileasset/downloads_static/static_investorrelations_brill_agenda_egm_14_december_2022.pdf?srsltid=AY6E963HACM_9GEwLAasVtOXRIO1hLeXCso7qsv_4RMhjcj_1pySdItg",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://brill.com/fileasset/downloads_static/static_investorrelations_brill_agenda_egm_14_december_2022.pdf?srsltid=AY6E963HACM_9GEwLAasVtOXRIO1hLeXCso7qsv_4RMhjcj_1pySdItg&usg=AOvVaw2-rm7MaTl2osrcOa8A4XFk",
+      "displayed_link": "https://brill.com › fileasset › downloads_static › static_in...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEVHcEwBEzcBEzcBEzcBEzcBEzcBEzcBEzcBEzcBEzcBEzcBEzf___8AACwAACG7vcIADTSnqbAABzIAAA5OU2Q6P1VmaXfx8fMgJ0NzdoN-gYycnqaxs7mJi5XIyc7e3-LqnI5eAAAAC3RSTlMATMnCoRX3j-cMRcI-6WwAAAFKSURBVDiNhZPbsoMgDEW1WtETiRTEa7X__5cNiPFymOl-aEdYk4SdJEkOpeJRApQPkSYRPXM4KX_e7wXcJC7XVQlaOWmS2oiyOoWnb2sHkm1bCwa1RzhNBaDbvj60ttITewwqHTQaQlaDZngTMnmivNSHTV2_6FwZR0jFlVZwBUANBIySy8jvABjOATkBEAW6DYAk-fsHKE0AhtP0sJABXLgEV2Z2AVBKtFTBHgAe3gQGmq5bmvql-J6sKM5A7f38vC0TxRWYycnW-TQjA5cUrkiNLRGL3FNkdyAkCyGyyDNBdgSEhoqIUdT7w8o0ZrUHrA5WR5olZ3qv8Yd5rN0Se_a64oFRaD5kkUEyomcfBI-csus2lL37W4OT5TG0aljGjjRO02gxTDUPrRt7JZ20_9nfddquig0_dF6c36vngvxYXie3_kVxW_8vgz8pYQ6zqSkAAAAASUVORK5CYII.png",
+      "date": "14 दिस॰ 2022",
+      "snippet": "Explanatory notes to the agenda of the Extraordinary General Meeting of Shareholders of ... 2:142 paragraph 3 of the Dutch Civil Code is included ...",
+      "snippet_highlighted_words": [
+        "notes",
+        "agenda",
+        "Code"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "पेज": 8
+          },
+          "extensions": [
+            "8 पेज"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Explanatory notes to the agenda of the Extraordinary General Meeting of Shareholders of ... 2:142 paragraph 3 of the Dutch Civil Code is included ...",
+          "source_info_link": "https://brill.com/fileasset/downloads_static/static_investorrelations_brill_agenda_egm_14_december_2022.pdf?srsltid=AY6E963HACM_9GEwLAasVtOXRIO1hLeXCso7qsv_4RMhjcj_1pySdItg",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEVHcEwBEzcBEzcBEzcBEzcBEzcBEzcBEzcBEzcBEzcBEzcBEzf___8AACwAACG7vcIADTSnqbAABzIAAA5OU2Q6P1VmaXfx8fMgJ0NzdoN-gYycnqaxs7mJi5XIyc7e3-LqnI5eAAAAC3RSTlMATMnCoRX3j-cMRcI-6WwAAAFKSURBVDiNhZPbsoMgDEW1WtETiRTEa7X__5cNiPFymOl-aEdYk4SdJEkOpeJRApQPkSYRPXM4KX_e7wXcJC7XVQlaOWmS2oiyOoWnb2sHkm1bCwa1RzhNBaDbvj60ttITewwqHTQaQlaDZngTMnmivNSHTV2_6FwZR0jFlVZwBUANBIySy8jvABjOATkBEAW6DYAk-fsHKE0AhtP0sJABXLgEV2Z2AVBKtFTBHgAe3gQGmq5bmvql-J6sKM5A7f38vC0TxRWYycnW-TQjA5cUrkiNLRGL3FNkdyAkCyGyyDNBdgSEhoqIUdT7w8o0ZrUHrA5WR5olZ3qv8Yd5rN0Se_a64oFRaD5kkUEyomcfBI-csus2lL37W4OT5TG0aljGjjRO02gxTDUPrRt7JZ20_9nfddquig0_dF6c36vngvxYXie3_kVxW_8vgz8pYQ6zqSkAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CqwBaHR0cHM6Ly9icmlsbC5jb20vZmlsZWFzc2V0L2Rvd25sb2Fkc19zdGF0aWMvc3RhdGljX2ludmVzdG9ycmVsYXRpb25zX2JyaWxsX2FnZW5kYV9lZ21fMTRfZGVjZW1iZXJfMjAyMi5wZGY_c3JzbHRpZD1BWTZFOTYzSEFDTV85R0V3TEFhc1Z0T1hSSU8xaExlWENzbzdxc3ZfNFJNaGpjal8xcHlTZEl0ZxIEGgIIABqeBhIAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkD6BQgAEAAYACAAKnsKA2RwZxXpyXI9GgNkZ3AaA2RvZxoG4KSh4KSqGgngpKHgpKrgpJcaEuCkoeClgOCkquClgOCknOClgBoJ4KSh4KWJ4KSXGgzgpKHgpY3gpLDgpJcaCGl2O2Q7ZHBnGghpdjtkO2RvZxoHZGlwbG9tYRoDZHBwGgNkYWcqRAoFbm90ZXMVeip0PxoEbm90ZRoIdHV0b3JpYWwaD-CkqOCli-Ckn-CljeCkuBoKaXY7ZDtub3RlcxoJaXY7ZDtub3RlKgoKA2FuZBUAAAAAKjwKBGNvZGUV--TDPhoFY29kZXMaBmNvZGluZxoJ4KSV4KWL4KShGglpdjtkO2NvZGUaCml2O2Q7Y29kZXMqpwEKBmFnZW5kYRW9t0JAGgdhZ2VuZGFzGg_gpI_gpJzgpYfgpILgpJ8aEuCkj-CknOClh-CkguCkoeCkvhoS4KSP4KSc4KWH4KSC4KS44KWAGg_gpJzgpYfgpILgpKHgpLAaC2l2O2Q7YWdlbmRhGghzY2hlZHVsZRoIcGxhbm5pbmcaCG1lZXRpbmdzGgdtZWV0aW5nGghjYWxlbmRhchoHbWludXRlczJraHR0cHM6Ly9icmlsbC5jb20vZmlsZWFzc2V0L2Rvd25sb2Fkc19zdGF0aWMvc3RhdGljX2ludmVzdG9ycmVsYXRpb25zX2JyaWxsX2FnZW5kYV9lZ21fMTRfZGVjZW1iZXJfMjAyMi5wZGY6FTxiPkFHRU5EQTwvYj4gLSBCcmlsbEKvAUV4cGxhbmF0b3J5IDxiPm5vdGVzPC9iPiB0byB0aGUgPGI-YWdlbmRhPC9iPiBvZiB0aGUgRXh0cmFvcmRpbmFyeSBHZW5lcmFsIE1lZXRpbmcgb2YgU2hhcmVob2xkZXJzIG9mIC4uLiAyOjE0MiBwYXJhZ3JhcGggMyBvZiB0aGUgRHV0Y2ggQ2l2aWwgPGI-Q29kZTwvYj4gaXMgaW5jbHVkZWQmbmJzcDsuLi5KA2FuZCICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CqwBaHR0cHM6Ly9icmlsbC5jb20vZmlsZWFzc2V0L2Rvd25sb2Fkc19zdGF0aWMvc3RhdGljX2ludmVzdG9ycmVsYXRpb25zX2JyaWxsX2FnZW5kYV9lZ21fMTRfZGVjZW1iZXJfMjAyMi5wZGY_c3JzbHRpZD1BWTZFOTYzSEFDTV85R0V3TEFhc1Z0T1hSSU8xaExlWENzbzdxc3ZfNFJNaGpjal8xcHlTZEl0ZxIEGgIIABqeBhIAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkD6BQgAEAAYACAAKnsKA2RwZxXpyXI9GgNkZ3AaA2RvZxoG4KSh4KSqGgngpKHgpKrgpJcaEuCkoeClgOCkquClgOCknOClgBoJ4KSh4KWJ4KSXGgzgpKHgpY3gpLDgpJcaCGl2O2Q7ZHBnGghpdjtkO2RvZxoHZGlwbG9tYRoDZHBwGgNkYWcqRAoFbm90ZXMVeip0PxoEbm90ZRoIdHV0b3JpYWwaD-CkqOCli-Ckn-CljeCkuBoKaXY7ZDtub3RlcxoJaXY7ZDtub3RlKgoKA2FuZBUAAAAAKjwKBGNvZGUV--TDPhoFY29kZXMaBmNvZGluZxoJ4KSV4KWL4KShGglpdjtkO2NvZGUaCml2O2Q7Y29kZXMqpwEKBmFnZW5kYRW9t0JAGgdhZ2VuZGFzGg_gpI_gpJzgpYfgpILgpJ8aEuCkj-CknOClh-CkguCkoeCkvhoS4KSP4KSc4KWH4KSC4KS44KWAGg_gpJzgpYfgpILgpKHgpLAaC2l2O2Q7YWdlbmRhGghzY2hlZHVsZRoIcGxhbm5pbmcaCG1lZXRpbmdzGgdtZWV0aW5nGghjYWxlbmRhchoHbWludXRlczJraHR0cHM6Ly9icmlsbC5jb20vZmlsZWFzc2V0L2Rvd25sb2Fkc19zdGF0aWMvc3RhdGljX2ludmVzdG9ycmVsYXRpb25zX2JyaWxsX2FnZW5kYV9lZ21fMTRfZGVjZW1iZXJfMjAyMi5wZGY6FTxiPkFHRU5EQTwvYj4gLSBCcmlsbEKvAUV4cGxhbmF0b3J5IDxiPm5vdGVzPC9iPiB0byB0aGUgPGI-YWdlbmRhPC9iPiBvZiB0aGUgRXh0cmFvcmRpbmFyeSBHZW5lcmFsIE1lZXRpbmcgb2YgU2hhcmVob2xkZXJzIG9mIC4uLiAyOjE0MiBwYXJhZ3JhcGggMyBvZiB0aGUgRHV0Y2ggQ2l2aWwgPGI-Q29kZTwvYj4gaXMgaW5jbHVkZWQmbmJzcDsuLi5KA2FuZCICEAFIAFgAaAA",
+      "source": "Brill"
+    },
+    {
+      "position": 8,
+      "title": "Agenda Format - Design Thinking - Unix Programming",
+      "link": "https://www.studocu.com/in/document/dr-ambedkar-institute-of-technology/unix-programming/agenda-format-design-thinking/97345537",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.studocu.com/in/document/dr-ambedkar-institute-of-technology/unix-programming/agenda-format-design-thinking/97345537&usg=AOvVaw2dT-iBJTbjPaQrX3ESJHg9",
+      "displayed_link": "https://www.studocu.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAx0lEQVR4AWLgwgOIkwRwRYYwDMJQED3vPd7PzJsmqGrMvJg36FrMRBM8bt7g7SwKUz2POvIDP_R4rnm99Pc-Lu4SaNPnIPdQiVh40aCW6FmxShKRNZPKIrKrJVoKMi2SuAWSzDTmPBr5NwTglty8hgdZIm5vvvz6RrKHTju5nO0U4TJef_dGCrQh4JBPGgHS7Rsnf5MJ1VbCsJ5_-dLIkH0udDRpgEKQZEdHpzUwiYwqVzrSkIGGjnTrxYwHOdVb2Yc7bZKf4gGEMhNcLfOWrgAAAABJRU5ErkJggg.png",
+      "snippet": "Agenda Format - Design Thinking · Course: Unix Programming (18cs64) · University: Dr. Ambedkar Institute of Technology · Preview text · Meeting Agenda & Notes.",
+      "snippet_highlighted_words": [
+        "Agenda Format - Design Thinking"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agenda Format - Design Thinking · Course: Unix Programming (18cs64) · University: Dr. Ambedkar Institute of Technology · Preview text · Meeting Agenda & Notes.",
+          "source_info_link": "https://www.studocu.com/in/document/dr-ambedkar-institute-of-technology/unix-programming/agenda-format-design-thinking/97345537",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAx0lEQVR4AWLgwgOIkwRwRYYwDMJQED3vPd7PzJsmqGrMvJg36FrMRBM8bt7g7SwKUz2POvIDP_R4rnm99Pc-Lu4SaNPnIPdQiVh40aCW6FmxShKRNZPKIrKrJVoKMi2SuAWSzDTmPBr5NwTglty8hgdZIm5vvvz6RrKHTju5nO0U4TJef_dGCrQh4JBPGgHS7Rsnf5MJ1VbCsJ5_-dLIkH0udDRpgEKQZEdHpzUwiYwqVzrSkIGGjnTrxYwHOdVb2Yc7bZKf4gGEMhNcLfOWrgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=Cn9odHRwczovL3d3dy5zdHVkb2N1LmNvbS9pbi9kb2N1bWVudC9kci1hbWJlZGthci1pbnN0aXR1dGUtb2YtdGVjaG5vbG9neS91bml4LXByb2dyYW1taW5nL2FnZW5kYS1mb3JtYXQtZGVzaWduLXRoaW5raW5nLzk3MzQ1NTM3EgQaAggAGvcGEgAaACIAKgAyBggBEgJpbjoAQgQIAhAjSgBaAHIAegCCQNMGCAAQABgAIAAqewoDZHBnFQAAAAAaA2RncBoDZG9nGgbgpKHgpKoaCeCkoeCkquCklxoS4KSh4KWA4KSq4KWA4KSc4KWAGgngpKHgpYngpJcaDOCkoeCljeCksOCklxoIaXY7ZDtkcGcaCGl2O2Q7ZG9nGgdkaXBsb21hGgNkcHAaA2RhZypECgVub3RlcxV0GEpAGgRub3RlGgh0dXRvcmlhbBoP4KSo4KWL4KSf4KWN4KS4GgppdjtkO25vdGVzGglpdjtkO25vdGUqCgoDYW5kFQAAAAAqPAoEY29kZRXea-o-GgVjb2RlcxoGY29kaW5nGgngpJXgpYvgpKEaCWl2O2Q7Y29kZRoKaXY7ZDtjb2RlcyqnAQoGYWdlbmRhFfpWekAaB2FnZW5kYXMaD-Ckj-CknOClh-CkguCknxoS4KSP4KSc4KWH4KSC4KSh4KS-GhLgpI_gpJzgpYfgpILgpLjgpYAaD-CknOClh-CkguCkoeCksBoLaXY7ZDthZ2VuZGEaCHNjaGVkdWxlGghwbGFubmluZxoIbWVldGluZ3MaB21lZXRpbmcaCGNhbGVuZGFyGgdtaW51dGVzMn9odHRwczovL3d3dy5zdHVkb2N1LmNvbS9pbi9kb2N1bWVudC9kci1hbWJlZGthci1pbnN0aXR1dGUtb2YtdGVjaG5vbG9neS91bml4LXByb2dyYW1taW5nL2FnZW5kYS1mb3JtYXQtZGVzaWduLXRoaW5raW5nLzk3MzQ1NTM3OkM8Yj5BZ2VuZGE8L2I-IEZvcm1hdCAtIERlc2lnbiBUaGlua2luZyAtIFVuaXggUHJvZ3JhbW1pbmcgLSBTdHVkb2N1QsYBPGI-QWdlbmRhIEZvcm1hdCAtIERlc2lnbiBUaGlua2luZzwvYj4gJm1pZGRvdDsgQ291cnNlOiBVbml4IFByb2dyYW1taW5nICgxOGNzNjQpICZtaWRkb3Q7IFVuaXZlcnNpdHk6IERyLiBBbWJlZGthciBJbnN0aXR1dGUgb2YgVGVjaG5vbG9neSAmbWlkZG90OyBQcmV2aWV3IHRleHQgJm1pZGRvdDsgTWVldGluZyBBZ2VuZGEgJmFtcDsgTm90ZXMuSgNhbmQiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=Cn9odHRwczovL3d3dy5zdHVkb2N1LmNvbS9pbi9kb2N1bWVudC9kci1hbWJlZGthci1pbnN0aXR1dGUtb2YtdGVjaG5vbG9neS91bml4LXByb2dyYW1taW5nL2FnZW5kYS1mb3JtYXQtZGVzaWduLXRoaW5raW5nLzk3MzQ1NTM3EgQaAggAGvcGEgAaACIAKgAyBggBEgJpbjoAQgQIAhAjSgBaAHIAegCCQNMGCAAQABgAIAAqewoDZHBnFQAAAAAaA2RncBoDZG9nGgbgpKHgpKoaCeCkoeCkquCklxoS4KSh4KWA4KSq4KWA4KSc4KWAGgngpKHgpYngpJcaDOCkoeCljeCksOCklxoIaXY7ZDtkcGcaCGl2O2Q7ZG9nGgdkaXBsb21hGgNkcHAaA2RhZypECgVub3RlcxV0GEpAGgRub3RlGgh0dXRvcmlhbBoP4KSo4KWL4KSf4KWN4KS4GgppdjtkO25vdGVzGglpdjtkO25vdGUqCgoDYW5kFQAAAAAqPAoEY29kZRXea-o-GgVjb2RlcxoGY29kaW5nGgngpJXgpYvgpKEaCWl2O2Q7Y29kZRoKaXY7ZDtjb2RlcyqnAQoGYWdlbmRhFfpWekAaB2FnZW5kYXMaD-Ckj-CknOClh-CkguCknxoS4KSP4KSc4KWH4KSC4KSh4KS-GhLgpI_gpJzgpYfgpILgpLjgpYAaD-CknOClh-CkguCkoeCksBoLaXY7ZDthZ2VuZGEaCHNjaGVkdWxlGghwbGFubmluZxoIbWVldGluZ3MaB21lZXRpbmcaCGNhbGVuZGFyGgdtaW51dGVzMn9odHRwczovL3d3dy5zdHVkb2N1LmNvbS9pbi9kb2N1bWVudC9kci1hbWJlZGthci1pbnN0aXR1dGUtb2YtdGVjaG5vbG9neS91bml4LXByb2dyYW1taW5nL2FnZW5kYS1mb3JtYXQtZGVzaWduLXRoaW5raW5nLzk3MzQ1NTM3OkM8Yj5BZ2VuZGE8L2I-IEZvcm1hdCAtIERlc2lnbiBUaGlua2luZyAtIFVuaXggUHJvZ3JhbW1pbmcgLSBTdHVkb2N1QsYBPGI-QWdlbmRhIEZvcm1hdCAtIERlc2lnbiBUaGlua2luZzwvYj4gJm1pZGRvdDsgQ291cnNlOiBVbml4IFByb2dyYW1taW5nICgxOGNzNjQpICZtaWRkb3Q7IFVuaXZlcnNpdHk6IERyLiBBbWJlZGthciBJbnN0aXR1dGUgb2YgVGVjaG5vbG9neSAmbWlkZG90OyBQcmV2aWV3IHRleHQgJm1pZGRvdDsgTWVldGluZyBBZ2VuZGEgJmFtcDsgTm90ZXMuSgNhbmQiAhABSABYAGgA",
+      "source": "Studocu"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.co.in/search?q='DPG+Notes'+and+'Code+Agenda'&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDi5Di-i_PIKemg7tpSyuGV0dwdP1g:1796734629769&ei=pf4Xa52-Lu6J9u8PjZen8AM&start=10&sa=N&sstk=AYl2yk-LtJ3kON3kenjjX53RCNF91qxHPPW4nZghuvH10jn__52ERnq_8AuHUOzlnHEBW0GU5TcvEm2blURnWRGEhwDPe685WsRzvQ&ved=2ahUKEwjdpPOK7sOYAxXuhP0HHY3LCT4Q8NMDegQIJRAW",
+    "other_pages": {
+      "2": "https://www.google.co.in/search?q='DPG+Notes'+and+'Code+Agenda'&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDi5Di-i_PIKemg7tpSyuGV0dwdP1g:1796734629769&ei=pf4Xa52-Lu6J9u8PjZen8AM&start=10&sa=N&sstk=AYl2yk-LtJ3kON3kenjjX53RCNF91qxHPPW4nZghuvH10jn__52ERnq_8AuHUOzlnHEBW0GU5TcvEm2blURnWRGEhwDPe685WsRzvQ&ved=2ahUKEwjdpPOK7sOYAxXuhP0HHY3LCT4Q8tMDegQIJRAE",
+      "3": "https://www.google.co.in/search?q='DPG+Notes'+and+'Code+Agenda'&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDi5Di-i_PIKemg7tpSyuGV0dwdP1g:1796734629769&ei=pf4Xa52-Lu6J9u8PjZen8AM&start=20&sa=N&sstk=AYl2yk-LtJ3kON3kenjjX53RCNF91qxHPPW4nZghuvH10jn__52ERnq_8AuHUOzlnHEBW0GU5TcvEm2blURnWRGEhwDPe685WsRzvQ&ved=2ahUKEwjdpPOK7sOYAxXuhP0HHY3LCT4Q8tMDegQIJRAG",
+      "4": "https://www.google.co.in/search?q='DPG+Notes'+and+'Code+Agenda'&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDi5Di-i_PIKemg7tpSyuGV0dwdP1g:1796734629769&ei=pf4Xa52-Lu6J9u8PjZen8AM&start=30&sa=N&sstk=AYl2yk-LtJ3kON3kenjjX53RCNF91qxHPPW4nZghuvH10jn__52ERnq_8AuHUOzlnHEBW0GU5TcvEm2blURnWRGEhwDPe685WsRzvQ&ved=2ahUKEwjdpPOK7sOYAxXuhP0HHY3LCT4Q8tMDegQIJRAI",
+      "5": "https://www.google.co.in/search?q='DPG+Notes'+and+'Code+Agenda'&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDi5Di-i_PIKemg7tpSyuGV0dwdP1g:1796734629769&ei=pf4Xa52-Lu6J9u8PjZen8AM&start=40&sa=N&sstk=AYl2yk-LtJ3kON3kenjjX53RCNF91qxHPPW4nZghuvH10jn__52ERnq_8AuHUOzlnHEBW0GU5TcvEm2blURnWRGEhwDPe685WsRzvQ&ved=2ahUKEwjdpPOK7sOYAxXuhP0HHY3LCT4Q8tMDegQIJRAK",
+      "6": "https://www.google.co.in/search?q='DPG+Notes'+and+'Code+Agenda'&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDi5Di-i_PIKemg7tpSyuGV0dwdP1g:1796734629769&ei=pf4Xa52-Lu6J9u8PjZen8AM&start=50&sa=N&sstk=AYl2yk-LtJ3kON3kenjjX53RCNF91qxHPPW4nZghuvH10jn__52ERnq_8AuHUOzlnHEBW0GU5TcvEm2blURnWRGEhwDPe685WsRzvQ&ved=2ahUKEwjdpPOK7sOYAxXuhP0HHY3LCT4Q8tMDegQIJRAM",
+      "7": "https://www.google.co.in/search?q='DPG+Notes'+and+'Code+Agenda'&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDi5Di-i_PIKemg7tpSyuGV0dwdP1g:1796734629769&ei=pf4Xa52-Lu6J9u8PjZen8AM&start=60&sa=N&sstk=AYl2yk-LtJ3kON3kenjjX53RCNF91qxHPPW4nZghuvH10jn__52ERnq_8AuHUOzlnHEBW0GU5TcvEm2blURnWRGEhwDPe685WsRzvQ&ved=2ahUKEwjdpPOK7sOYAxXuhP0HHY3LCT4Q8tMDegQIJRAO",
+      "8": "https://www.google.co.in/search?q='DPG+Notes'+and+'Code+Agenda'&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDi5Di-i_PIKemg7tpSyuGV0dwdP1g:1796734629769&ei=pf4Xa52-Lu6J9u8PjZen8AM&start=70&sa=N&sstk=AYl2yk-LtJ3kON3kenjjX53RCNF91qxHPPW4nZghuvH10jn__52ERnq_8AuHUOzlnHEBW0GU5TcvEm2blURnWRGEhwDPe685WsRzvQ&ved=2ahUKEwjdpPOK7sOYAxXuhP0HHY3LCT4Q8tMDegQIJRAQ",
+      "9": "https://www.google.co.in/search?q='DPG+Notes'+and+'Code+Agenda'&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDi5Di-i_PIKemg7tpSyuGV0dwdP1g:1796734629769&ei=pf4Xa52-Lu6J9u8PjZen8AM&start=80&sa=N&sstk=AYl2yk-LtJ3kON3kenjjX53RCNF91qxHPPW4nZghuvH10jn__52ERnq_8AuHUOzlnHEBW0GU5TcvEm2blURnWRGEhwDPe685WsRzvQ&ved=2ahUKEwjdpPOK7sOYAxXuhP0HHY3LCT4Q8tMDegQIJRAS",
+      "10": "https://www.google.co.in/search?q='DPG+Notes'+and+'Code+Agenda'&sca_esv=c3ed7481a01652db&gl=in&hl=hi&sxsrf=AKL5yDi5Di-i_PIKemg7tpSyuGV0dwdP1g:1796734629769&ei=pf4Xa52-Lu6J9u8PjZen8AM&start=90&sa=N&sstk=AYl2yk-LtJ3kON3kenjjX53RCNF91qxHPPW4nZghuvH10jn__52ERnq_8AuHUOzlnHEBW0GU5TcvEm2blURnWRGEhwDPe685WsRzvQ&ved=2ahUKEwjdpPOK7sOYAxXuhP0HHY3LCT4Q8tMDegQIJRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=%27DPG+Notes%27+and+%27Code+Agenda%27&start=90"
+    }
+  }
+}

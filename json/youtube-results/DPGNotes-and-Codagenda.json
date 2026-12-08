@@ -1,0 +1,140 @@
+{
+  "search_metadata": {
+    "id": "6b17fe12fde81258c2314020",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/-9ylPzn4vQirhF7fn2k8oNY-I8xg4OrqxOHnMa16Ttw/6b17fe12fde81258c2314020.json",
+    "markdown_endpoint": "https://serpapi.com/searches/-9ylPzn4vQirhF7fn2k8oNY-I8xg4OrqxOHnMa16Ttw/6b17fe12fde81258c2314020.md",
+    "created_at": "2026-12-08 12:54:42 UTC",
+    "processed_at": "2026-12-08 12:54:42 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=DPGNotes+and+Codagenda",
+    "raw_html_file": "https://serpapi.com/searches/-9ylPzn4vQirhF7fn2k8oNY-I8xg4OrqxOHnMa16Ttw/6b17fe12fde81258c2314020.html",
+    "total_time_taken": 1.18
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "DPGNotes and Codagenda"
+  },
+  "search_information": {
+    "total_results": 387,
+    "video_results_state": "Results for exact spelling"
+  },
+  "video_results": [
+    {
+      "position_on_page": 1,
+      "title": "Codagenda v2.1 × DPGNotes | Codagenda Demo   Creating DPGNotes Intro Page",
+      "link": "https://www.youtube.com/watch?v=6TtLjcYOtKU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=6TtLjcYOtKU",
+      "video_id": "6TtLjcYOtKU",
+      "channel": {
+        "name": "Akshat Network Hub",
+        "channel_id": "UCozMqa45Jg_APLyFhVlxoSg",
+        "link": "https://www.youtube.com/@AkshatNetworkHub",
+        "thumbnail": "https://yt3.ggpht.com/HpHt-TEoVhzL2_hEEGKX8yKwhB53Dx7PiT56ePq5AKlDeBuYEoaN6JbUH48ZhU1dKzxZxT2A9A=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1d ago",
+      "views": 4,
+      "length": "2:29",
+      "description": "Explore my practical experience with Codagenda v2.1, an AI-assisted frontend development environment, through a website ...",
+      "extensions": [
+        "New"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/6TtLjcYOtKU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqu49nUPhJIG-9cChqX1Ue7hS8aQ",
+        "rich": "https://i.ytimg.com/an_webp/6TtLjcYOtKU/mqdefault_6s.webp?du=3000&sqp=CLnl39gG&rs=AOn4CLBq9TncHJiOEB8SXO9lkjok4es-1g"
+      }
+    },
+    {
+      "position_on_page": 3,
+      "title": "Building the DPGNotes Legal Center | Enterprise Documentation Portal (HTML, CSS & JavaScript)",
+      "link": "https://www.youtube.com/watch?v=lvmXZwtEQ2I",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=lvmXZwtEQ2I",
+      "video_id": "lvmXZwtEQ2I",
+      "channel": {
+        "name": "Akshat Network Hub",
+        "channel_id": "UCozMqa45Jg_APLyFhVlxoSg",
+        "link": "https://www.youtube.com/@AkshatNetworkHub",
+        "thumbnail": "https://yt3.ggpht.com/HpHt-TEoVhzL2_hEEGKX8yKwhB53Dx7PiT56ePq5AKlDeBuYEoaN6JbUH48ZhU1dKzxZxT2A9A=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4mo ago",
+      "views": 15,
+      "length": "1:17",
+      "description": "Welcome to the DPGNotes Legal Center Showcase. In this video, I present the complete Legal Documentation Center developed ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/lvmXZwtEQ2I/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAvMt5BT0aHNoW3HfcOwUGhZ5C3Ig",
+        "rich": "https://i.ytimg.com/an_webp/lvmXZwtEQ2I/mqdefault_6s.webp?du=3000&sqp=CMjr39gG&rs=AOn4CLBqmuhcSh_vZ_ImwQJrc9T4x7okGQ"
+      }
+    },
+    {
+      "position_on_page": 5,
+      "title": "Quantum Student Profile Creating Using Codagenda AI",
+      "link": "https://www.youtube.com/watch?v=WO5P3XRYI70",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&v=WO5P3XRYI70",
+      "video_id": "WO5P3XRYI70",
+      "channel": {
+        "name": "Akshat Network Hub",
+        "channel_id": "UCozMqa45Jg_APLyFhVlxoSg",
+        "link": "https://www.youtube.com/@AkshatNetworkHub",
+        "thumbnail": "https://yt3.ggpht.com/HpHt-TEoVhzL2_hEEGKX8yKwhB53Dx7PiT56ePq5AKlDeBuYEoaN6JbUH48ZhU1dKzxZxT2A9A=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5mo ago",
+      "views": 21,
+      "length": "0:53",
+      "description": "Learn how I test my Codagenda AI to test his code generation practices. I had ask codagenda to generate a Student Profile Page ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/WO5P3XRYI70/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBNN3nZOz6TXylHpdEYKxyRk1AzyQ",
+        "rich": "https://i.ytimg.com/an_webp/WO5P3XRYI70/mqdefault_6s.webp?du=3000&sqp=CK7B39gG&rs=AOn4CLD9EURzfikaxiZ0oczp-3Q2cxFLHA"
+      }
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 2,
+      "title": "Codagenda",
+      "link": "https://www.youtube.com/playlist?list=PLSvF1rqBbUP8",
+      "channel": {
+        "name": "Akshat Network Hub",
+        "channel_id": "UCozMqa45Jg_APLyFhVlxoSg",
+        "link": "https://www.youtube.com/@AkshatNetworkHub"
+      },
+      "videos": [
+        {
+          "title": "Codagenda v2.1 × DPGNotes | Codagenda Demo   Creating DPGNotes Intro Page",
+          "length": "2:29",
+          "link": "https://www.youtube.com/watch?v=6TtLjcYOtKU&list=PLSvF1rqBbUP8"
+        },
+        {
+          "title": "Building a Expense Tracker using Codagenda AI and a proper prompt",
+          "length": "1:28",
+          "link": "https://www.youtube.com/watch?v=bkftNvwpOqY&list=PLSvF1rqBbUP8"
+        }
+      ],
+      "video_count": 11,
+      "thumbnail": "https://i.ytimg.com/vi/6TtLjcYOtKU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBK0ulOuS9s-4em-919OnVzukLKOw"
+    }
+  ],
+  "ads_results": [
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CEf7JEv4Xa-idFtGU0vAPjpW98QzQyae6iwGQmufQ2xawkB8QASAAYMm-uYfgo7QQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSiAk_Qn69kzSKtaQxPnOdtiULi68UVB8XUVAvOBNTWtJY_qCutOHLjsMHYepI7kscwhvz46KUKP-FPveVvdpmg1kSkeri0zLFO12I527EksF5YZBGi4HZkNreX6ArwtZi5egWeaHuC2jilTvELz3jBQEw1ODPZsDQeSyPE66WURFtiGZgK_ZVS41FqIinMg64DII9AHgvHcAkZSDWvSBhQ1Y8QCbYRNf7QRAjwXd6IV_jjPAaBh9M-33iuESFUkARIA7qY0BF9urP2Kkt4ikGSdUc3Rk5OfOMPT9gD6qnAYEM6Nw03S9REkjfJMiNJ1u06Wa9RzDw4xJz_wHHpACVrx6GnndJPMIIDdMhAWpuRGGhDDxInxPnQGKMDk4RWr-wze0oIiAWo7P-0W5IFBwgTeJaP6ymgBm6AB-b68SmQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB_nTsQKoB8nasQKoB6ngsQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYqNXOxO3DmANgAZoJYGh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9tebEJzmXpcLYBvUvICQDICYoCmAsBugs6CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWF0bNALEtIMAhAB2gwmCgsQwK73kJG5xImtARICAQMaDRio7P-0WyCF0cyn8QVAAUoCEB-aDQESqg0CVVPIDQHSDbsCaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215P3V0bV9jYW1wYWlnbj1HLURlbWFuZF9HZW4tQU1FUi1OQS1TZWFyY2gtRU4tUmV0YXJnZXRpbmctU0xHX01RTC1YJnV0bV9jb250ZW50PVF1aWNrLVF1ZXN0aW9uLVZpZXdlcnMmdXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1jcGMmZGV2aWNlPWMmdXRtX3Rlcm09JnV0bV9pZD03MDFWdjAwMDAwaDlaWXNJQU0mZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NTM4NzczMDMyuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF9uUmeUFwPkMuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMI6O7OxO3DmAMVUYoUCB2OSi_OEAEYASAAEgJuW_D_BwE&num=1&cid=CAASqwHkaL7k960n19vzwickLKI5VFeQJ6WXS2GmGSKKa7cwCZDk38iXWraztBr20ktNzoKnOhrCXQCuD8enWme1k-xgBkt4-uvbKwf-CCAiXb77tUVVnmkxS0dz_9hEvnnd2_ZOyHDdMA3Cu0alutzcTCXdlXHb8fg2IRiZNl67pkmEqR2LIiJWeJa5Qppz-xzCD8IagWud0dSfHNUS77OVkC23r480Ougm0VZUdfA&sig=AOD64_2KUUFUDs-5mvK1AuIuSXA8krPmUw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=DPGNotes+and+Codagenda",
+    "next": "https://www.youtube.com/results?search_query=DPGNotes%20and%20Codagenda&sp=%5CSBSCAQs2VHRMamNZT3RLVYIBDVBMU3ZGMXJxQmJVUDiCAQtsdm1YWnd0RVEySYIBC1dPNVAzWFJZSTcwsgEGCgQIBhAC",
+    "next_page_token": "\\SBSCAQs2VHRMamNZT3RLVYIBDVBMU3ZGMXJxQmJVUDiCAQtsdm1YWnd0RVEySYIBC1dPNVAzWFJZSTcwsgEGCgQIBhAC"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&search_query=DPGNotes+and+Codagenda",
+    "next": "https://serpapi.com/search.json?engine=youtube&search_query=DPGNotes+and+Codagenda&sp=%5CSBSCAQs2VHRMamNZT3RLVYIBDVBMU3ZGMXJxQmJVUDiCAQtsdm1YWnd0RVEySYIBC1dPNVAzWFJZSTcwsgEGCgQIBhAC",
+    "next_page_token": "\\SBSCAQs2VHRMamNZT3RLVYIBDVBMU3ZGMXJxQmJVUDiCAQtsdm1YWnd0RVEySYIBC1dPNVAzWFJZSTcwsgEGCgQIBhAC"
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "search_metadata": {
+    "id": "6b17f600a6cfac612f4943b3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/quSbHgYIv1Dc6AI-u-oV53naAkTBZ4oql6Vft-B_QQs/6b17f600a6cfac612f4943b3.json",
+    "markdown_endpoint": "https://serpapi.com/searches/quSbHgYIv1Dc6AI-u-oV53naAkTBZ4oql6Vft-B_QQs/6b17f600a6cfac612f4943b3.md",
+    "created_at": "2026-12-08 12:20:16 UTC",
+    "processed_at": "2026-12-08 12:20:16 UTC",
+    "google_url": "https://www.google.co.in/search?q=Akshat+Prasad+Portfolio&oq=Akshat+Prasad+Portfolio&hl=hi&gl=in&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIFSW5kaWE",
+    "raw_html_file": "https://serpapi.com/searches/quSbHgYIv1Dc6AI-u-oV53naAkTBZ4oql6Vft-B_QQs/6b17f600a6cfac612f4943b3.html",
+    "total_time_taken": 0.77
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Akshat Prasad Portfolio",
+    "location_requested": "India",
+    "location_used": "India",
+    "google_domain": "google.co.in",
+    "hl": "hi",
+    "gl": "in",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Akshat Prasad Portfolio",
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_images": [
+    {
+      "source": "https://adplist.org/mentors/akshat-prasad",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCtKqGJ2ieeS5tKfiUQA6qF3zAZLH4MHuvDa8DbhUNiIgFjqjvybdhDwN_HHLkcn0&s&ec=122345836",
+      "original": "https://adplist-bucket.s3.amazonaws.com/media/profile_photos/1d6a1d6d899b40c29c167fbba478f0cbJanSi.webp",
+      "title": "Akshat Prasad, Product Designer at Acast | Design Mentor ...",
+      "source_name": "ADPList"
+    },
+    {
+      "source": "https://in.linkedin.com/in/akshatprasad",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg1e8U11PwMlXrktkmXMR7fzE8ArTlpBkwMWZEWujBKajvPgkiIwb2y2p2Ur9anNY&s&ec=122345836",
+      "original": "https://media.licdn.com/dms/image/v2/D5603AQF45G53phvngA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1639381816170?e=2147483647&v=beta&t=BG4aMqovwmsQXBShsFrRFrhS7-KfToLYQNV6_5RUbOI",
+      "title": "Akshat Prasad - Founder and COO at iMemori.ai | LinkedIn",
+      "source_name": "LinkedIn"
+    },
+    {
+      "source": "https://akshat-881236.github.io/AkshatNetworkHub/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfLVbykdb21JAtAGMoVP8CBtrq0KoEIVm8GMREnGv3-ulBFf-ON_KrvKcqfLyiCJk&s&ec=122345836",
+      "original": "https://akshat-881236.github.io/LearningClub-Key-of-Success-Learning-Point/PdfLibrary/PdfFiles/Akshat.png",
+      "title": "Akshat Network Hub | Portfolio, Projects & Academic Hub",
+      "source_name": "GitHub Pages"
+    },
+    {
+      "source": "https://in.linkedin.com/in/akshat-prasad-390479359",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXLAawn9X0dV78CU92eZ_OUz3FW6IM_gCbB0GX-btJIScPw6xlxwH-YVo_nXy34MQ&s&ec=122345836",
+      "original": "https://media.licdn.com/dms/image/v2/D5603AQGDtQi-RL4FOA/profile-displayphoto-shrink_200_200/B56ZYjzxzDGUAY-/0/1744357499788?e=2147483647&v=beta&t=1qSlhBUuCFw2690pTCqjAH8ZU03zCmhLw7p6vNhYh6I",
+      "title": "Akshat Prasad - Student at DPG Degree College | LinkedIn",
+      "source_name": "LinkedIn"
+    },
+    {
+      "source": "https://adplist.org/mentors/akshat-prasad",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs5g7ZLryMscwDKPzLsKQl4sTbAXT2lWygXB4gpwAN24LgFelVah8Ws4obrbxFpXo&s&ec=122345836",
+      "original": "https://adplist-users-production.s3.us-east-1.amazonaws.com/b39690762bd7078adad090b60b8b3b06/swags/c69ceb89-f6b2-5c83-b1ce-480c02440b9b.webp?v=1791017018713",
+      "title": "Akshat Prasad, Product Designer at Acast | Design Mentor ...",
+      "source_name": "ADPList"
+    },
+    {
+      "source": "https://akshat-881236.github.io/HorizonTechX_AkshatPrasadPortfolio/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbgyOnE2TSGH-bS4KFkl4CtvbPHfVo3g-NDo5DlskFr1X1H7cRxK90diVfE4Vd8E73Dg&s&ec=122345836",
+      "original": "https://akshat-881236.github.io/HorizonTechX_AkshatPrasadPortfolio/akshat.jpg",
+      "title": "Akshat Prasad | Frontend Developer Portfolio",
+      "source_name": "akshat-881236.github.io"
+    },
+    {
+      "source": "https://in.linkedin.com/in/akshatprasad3443",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkIyPjlNQNFjk-F1Cc_6G-7IHjEjIf4hT7soM7ZtLXLBbTm0-VUz5yQPhRUpHO8-Y&s&ec=122345836",
+      "original": "https://media.licdn.com/dms/image/v2/D4D03AQGWOj1b8hwscQ/profile-displayphoto-shrink_200_200/B4DZTFU2RaHAAY-/0/1738477367222?e=2147483647&v=beta&t=qfw5TFfLXl-x17jdKDdU1E2PRilye5J2YCspRA4HERI",
+      "title": "Akshat Prasad - Financial Controller @ Panchshil Realty | Ex ...",
+      "source_name": "LinkedIn"
+    },
+    {
+      "source": "https://in.linkedin.com/in/akshat-prasad-81713553",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY4Bz5x0h_1Ia__7MUUv5NzC5Bf42wfu8icCmpqRYfF4cZ6YYynFA52MzM3MKRMcI&s&ec=122345836",
+      "original": "https://media.licdn.com/dms/image/v2/D5603AQG7SzaFX9xWuA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1696259855617?e=2147483647&v=beta&t=kmVpOLUW_CgeIyTAUA0F4ny70eku5MTaUjGdHbALTdU",
+      "title": "Akshat Prasad - Principal Systems Engineer at Oracle | Cloud ...",
+      "source_name": "LinkedIn"
+    },
+    {
+      "source": "https://uploads-ssl.webflow.com/6239119d156ea825e027198e/642383463d198355361cda7a_Resume_Akshat%20Prasad.pdf",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_omRszg2yn3gC77ZmejXduofsjtAWDJLmcmpcl1P0Yv2LaqyE5P1a0OM-KTJdbFPtUA&s&ec=122345836",
+      "original": "x-raw-image:///71e7c4497201690069518d06e449f3a73f21aa1eea9f06f5792178b98858fd76",
+      "title": "AKSHAT PRASAD",
+      "source_name": "Webflow"
+    },
+    {
+      "source": "https://akshat-881236.github.io/HorizonTechX_AkshatPrasadPortfolio/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeSr6Y0utivVYqUHBrP9EKygZaVNA19VMUd1oF9YyzQNZRMC71WC0wwEdG5Ov7ojBUQ&s&ec=122345836",
+      "original": "https://akshat-881236.github.io/HorizonTechX_AkshatPrasadPortfolio/preview.png",
+      "title": "Akshat Prasad | Frontend Developer Portfolio",
+      "source_name": "akshat-881236.github.io"
+    },
+    {
+      "source": "https://in.linkedin.com/in/akshat-prasad-anh",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy2KO6HqPXMJE2MO972L975qd1Xr0PY6KoxeHwPFZLMSBStJEeCMgL5tiLOS8O6FA&s&ec=122345836",
+      "original": "https://media.licdn.com/dms/image/v2/D5603AQH1DvE9_1SGaA/profile-displayphoto-scale_200_200/B56Z9KpZw3IQAc-/0/1783663800144?e=2147483647&v=beta&t=FfCW0NPjcycBpI5m5m5GA9giW8XgIT4qnoIGYE_PBXo",
+      "title": "Akshat Prasad - Student at DPG Degree College , Web Designer ...",
+      "source_name": "LinkedIn"
+    },
+    {
+      "source": "https://akshat-881236.github.io/HorizonTechX_AkshatPrasadPortfolio/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnf1eTvCePN2nTDZlWMyJZ-zjubs8E1B-tYmkyeJGPL5scsZkzJyw520cmM1z5N_DLWA&s&ec=122345836",
+      "original": "https://akshat-881236.github.io/HorizonTechX_AkshatPrasadPortfolio/anh_laptop.png",
+      "title": "Akshat Prasad | Frontend Developer Portfolio",
+      "source_name": "akshat-881236.github.io"
+    }
+  ],
+  "ai_overview": {
+    "error": "इस खोज के लिए, AI जवाब उपलब्ध नहीं है"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Akshat Prasad | CSE Student & Frontend Web Developer ...",
+      "link": "https://akshat-145609.github.io/MyPortfolioSite/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://akshat-145609.github.io/MyPortfolioSite/&usg=AOvVaw1FAtAVLi51kjsNHD0n8QA7",
+      "displayed_link": "https://akshat-145609.github.io › ...",
+      "thumbnail": "https://serpapi.com/searches/6b17f600a6cfac612f4943b3/images/9D9cnMLrc7JZV8PYDA8asDoXi9K_T9IeRLM5bu0Boro.webp",
+      "snippet": "I specialise in developing multiple web tools like Website Manager, Local Storage Manager, GCSE based Custom Search Engine, Sitemap Generator and much more with ...",
+      "snippet_highlighted_words": [
+        "Website Manager, Local Storage Manager, GCSE based Custom Search Engine, Sitemap Generator"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "I specialise in developing multiple web tools like Website Manager, Local Storage Manager, GCSE based Custom Search Engine, Sitemap Generator and much more with ...",
+          "source_info_link": "https://akshat-145609.github.io/MyPortfolioSite/"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL2Frc2hhdC0xNDU2MDkuZ2l0aHViLmlvL015UG9ydGZvbGlvU2l0ZS8SBBoCCAAatQQSABoCCAEiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkCPBAgAEAAYACAAKlUKBmFrc2hhdBXkdJ5AGg_gpIXgpJXgpY3gpLfgpKQaD-CkheCkleCljeCkt-CksBoS4KSF4KSV4KWN4KS34KSw4KS-Ggdha3NoYXRhGgdha3NoaXRhKi4KBnByYXNhZBW6_nhAGhLgpKrgpY3gpLDgpLjgpL7gpKYaC2l2O2Q7cHJhc2FkKlQKCXBvcnRmb2xpbxXNzABAGiHgpKrgpYvgpLDgpY3gpJ_gpKvgpYvgpLLgpL_gpK_gpYsaDml2O2Q7cG9ydGZvbGlvGg9pdjtkO3BvcnRmb2xpb3MyMGh0dHBzOi8vYWtzaGF0LTE0NTYwOS5naXRodWIuaW8vTXlQb3J0Zm9saW9TaXRlLzpDPGI-QWtzaGF0IFByYXNhZDwvYj4gfCBDU0UgU3R1ZGVudCAmYW1wOyBGcm9udGVuZCBXZWIgRGV2ZWxvcGVyIC4uLkKwAUkgc3BlY2lhbGlzZSBpbiBkZXZlbG9waW5nIG11bHRpcGxlIHdlYiB0b29scyBsaWtlIDxiPldlYnNpdGUgTWFuYWdlciwgTG9jYWwgU3RvcmFnZSBNYW5hZ2VyLCBHQ1NFIGJhc2VkIEN1c3RvbSBTZWFyY2ggRW5naW5lLCBTaXRlbWFwIEdlbmVyYXRvcjwvYj4gYW5kIG11Y2ggbW9yZSB3aXRoJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CjBodHRwczovL2Frc2hhdC0xNDU2MDkuZ2l0aHViLmlvL015UG9ydGZvbGlvU2l0ZS8SBBoCCAAatQQSABoCCAEiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkCPBAgAEAAYACAAKlUKBmFrc2hhdBXkdJ5AGg_gpIXgpJXgpY3gpLfgpKQaD-CkheCkleCljeCkt-CksBoS4KSF4KSV4KWN4KS34KSw4KS-Ggdha3NoYXRhGgdha3NoaXRhKi4KBnByYXNhZBW6_nhAGhLgpKrgpY3gpLDgpLjgpL7gpKYaC2l2O2Q7cHJhc2FkKlQKCXBvcnRmb2xpbxXNzABAGiHgpKrgpYvgpLDgpY3gpJ_gpKvgpYvgpLLgpL_gpK_gpYsaDml2O2Q7cG9ydGZvbGlvGg9pdjtkO3BvcnRmb2xpb3MyMGh0dHBzOi8vYWtzaGF0LTE0NTYwOS5naXRodWIuaW8vTXlQb3J0Zm9saW9TaXRlLzpDPGI-QWtzaGF0IFByYXNhZDwvYj4gfCBDU0UgU3R1ZGVudCAmYW1wOyBGcm9udGVuZCBXZWIgRGV2ZWxvcGVyIC4uLkKwAUkgc3BlY2lhbGlzZSBpbiBkZXZlbG9waW5nIG11bHRpcGxlIHdlYiB0b29scyBsaWtlIDxiPldlYnNpdGUgTWFuYWdlciwgTG9jYWwgU3RvcmFnZSBNYW5hZ2VyLCBHQ1NFIGJhc2VkIEN1c3RvbSBTZWFyY2ggRW5naW5lLCBTaXRlbWFwIEdlbmVyYXRvcjwvYj4gYW5kIG11Y2ggbW9yZSB3aXRoJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "GitHub Pages documentation"
+    },
+    {
+      "position": 2,
+      "title": "Akshat Prasad | Frontend Developer Portfolio",
+      "link": "https://akshat-881236.github.io/HorizonTechX_AkshatPrasadPortfolio/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://akshat-881236.github.io/HorizonTechX_AkshatPrasadPortfolio/&usg=AOvVaw1JvQN9pV-l0dACUnROGqoE",
+      "displayed_link": "https://akshat-881236.github.io › ...",
+      "snippet": "Official portfolio of Akshat Prasad, Frontend Developer, BCA Student. Explore modern web projects, UI/UX development, JavaScript applications and the Akshat ...",
+      "snippet_highlighted_words": [
+        "Official portfolio of Akshat Prasad"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Official portfolio of Akshat Prasad, Frontend Developer, BCA Student. Explore modern web projects, UI/UX development, JavaScript applications and the Akshat ...",
+          "source_info_link": "https://akshat-881236.github.io/HorizonTechX_AkshatPrasadPortfolio/"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CkNodHRwczovL2Frc2hhdC04ODEyMzYuZ2l0aHViLmlvL0hvcml6b25UZWNoWF9Ba3NoYXRQcmFzYWRQb3J0Zm9saW8vEgQaAggAGrkEEgAaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQJUECAAQABgAIAAqVQoGYWtzaGF0FZ54p0AaD-CkheCkleCljeCkt-CkpBoP4KSF4KSV4KWN4KS34KSwGhLgpIXgpJXgpY3gpLfgpLDgpL4aB2Frc2hhdGEaB2Frc2hpdGEqLgoGcHJhc2FkFZ54l0AaEuCkquCljeCksOCkuOCkvuCkphoLaXY7ZDtwcmFzYWQqVAoJcG9ydGZvbGlvFQAADEAaIeCkquCli-CksOCljeCkn-Ckq-Cli-CksuCkv-Ckr-ClixoOaXY7ZDtwb3J0Zm9saW8aD2l2O2Q7cG9ydGZvbGlvczJDaHR0cHM6Ly9ha3NoYXQtODgxMjM2LmdpdGh1Yi5pby9Ib3Jpem9uVGVjaFhfQWtzaGF0UHJhc2FkUG9ydGZvbGlvLzo6PGI-QWtzaGF0IFByYXNhZDwvYj4gfCBGcm9udGVuZCBEZXZlbG9wZXIgPGI-UG9ydGZvbGlvPC9iPkKsATxiPk9mZmljaWFsIHBvcnRmb2xpbyBvZiBBa3NoYXQgUHJhc2FkPC9iPiwgRnJvbnRlbmQgRGV2ZWxvcGVyLCBCQ0EgU3R1ZGVudC4gRXhwbG9yZSBtb2Rlcm4gd2ViIHByb2plY3RzLCBVSS9VWCBkZXZlbG9wbWVudCwgSmF2YVNjcmlwdCBhcHBsaWNhdGlvbnMgYW5kIHRoZSBBa3NoYXQmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CkNodHRwczovL2Frc2hhdC04ODEyMzYuZ2l0aHViLmlvL0hvcml6b25UZWNoWF9Ba3NoYXRQcmFzYWRQb3J0Zm9saW8vEgQaAggAGrkEEgAaACIAKgAyBggDEgJpbjoAQgQIAhAjSgBaAHIAegCCQJUECAAQABgAIAAqVQoGYWtzaGF0FZ54p0AaD-CkheCkleCljeCkt-CkpBoP4KSF4KSV4KWN4KS34KSwGhLgpIXgpJXgpY3gpLfgpLDgpL4aB2Frc2hhdGEaB2Frc2hpdGEqLgoGcHJhc2FkFZ54l0AaEuCkquCljeCksOCkuOCkvuCkphoLaXY7ZDtwcmFzYWQqVAoJcG9ydGZvbGlvFQAADEAaIeCkquCli-CksOCljeCkn-Ckq-Cli-CksuCkv-Ckr-ClixoOaXY7ZDtwb3J0Zm9saW8aD2l2O2Q7cG9ydGZvbGlvczJDaHR0cHM6Ly9ha3NoYXQtODgxMjM2LmdpdGh1Yi5pby9Ib3Jpem9uVGVjaFhfQWtzaGF0UHJhc2FkUG9ydGZvbGlvLzo6PGI-QWtzaGF0IFByYXNhZDwvYj4gfCBGcm9udGVuZCBEZXZlbG9wZXIgPGI-UG9ydGZvbGlvPC9iPkKsATxiPk9mZmljaWFsIHBvcnRmb2xpbyBvZiBBa3NoYXQgUHJhc2FkPC9iPiwgRnJvbnRlbmQgRGV2ZWxvcGVyLCBCQ0EgU3R1ZGVudC4gRXhwbG9yZSBtb2Rlcm4gd2ViIHByb2plY3RzLCBVSS9VWCBkZXZlbG9wbWVudCwgSmF2YVNjcmlwdCBhcHBsaWNhdGlvbnMgYW5kIHRoZSBBa3NoYXQmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "GitHub Pages documentation"
+    },
+    {
+      "position": 3,
+      "title": "Akshat (A.K.) Prasad - President at Capitol Management ...",
+      "link": "https://www.linkedin.com/in/akprasad",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.linkedin.com/in/akprasad&usg=AOvVaw3G9_atJQtl74fFM8Ol71IN",
+      "displayed_link": "2.8 हज़ार+ फ़ॉलोअर",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAm0lEQVR4AWP4__8_RRhMyLfs3sNQvOk_KRikB24ATNB2yhEQJtoQuAEwzVAAYtPVAMJe4Cjf8l-0bsd_RkIGQAGc_ej9t_-TDt_7_-vPXzD_6Yfv_-2nHSXWAAT49P33_z9__4HZl559JM2Aqm3XwXyXGcfA_H___pFmgFj9DjCfp3IrTIgkA5ADbbAbQA6mKDPp9x7YBTOAIgwAVba5DGceMlQAAAAASUVORK5CYII.png",
+      "snippet": "Prasad is an entrepreneur and management consultant with over two decades of professional experience and an extensive background in Strategic Planning; Product ...",
+      "snippet_highlighted_words": [
+        "an entrepreneur and management consultant"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Prasad is an entrepreneur and management consultant with over two decades of professional experience and an extensive background in Strategic Planning; Product ...",
+          "source_info_link": "https://www.linkedin.com/in/akprasad",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAm0lEQVR4AWP4__8_RRhMyLfs3sNQvOk_KRikB24ATNB2yhEQJtoQuAEwzVAAYtPVAMJe4Cjf8l-0bsd_RkIGQAGc_ej9t_-TDt_7_-vPXzD_6Yfv_-2nHSXWAAT49P33_z9__4HZl559JM2Aqm3XwXyXGcfA_H___pFmgFj9DjCfp3IrTIgkA5ADbbAbQA6mKDPp9x7YBTOAIgwAVba5DGceMlQAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CiRodHRwczovL3d3dy5saW5rZWRpbi5jb20vaW4vYWtwcmFzYWQSBBoCCAAarQQSAggAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkCHBAgAEAAYACAAKlUKBmFrc2hhdBXd91dAGg_gpIXgpJXgpY3gpLfgpKQaD-CkheCkleCljeCkt-CksBoS4KSF4KSV4KWN4KS34KSw4KS-Ggdha3NoYXRhGgdha3NoaXRhKi4KBnByYXNhZBV2EUxAGhLgpKrgpY3gpLDgpLjgpL7gpKYaC2l2O2Q7cHJhc2FkKlQKCXBvcnRmb2xpbxW_AMA-GiHgpKrgpYvgpLDgpY3gpJ_gpKvgpYvgpLLgpL_gpK_gpYsaDml2O2Q7cG9ydGZvbGlvGg9pdjtkO3BvcnRmb2xpb3MyJGh0dHBzOi8vd3d3LmxpbmtlZGluLmNvbS9pbi9ha3ByYXNhZDpIPGI-QWtzaGF0PC9iPiAoQS5LLikgPGI-UHJhc2FkPC9iPiAtIFByZXNpZGVudCBhdCBDYXBpdG9sIE1hbmFnZW1lbnQgLi4uQq8BUHJhc2FkIGlzIDxiPmFuIGVudHJlcHJlbmV1ciBhbmQgbWFuYWdlbWVudCBjb25zdWx0YW50PC9iPiB3aXRoIG92ZXIgdHdvIGRlY2FkZXMgb2YgcHJvZmVzc2lvbmFsIGV4cGVyaWVuY2UgYW5kIGFuIGV4dGVuc2l2ZSBiYWNrZ3JvdW5kIGluIFN0cmF0ZWdpYyBQbGFubmluZzsgUHJvZHVjdCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CiRodHRwczovL3d3dy5saW5rZWRpbi5jb20vaW4vYWtwcmFzYWQSBBoCCAAarQQSAggAGgAiACoAMgYIAxICaW46AEIECAIQI0oAWgByAHoAgkCHBAgAEAAYACAAKlUKBmFrc2hhdBXd91dAGg_gpIXgpJXgpY3gpLfgpKQaD-CkheCkleCljeCkt-CksBoS4KSF4KSV4KWN4KS34KSw4KS-Ggdha3NoYXRhGgdha3NoaXRhKi4KBnByYXNhZBV2EUxAGhLgpKrgpY3gpLDgpLjgpL7gpKYaC2l2O2Q7cHJhc2FkKlQKCXBvcnRmb2xpbxW_AMA-GiHgpKrgpYvgpLDgpY3gpJ_gpKvgpYvgpLLgpL_gpK_gpYsaDml2O2Q7cG9ydGZvbGlvGg9pdjtkO3BvcnRmb2xpb3MyJGh0dHBzOi8vd3d3LmxpbmtlZGluLmNvbS9pbi9ha3ByYXNhZDpIPGI-QWtzaGF0PC9iPiAoQS5LLikgPGI-UHJhc2FkPC9iPiAtIFByZXNpZGVudCBhdCBDYXBpdG9sIE1hbmFnZW1lbnQgLi4uQq8BUHJhc2FkIGlzIDxiPmFuIGVudHJlcHJlbmV1ciBhbmQgbWFuYWdlbWVudCBjb25zdWx0YW50PC9iPiB3aXRoIG92ZXIgdHdvIGRlY2FkZXMgb2YgcHJvZmVzc2lvbmFsIGV4cGVyaWVuY2UgYW5kIGFuIGV4dGVuc2l2ZSBiYWNrZ3JvdW5kIGluIFN0cmF0ZWdpYyBQbGFubmluZzsgUHJvZHVjdCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "LinkedIn · Akshat (A.K.) Prasad"
+    },
+    {
+      "position": 4,
+      "title": "AKSHAT PRASAD",
+      "link": "https://uploads-ssl.webflow.com/6239119d156ea825e027198e/642383463d198355361cda7a_Resume_Akshat%20Prasad.pdf",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://uploads-ssl.webflow.com/6239119d156ea825e027198e/642383463d198355361cda7a_Resume_Akshat%20Prasad.pdf&usg=AOvVaw11hbuNSGKftB1FT9kF_mU3",
+      "displayed_link": "https://uploads-ssl.webflow.com › 642383463d19...",
+      "snippet": "With 6 years of ed-tech experience and a current focus on healthcare, I use empathetic and insightful design to solve complex business problems.",
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "पेज": 1
+          },
+          "extensions": [
+            "1 पेज"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "With 6 years of ed-tech experience and a current focus on healthcare, I use empathetic and insightful design to solve complex business problems.",
+          "source_info_link": "https://uploads-ssl.webflow.com/6239119d156ea825e027198e/642383463d198355361cda7a_Resume_Akshat%20Prasad.pdf"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CmxodHRwczovL3VwbG9hZHMtc3NsLndlYmZsb3cuY29tLzYyMzkxMTlkMTU2ZWE4MjVlMDI3MTk4ZS82NDIzODM0NjNkMTk4MzU1MzYxY2RhN2FfUmVzdW1lX0Frc2hhdCUyMFByYXNhZC5wZGYSBBoCCAAaqgQSABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJAhgQIABAAGAAgACpVCgZha3NoYXQVREBeQBoP4KSF4KSV4KWN4KS34KSkGg_gpIXgpJXgpY3gpLfgpLAaEuCkheCkleCljeCkt-CksOCkvhoHYWtzaGF0YRoHYWtzaGl0YSouCgZwcmFzYWQVREB-QBoS4KSq4KWN4KSw4KS44KS-4KSmGgtpdjtkO3ByYXNhZCpUCglwb3J0Zm9saW8VtNS7Phoh4KSq4KWL4KSw4KWN4KSf4KSr4KWL4KSy4KS_4KSv4KWLGg5pdjtkO3BvcnRmb2xpbxoPaXY7ZDtwb3J0Zm9saW9zMmxodHRwczovL3VwbG9hZHMtc3NsLndlYmZsb3cuY29tLzYyMzkxMTlkMTU2ZWE4MjVlMDI3MTk4ZS82NDIzODM0NjNkMTk4MzU1MzYxY2RhN2FfUmVzdW1lX0Frc2hhdCUyMFByYXNhZC5wZGY6HjxiPkFLU0hBVCBQUkFTQUQ8L2I-IC0gV2ViZmxvd0KQAVdpdGggNiB5ZWFycyBvZiBlZC10ZWNoIGV4cGVyaWVuY2UgYW5kIGEgY3VycmVudCBmb2N1cyBvbiBoZWFsdGhjYXJlLCBJIHVzZSBlbXBhdGhldGljIGFuZCBpbnNpZ2h0ZnVsIGRlc2lnbiB0byBzb2x2ZSBjb21wbGV4IGJ1c2luZXNzIHByb2JsZW1zLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CmxodHRwczovL3VwbG9hZHMtc3NsLndlYmZsb3cuY29tLzYyMzkxMTlkMTU2ZWE4MjVlMDI3MTk4ZS82NDIzODM0NjNkMTk4MzU1MzYxY2RhN2FfUmVzdW1lX0Frc2hhdCUyMFByYXNhZC5wZGYSBBoCCAAaqgQSABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJAhgQIABAAGAAgACpVCgZha3NoYXQVREBeQBoP4KSF4KSV4KWN4KS34KSkGg_gpIXgpJXgpY3gpLfgpLAaEuCkheCkleCljeCkt-CksOCkvhoHYWtzaGF0YRoHYWtzaGl0YSouCgZwcmFzYWQVREB-QBoS4KSq4KWN4KSw4KS44KS-4KSmGgtpdjtkO3ByYXNhZCpUCglwb3J0Zm9saW8VtNS7Phoh4KSq4KWL4KSw4KWN4KSf4KSr4KWL4KSy4KS_4KSv4KWLGg5pdjtkO3BvcnRmb2xpbxoPaXY7ZDtwb3J0Zm9saW9zMmxodHRwczovL3VwbG9hZHMtc3NsLndlYmZsb3cuY29tLzYyMzkxMTlkMTU2ZWE4MjVlMDI3MTk4ZS82NDIzODM0NjNkMTk4MzU1MzYxY2RhN2FfUmVzdW1lX0Frc2hhdCUyMFByYXNhZC5wZGY6HjxiPkFLU0hBVCBQUkFTQUQ8L2I-IC0gV2ViZmxvd0KQAVdpdGggNiB5ZWFycyBvZiBlZC10ZWNoIGV4cGVyaWVuY2UgYW5kIGEgY3VycmVudCBmb2N1cyBvbiBoZWFsdGhjYXJlLCBJIHVzZSBlbXBhdGhldGljIGFuZCBpbnNpZ2h0ZnVsIGRlc2lnbiB0byBzb2x2ZSBjb21wbGV4IGJ1c2luZXNzIHByb2JsZW1zLiICEAFIAFgAaAA",
+      "source": "Webflow"
+    },
+    {
+      "position": 5,
+      "title": "Akshat Prasad - Creative Lead in Bangalore, India",
+      "link": "https://www.behance.net/akshat4",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://www.behance.net/akshat4&usg=AOvVaw3QnOC6VAWtawEHeGPVjQ0-",
+      "displayed_link": "https://www.behance.net › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAeFBMVEUFWP8AVv8ATP8ASv8AUf-lt_-ywf9lhf8ARv8AU_8AQP_y9f____91kv_q8P8ARP_S2v9ujf_l7P8ASP8yZv8ATv-5xv9nh__M1f-Spv_BzP_Y3_-4xP-ZrP-su_8AJv8AN_8APf_f5v8AL_8oX_88af9Qd_-Kof8IPKxZAAAAvUlEQVR4Ac3RRQKDMAAAwZLgLO5ab___w7qgZxZnLpHNcspsa0UhHwl1CqWmP9IM8_5hPfpD2-GVLlX38fT8P_QIQteNIFYUVUnSB_1h5qdmDqq6KYDS76Mt0oratqBuoBX_yCMnjjuq7S6BHkZZljkQR9RVlYGh_mG2l7ENbYQXRdEhynvoq-rRoykoj_bxdB5OJdShzME4lSDHi1Cbfseji_pF2WWPOuM-vfjcdldVnVl4KxXp8patFhe6ATwRD2y5uYPGAAAAAElFTkSuQmCC.png",
+      "snippet": "A self-taught, passionate and innovative visual designer with a background in ed-tech narrative experience and brand building.",
+      "snippet_highlighted_words": [
+        "visual designer"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A self-taught, passionate and innovative visual designer with a background in ed-tech narrative experience and brand building.",
+          "source_info_link": "https://www.behance.net/akshat4",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAeFBMVEUFWP8AVv8ATP8ASv8AUf-lt_-ywf9lhf8ARv8AU_8AQP_y9f____91kv_q8P8ARP_S2v9ujf_l7P8ASP8yZv8ATv-5xv9nh__M1f-Spv_BzP_Y3_-4xP-ZrP-su_8AJv8AN_8APf_f5v8AL_8oX_88af9Qd_-Kof8IPKxZAAAAvUlEQVR4Ac3RRQKDMAAAwZLgLO5ab___w7qgZxZnLpHNcspsa0UhHwl1CqWmP9IM8_5hPfpD2-GVLlX38fT8P_QIQteNIFYUVUnSB_1h5qdmDqq6KYDS76Mt0oratqBuoBX_yCMnjjuq7S6BHkZZljkQR9RVlYGh_mG2l7ENbYQXRdEhynvoq-rRoykoj_bxdB5OJdShzME4lSDHi1Cbfseji_pF2WWPOuM-vfjcdldVnVl4KxXp8patFhe6ATwRD2y5uYPGAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=Ch9odHRwczovL3d3dy5iZWhhbmNlLm5ldC9ha3NoYXQ0EgQaAggAGvgDEgAaAggBIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA0gMIABAAGAAgACpVCgZha3NoYXQVH1B1QBoP4KSF4KSV4KWN4KS34KSkGg_gpIXgpJXgpY3gpLfgpLAaEuCkheCkleCljeCkt-CksOCkvhoHYWtzaGF0YRoHYWtzaGl0YSouCgZwcmFzYWQVH1B1QBoS4KSq4KWN4KSw4KS44KS-4KSmGgtpdjtkO3ByYXNhZCpUCglwb3J0Zm9saW8VhV6NPhoh4KSq4KWL4KSw4KWN4KSf4KSr4KWL4KSy4KS_4KSv4KWLGg5pdjtkO3BvcnRmb2xpbxoPaXY7ZDtwb3J0Zm9saW9zMh9odHRwczovL3d3dy5iZWhhbmNlLm5ldC9ha3NoYXQ0OkI8Yj5Ba3NoYXQgUHJhc2FkPC9iPiAtIENyZWF0aXZlIExlYWQgaW4gQmFuZ2Fsb3JlLCBJbmRpYSAtIEJlaGFuY2VChQFBIHNlbGYtdGF1Z2h0LCBwYXNzaW9uYXRlIGFuZCBpbm5vdmF0aXZlIDxiPnZpc3VhbCBkZXNpZ25lcjwvYj4gd2l0aCBhIGJhY2tncm91bmQgaW4gZWQtdGVjaCBuYXJyYXRpdmUgZXhwZXJpZW5jZSBhbmQgYnJhbmQgYnVpbGRpbmcuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=Ch9odHRwczovL3d3dy5iZWhhbmNlLm5ldC9ha3NoYXQ0EgQaAggAGvgDEgAaAggBIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA0gMIABAAGAAgACpVCgZha3NoYXQVH1B1QBoP4KSF4KSV4KWN4KS34KSkGg_gpIXgpJXgpY3gpLfgpLAaEuCkheCkleCljeCkt-CksOCkvhoHYWtzaGF0YRoHYWtzaGl0YSouCgZwcmFzYWQVH1B1QBoS4KSq4KWN4KSw4KS44KS-4KSmGgtpdjtkO3ByYXNhZCpUCglwb3J0Zm9saW8VhV6NPhoh4KSq4KWL4KSw4KWN4KSf4KSr4KWL4KSy4KS_4KSv4KWLGg5pdjtkO3BvcnRmb2xpbxoPaXY7ZDtwb3J0Zm9saW9zMh9odHRwczovL3d3dy5iZWhhbmNlLm5ldC9ha3NoYXQ0OkI8Yj5Ba3NoYXQgUHJhc2FkPC9iPiAtIENyZWF0aXZlIExlYWQgaW4gQmFuZ2Fsb3JlLCBJbmRpYSAtIEJlaGFuY2VChQFBIHNlbGYtdGF1Z2h0LCBwYXNzaW9uYXRlIGFuZCBpbm5vdmF0aXZlIDxiPnZpc3VhbCBkZXNpZ25lcjwvYj4gd2l0aCBhIGJhY2tncm91bmQgaW4gZWQtdGVjaCBuYXJyYXRpdmUgZXhwZXJpZW5jZSBhbmQgYnJhbmQgYnVpbGRpbmcuIgIQAUgAWABoAA",
+      "source": "Behance"
+    },
+    {
+      "position": 6,
+      "title": "Akshat Network Hub | Portfolio, Projects & Academic Hub",
+      "link": "https://akshat-881236.github.io/AkshatNetworkHub/",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://akshat-881236.github.io/AkshatNetworkHub/&usg=AOvVaw24uFsiV_0cqQUUM00f-cso",
+      "displayed_link": "https://akshat-881236.github.io › ...",
+      "snippet": "Akshat Network Hub - Central portfolio platform showcasing BCA student Akshat Prasad's projects, skills, academic achievements, and professional work.",
+      "snippet_highlighted_words": [
+        "portfolio",
+        "Akshat Prasad's"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Akshat Network Hub - Central portfolio platform showcasing BCA student Akshat Prasad's projects, skills, academic achievements, and professional work.",
+          "source_info_link": "https://akshat-881236.github.io/AkshatNetworkHub/"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL2Frc2hhdC04ODEyMzYuZ2l0aHViLmlvL0Frc2hhdE5ldHdvcmtIdWIvEgQaAggAGrQEEgIIABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJAjgQIABAAGAAgACpVCgZha3NoYXQVyjGRQBoP4KSF4KSV4KWN4KS34KSkGg_gpIXgpJXgpY3gpLfgpLAaEuCkheCkleCljeCkt-CksOCkvhoHYWtzaGF0YRoHYWtzaGl0YSouCgZwcmFzYWQV2cO8PxoS4KSq4KWN4KSw4KS44KS-4KSmGgtpdjtkO3ByYXNhZCpUCglwb3J0Zm9saW8VnitWQBoh4KSq4KWL4KSw4KWN4KSf4KSr4KWL4KSy4KS_4KSv4KWLGg5pdjtkO3BvcnRmb2xpbxoPaXY7ZDtwb3J0Zm9saW9zMjFodHRwczovL2Frc2hhdC04ODEyMzYuZ2l0aHViLmlvL0Frc2hhdE5ldHdvcmtIdWIvOkk8Yj5Ba3NoYXQ8L2I-IE5ldHdvcmsgSHViIHwgPGI-UG9ydGZvbGlvPC9iPiwgUHJvamVjdHMgJmFtcDsgQWNhZGVtaWMgSHViQqgBQWtzaGF0IE5ldHdvcmsgSHViIC0gQ2VudHJhbCA8Yj5wb3J0Zm9saW88L2I-IHBsYXRmb3JtIHNob3djYXNpbmcgQkNBIHN0dWRlbnQgPGI-QWtzaGF0IFByYXNhZCYjMzk7czwvYj4gcHJvamVjdHMsIHNraWxscywgYWNhZGVtaWMgYWNoaWV2ZW1lbnRzLCBhbmQgcHJvZmVzc2lvbmFsIHdvcmsuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CjFodHRwczovL2Frc2hhdC04ODEyMzYuZ2l0aHViLmlvL0Frc2hhdE5ldHdvcmtIdWIvEgQaAggAGrQEEgIIABoAIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJAjgQIABAAGAAgACpVCgZha3NoYXQVyjGRQBoP4KSF4KSV4KWN4KS34KSkGg_gpIXgpJXgpY3gpLfgpLAaEuCkheCkleCljeCkt-CksOCkvhoHYWtzaGF0YRoHYWtzaGl0YSouCgZwcmFzYWQV2cO8PxoS4KSq4KWN4KSw4KS44KS-4KSmGgtpdjtkO3ByYXNhZCpUCglwb3J0Zm9saW8VnitWQBoh4KSq4KWL4KSw4KWN4KSf4KSr4KWL4KSy4KS_4KSv4KWLGg5pdjtkO3BvcnRmb2xpbxoPaXY7ZDtwb3J0Zm9saW9zMjFodHRwczovL2Frc2hhdC04ODEyMzYuZ2l0aHViLmlvL0Frc2hhdE5ldHdvcmtIdWIvOkk8Yj5Ba3NoYXQ8L2I-IE5ldHdvcmsgSHViIHwgPGI-UG9ydGZvbGlvPC9iPiwgUHJvamVjdHMgJmFtcDsgQWNhZGVtaWMgSHViQqgBQWtzaGF0IE5ldHdvcmsgSHViIC0gQ2VudHJhbCA8Yj5wb3J0Zm9saW88L2I-IHBsYXRmb3JtIHNob3djYXNpbmcgQkNBIHN0dWRlbnQgPGI-QWtzaGF0IFByYXNhZCYjMzk7czwvYj4gcHJvamVjdHMsIHNraWxscywgYWNhZGVtaWMgYWNoaWV2ZW1lbnRzLCBhbmQgcHJvZmVzc2lvbmFsIHdvcmsuIgIQAUgAWABoAA",
+      "source": "GitHub Pages documentation"
+    },
+    {
+      "position": 7,
+      "title": "Akshat Prasad, Product Designer at Acast | Design Mentor",
+      "link": "https://adplist.org/mentors/akshat-prasad",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://adplist.org/mentors/akshat-prasad&usg=AOvVaw2G5dN-2Z7Wh-QAqaz4gSp6",
+      "displayed_link": "https://adplist.org › ...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp1CUri3zklDjYKPq312K2VBy7J4g94wcAs4ctiaGprUKHjD7J8qTrxBJO03Cx&usqp=CAE&s&ec=122345836",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAVFRWKioq0tLTKyso3Nzf___-YmJhjY2Pm5ubU1NTz8_OlpaVKSkolJSXAwMD3z-pUAAAACHRSTlMAEXW65fz_Was6ZoAAAAEZSURBVHgBZJIFksQwDASDs7blMYT-_9SLVQrVdThi6Ix-GKcZJ_M0Dn33ph_xYXyJf_jHrzMGKM4HkeAdlOFtF4WGxMe2RyORknGShUxotLiaS2CJMGJh0KzMMFHwoqotes0msqAudfHAej4EhVFzGlXTVRYWblkfslPU7wTsPLAUINMnbmjvQgdM3Qx4ZqyUSLpIxhYx0wNzp6nqjc1qIzVXvXUaEirdgCbVOihvocONewsDgZW44Wpun4R2GJHrlZCVklVVObhZKdaEHZUeuFoZrQmDZliAwuJz9kXfrX3a-JXSbsoKiDXeRnaw7ED2Pn9GpqZqduiw8_Eetq3JVmnUZ02eBdt9qDX4_bNgf8OeNAkmarzZAQDvZBeD_yAWGQAAAABJRU5ErkJggg.png",
+      "snippet": "I'm an Interaction Designer with 7.5 years of experience and a Master's in HCI, passionate about creating impactful and user-centered products.",
+      "snippet_highlighted_words": [
+        "Interaction Designer with 7.5 years of experience"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "I'm an Interaction Designer with 7.5 years of experience and a Master's in HCI, passionate about creating impactful and user-centered products.",
+          "source_info_link": "https://adplist.org/mentors/akshat-prasad",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAVFRWKioq0tLTKyso3Nzf___-YmJhjY2Pm5ubU1NTz8_OlpaVKSkolJSXAwMD3z-pUAAAACHRSTlMAEXW65fz_Was6ZoAAAAEZSURBVHgBZJIFksQwDASDs7blMYT-_9SLVQrVdThi6Ix-GKcZJ_M0Dn33ph_xYXyJf_jHrzMGKM4HkeAdlOFtF4WGxMe2RyORknGShUxotLiaS2CJMGJh0KzMMFHwoqotes0msqAudfHAej4EhVFzGlXTVRYWblkfslPU7wTsPLAUINMnbmjvQgdM3Qx4ZqyUSLpIxhYx0wNzp6nqjc1qIzVXvXUaEirdgCbVOihvocONewsDgZW44Wpun4R2GJHrlZCVklVVObhZKdaEHZUeuFoZrQmDZliAwuJz9kXfrX3a-JXSbsoKiDXeRnaw7ED2Pn9GpqZqduiw8_Eetq3JVmnUZ02eBdt9qDX4_bNgf8OeNAkmarzZAQDvZBeD_yAWGQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=CilodHRwczovL2FkcGxpc3Qub3JnL21lbnRvcnMvYWtzaGF0LXByYXNhZBIEGgIIABqJBBICCAAaAggBIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA4QMIABAAGAAgACpVCgZha3NoYXQVgMeAQBoP4KSF4KSV4KWN4KS34KSkGg_gpIXgpJXgpY3gpLfgpLAaEuCkheCkleCljeCkt-CksOCkvhoHYWtzaGF0YRoHYWtzaGl0YSouCgZwcmFzYWQVXXx5QBoS4KSq4KWN4KSw4KS44KS-4KSmGgtpdjtkO3ByYXNhZCpUCglwb3J0Zm9saW8Vt0mKPxoh4KSq4KWL4KSw4KWN4KSf4KSr4KWL4KSy4KS_4KSv4KWLGg5pdjtkO3BvcnRmb2xpbxoPaXY7ZDtwb3J0Zm9saW9zMilodHRwczovL2FkcGxpc3Qub3JnL21lbnRvcnMvYWtzaGF0LXByYXNhZDouPGI-QWtzaGF0IFByYXNhZDwvYj4gLSBEZXNpZ24gTWVudG9yIC0gQURQTGlzdEKeAUkmIzM5O20gYW4gPGI-SW50ZXJhY3Rpb24gRGVzaWduZXIgd2l0aCA3LjUgeWVhcnMgb2YgZXhwZXJpZW5jZTwvYj4gYW5kIGEgTWFzdGVyJiMzOTtzIGluIEhDSSwgcGFzc2lvbmF0ZSBhYm91dCBjcmVhdGluZyBpbXBhY3RmdWwgYW5kIHVzZXItY2VudGVyZWQgcHJvZHVjdHMuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=CilodHRwczovL2FkcGxpc3Qub3JnL21lbnRvcnMvYWtzaGF0LXByYXNhZBIEGgIIABqJBBICCAAaAggBIgAqADIGCAMSAmluOgBCBAgCECNKAFoAcgB6AIJA4QMIABAAGAAgACpVCgZha3NoYXQVgMeAQBoP4KSF4KSV4KWN4KS34KSkGg_gpIXgpJXgpY3gpLfgpLAaEuCkheCkleCljeCkt-CksOCkvhoHYWtzaGF0YRoHYWtzaGl0YSouCgZwcmFzYWQVXXx5QBoS4KSq4KWN4KSw4KS44KS-4KSmGgtpdjtkO3ByYXNhZCpUCglwb3J0Zm9saW8Vt0mKPxoh4KSq4KWL4KSw4KWN4KSf4KSr4KWL4KSy4KS_4KSv4KWLGg5pdjtkO3BvcnRmb2xpbxoPaXY7ZDtwb3J0Zm9saW9zMilodHRwczovL2FkcGxpc3Qub3JnL21lbnRvcnMvYWtzaGF0LXByYXNhZDouPGI-QWtzaGF0IFByYXNhZDwvYj4gLSBEZXNpZ24gTWVudG9yIC0gQURQTGlzdEKeAUkmIzM5O20gYW4gPGI-SW50ZXJhY3Rpb24gRGVzaWduZXIgd2l0aCA3LjUgeWVhcnMgb2YgZXhwZXJpZW5jZTwvYj4gYW5kIGEgTWFzdGVyJiMzOTtzIGluIEhDSSwgcGFzc2lvbmF0ZSBhYm91dCBjcmVhdGluZyBpbXBhY3RmdWwgYW5kIHVzZXItY2VudGVyZWQgcHJvZHVjdHMuIgIQAUgAWABoAA",
+      "source": "ADPList"
+    },
+    {
+      "position": 8,
+      "title": "Akshita Prasad's Portfolio",
+      "link": "https://nextleap.app/portfolio/akshita-prasad",
+      "redirect_link": "https://www.google.co.in/url?sa=t&url=https://nextleap.app/portfolio/akshita-prasad&usg=AOvVaw0Z9joynQGibNMvuz2cANbs",
+      "displayed_link": "https://nextleap.app › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAAAp0lEQVR4Ab3TIQyCQBiG4b8nZjGQTBQyfWajnd53kWSz0LvRarSPUSk02sULbldfN9Vj_t4obPfmp3zhk_02X0wqWS4pONxKkXb03t7rGGhhd_S8m4o_UAE1c5UGV8DjmiKvOwCnwQTQySsDcFLAAVY-XYA-Ahr5BjgFPFAGYMFHQBbAGAebAAYgAiTUpQFZerB6xUMDp4D7AQOcFTBgZtBPJv1xVoAn2r3GKmT5GrUAAAAASUVORK5CYII.png",
+      "snippet": "Working at Technip Energies as Process Engineer . Explore Akshita Prasad's portfolio featuring a diverse collection of projects, skills, and achievements.",
+      "snippet_highlighted_words": [
+        "Explore Akshita Prasad's portfolio"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Working at Technip Energies as Process Engineer . Explore Akshita Prasad's portfolio featuring a diverse collection of projects, skills, and achievements.",
+          "source_info_link": "https://nextleap.app/portfolio/akshita-prasad",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAAAp0lEQVR4Ab3TIQyCQBiG4b8nZjGQTBQyfWajnd53kWSz0LvRarSPUSk02sULbldfN9Vj_t4obPfmp3zhk_02X0wqWS4pONxKkXb03t7rGGhhd_S8m4o_UAE1c5UGV8DjmiKvOwCnwQTQySsDcFLAAVY-XYA-Ahr5BjgFPFAGYMFHQBbAGAebAAYgAiTUpQFZerB6xUMDp4D7AQOcFTBgZtBPJv1xVoAn2r3GKmT5GrUAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "hi"
+        ],
+        "regions": [
+          "IN"
+        ]
+      },
+      "about_page_link": "https://www.google.co.in/search/about-this-result?origin=www.google.com&req=Ci1odHRwczovL25leHRsZWFwLmFwcC9wb3J0Zm9saW8vYWtzaGl0YS1wcmFzYWQSBBoCCAAakgQSABoAIgAqADIGCAESAmluOgBCBAgCECNKAFoAcgB6AIJA7gMIABAAGAAgACpVCgZha3NoYXQVAAAAABoP4KSF4KSV4KWN4KS34KSkGg_gpIXgpJXgpY3gpLfgpLAaEuCkheCkleCljeCkt-CksOCkvhoHYWtzaGF0YRoHYWtzaGl0YSouCgZwcmFzYWQVq6oiQBoS4KSq4KWN4KSw4KS44KS-4KSmGgtpdjtkO3ByYXNhZCpUCglwb3J0Zm9saW8V3ghxQBoh4KSq4KWL4KSw4KWN4KSf4KSr4KWL4KSy4KS_4KSv4KWLGg5pdjtkO3BvcnRmb2xpbxoPaXY7ZDtwb3J0Zm9saW9zMi1odHRwczovL25leHRsZWFwLmFwcC9wb3J0Zm9saW8vYWtzaGl0YS1wcmFzYWQ6MDxiPkFrc2hpdGEgUHJhc2FkJiMzOTtzIFBvcnRmb2xpbzwvYj4gLSBOZXh0TGVhcEKlAVdvcmtpbmcgYXQgVGVjaG5pcCBFbmVyZ2llcyBhcyBQcm9jZXNzIEVuZ2luZWVyIC4gPGI-RXhwbG9yZSBBa3NoaXRhIFByYXNhZCYjMzk7cyBwb3J0Zm9saW88L2I-IGZlYXR1cmluZyBhIGRpdmVyc2UgY29sbGVjdGlvbiBvZiBwcm9qZWN0cywgc2tpbGxzLCBhbmQgYWNoaWV2ZW1lbnRzLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.in&req_token=Ci1odHRwczovL25leHRsZWFwLmFwcC9wb3J0Zm9saW8vYWtzaGl0YS1wcmFzYWQSBBoCCAAakgQSABoAIgAqADIGCAESAmluOgBCBAgCECNKAFoAcgB6AIJA7gMIABAAGAAgACpVCgZha3NoYXQVAAAAABoP4KSF4KSV4KWN4KS34KSkGg_gpIXgpJXgpY3gpLfgpLAaEuCkheCkleCljeCkt-CksOCkvhoHYWtzaGF0YRoHYWtzaGl0YSouCgZwcmFzYWQVq6oiQBoS4KSq4KWN4KSw4KS44KS-4KSmGgtpdjtkO3ByYXNhZCpUCglwb3J0Zm9saW8V3ghxQBoh4KSq4KWL4KSw4KWN4KSf4KSr4KWL4KSy4KS_4KSv4KWLGg5pdjtkO3BvcnRmb2xpbxoPaXY7ZDtwb3J0Zm9saW9zMi1odHRwczovL25leHRsZWFwLmFwcC9wb3J0Zm9saW8vYWtzaGl0YS1wcmFzYWQ6MDxiPkFrc2hpdGEgUHJhc2FkJiMzOTtzIFBvcnRmb2xpbzwvYj4gLSBOZXh0TGVhcEKlAVdvcmtpbmcgYXQgVGVjaG5pcCBFbmVyZ2llcyBhcyBQcm9jZXNzIEVuZ2luZWVyIC4gPGI-RXhwbG9yZSBBa3NoaXRhIFByYXNhZCYjMzk7cyBwb3J0Zm9saW88L2I-IGZlYXR1cmluZyBhIGRpdmVyc2UgY29sbGVjdGlvbiBvZiBwcm9qZWN0cywgc2tpbGxzLCBhbmQgYWNoaWV2ZW1lbnRzLiICEAFIAFgAaAA",
+      "missing": [
+        "Akshat"
+      ],
+      "must_include": {
+        "word": "Akshat",
+        "link": "https://www.google.co.in/search?sca_esv=7e93898b9a8b4b36&gl=in&hl=hi&sxsrf=AKL5yDiDbh-3VgxeW_uGdy2XGEq9vlbFdw:1796732417182&q=%22Akshat%22+Prasad+Portfolio&sa=X&ved=2ahUKEwif2e3r5cOYAxVylYkEHVmWBYMQ5t4CegQIOhAB"
+      },
+      "source": "NextLeap"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.co.in/search?q=Akshat+Prasad+Portfolio&sca_esv=7e93898b9a8b4b36&gl=in&hl=hi&sxsrf=AKL5yDiDbh-3VgxeW_uGdy2XGEq9vlbFdw:1796732417182&ei=AfYXa9_UCvKqptQP2ayWmAg&start=10&sa=N&sstk=AYl2yk8J5RYTDBxgbJd2QiIlabTCFNpQY3KitxolLRo8ENDPXCnYvCs_sZ67zScRZwwC2r70YPkXfQacu98hh_RzQIgtxfXQ_xYvaQ&ved=2ahUKEwif2e3r5cOYAxVylYkEHVmWBYMQ8NMDegQIJxAK",
+    "other_pages": {
+      "2": "https://www.google.co.in/search?q=Akshat+Prasad+Portfolio&sca_esv=7e93898b9a8b4b36&gl=in&hl=hi&sxsrf=AKL5yDiDbh-3VgxeW_uGdy2XGEq9vlbFdw:1796732417182&ei=AfYXa9_UCvKqptQP2ayWmAg&start=10&sa=N&sstk=AYl2yk8J5RYTDBxgbJd2QiIlabTCFNpQY3KitxolLRo8ENDPXCnYvCs_sZ67zScRZwwC2r70YPkXfQacu98hh_RzQIgtxfXQ_xYvaQ&ved=2ahUKEwif2e3r5cOYAxVylYkEHVmWBYMQ8tMDegQIJxAE",
+      "3": "https://www.google.co.in/search?q=Akshat+Prasad+Portfolio&sca_esv=7e93898b9a8b4b36&gl=in&hl=hi&sxsrf=AKL5yDiDbh-3VgxeW_uGdy2XGEq9vlbFdw:1796732417182&ei=AfYXa9_UCvKqptQP2ayWmAg&start=20&sa=N&sstk=AYl2yk8J5RYTDBxgbJd2QiIlabTCFNpQY3KitxolLRo8ENDPXCnYvCs_sZ67zScRZwwC2r70YPkXfQacu98hh_RzQIgtxfXQ_xYvaQ&ved=2ahUKEwif2e3r5cOYAxVylYkEHVmWBYMQ8tMDegQIJxAG",
+      "4": "https://www.google.co.in/search?q=Akshat+Prasad+Portfolio&sca_esv=7e93898b9a8b4b36&gl=in&hl=hi&sxsrf=AKL5yDiDbh-3VgxeW_uGdy2XGEq9vlbFdw:1796732417182&ei=AfYXa9_UCvKqptQP2ayWmAg&start=30&sa=N&sstk=AYl2yk8J5RYTDBxgbJd2QiIlabTCFNpQY3KitxolLRo8ENDPXCnYvCs_sZ67zScRZwwC2r70YPkXfQacu98hh_RzQIgtxfXQ_xYvaQ&ved=2ahUKEwif2e3r5cOYAxVylYkEHVmWBYMQ8tMDegQIJxAI"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Akshat+Prasad+Portfolio&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Akshat+Prasad+Portfolio&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Akshat+Prasad+Portfolio&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Akshat+Prasad+Portfolio&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.co.in&hl=hi&location=India&q=Akshat+Prasad+Portfolio&start=30"
+    }
+  }
+}

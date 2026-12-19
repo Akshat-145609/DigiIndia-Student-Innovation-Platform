@@ -773,6 +773,16 @@
     <script src="/js/ecosystem-sync.js"></script>
     <script src="/js/ai_assistant.js"></script>
     <script>
+        function stripHtmlAndSanitize(str) {
+            if (str === null || str === undefined) return "";
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
+
         let currentUser = API.getUser();
         let activeRoomId = "";
         let currentAITab = "assistant";
@@ -1648,6 +1658,17 @@
 
         async function handleUnlinkDpgNotes() {
             try {
+                const dpgUid = cachedEcosystemLinks?.dpgnotes?.dpgUid || "";
+                const dpgSess = EcosystemSync.getStoredSession(EcosystemSync.DPG_SESSION_KEY);
+                if (dpgUid && dpgSess?.idToken) {
+                    await EcosystemSync.fsPatchFields("dpgnotes", `users/${dpgUid}`, {
+                        linkedDigiIndiaUid: null,
+                        linkedDigiIndiaSpn: null,
+                        linkedDigiIndiaEmail: null,
+                        digiIndiaLinkedAt: null
+                    }, dpgSess.idToken).catch(() => {});
+                    await EcosystemSync.fsRequest("dpgnotes", `digiindia_links/${dpgUid}`, "DELETE", null, dpgSess.idToken).catch(() => {});
+                }
                 await API.request("/students/ecosystem-links/dpgnotes", { method: "DELETE" });
                 localStorage.removeItem(EcosystemSync.DPG_SESSION_KEY);
                 API.showToast("DPGNotes account unlinked.", "info");
@@ -1677,6 +1698,13 @@
 
         async function handleUnlinkAnh() {
             try {
+                const anhUid = cachedEcosystemLinks?.anh?.anhUid || "";
+                const anhSess = EcosystemSync.getStoredSession(EcosystemSync.ANH_SESSION_KEY);
+                if (anhUid && anhSess?.idToken) {
+                    await EcosystemSync.fsPatchFields("anh-dashboard-881238", `users/${anhUid}`, {
+                        "linked_accounts.digiindia": { linked: false }
+                    }, anhSess.idToken).catch(() => {});
+                }
                 await API.request("/students/ecosystem-links/anh", { method: "DELETE" });
                 localStorage.removeItem(EcosystemSync.ANH_SESSION_KEY);
                 API.showToast("ANH Dashboard unlinked.", "info");

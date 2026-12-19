@@ -2,6 +2,22 @@ rules_version = '2';
 
 service cloud.firestore {
   match /databases/{database}/documents {
+    // Cross-ecosystem account links (DPGNotes & ANH Dashboard)
+    match /linked_ecosystems/{uid} {
+      allow read, write: if true;
+    }
+
+    // Daily search quota tracking (Guest 3/day, Verified Student 5/day, reset 00:00:00 IST)
+    match /search_quotas/{quotaKey} {
+      allow read, write: if true;
+    }
+
+    // Cross-project 2FA verification challenges (DPGNotes / ANH Dashboard)
+    match /digiindia_2fa_challenges/{challengeId} {
+      allow read, write: if true;
+    }
+
+    // Default rule preserving FastAPI REST & Admin SDK persistence
     match /{document=**} {
       allow read, write: if true;
     }

@@ -256,10 +256,108 @@
 
     <div id="toast-container"></div>
 
+    <!-- Ecosystem 2FA Verification Modal (Long-Interval Cookie Trigger) -->
+    <div class="modal fade" id="ecosystem2faModal" tabindex="-1" data-bs-backdrop="static">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content glass-card border-0 p-3 shadow-lg">
+                <div class="modal-header border-0 pb-1">
+                    <h5 class="modal-title fw-bold text-primary"><i class="bi bi-shield-lock-fill me-2"></i>2-Factor Verification Required</h5>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-muted mb-3">
+                        You are logging in after a long interval since your last logout (tracked via browser cookie preferences). Verify using your linked ecosystem account to continue.
+                    </p>
+                    <div id="twoFaProviderButtons" class="d-grid gap-2 mb-3"></div>
+                    <div id="twoFaPasskeyBox" class="d-none border-top pt-3">
+                        <label class="form-label small fw-semibold">Or Enter 12-Digit ANH Backup Passkey</label>
+                        <div class="input-group input-group-sm">
+                            <input type="text" id="twoFaPasskeyInput" class="form-control" placeholder="XXXX-XXXX-XXXX">
+                            <button type="button" class="btn btn-primary" onclick="verifyAnhPasskey2FA()">Verify Passkey</button>
+                        </div>
+                    </div>
+                    <div id="twoFaStatusMsg" class="small mt-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="/js/config.js"></script>
     <script src="/js/api.js"></script>
+    <script src="/js/ecosystem-sync.js"></script>
     <script>
+        let pending2faLogin = null;
+
+        function completeLoginRedirect(res) {
+            API.setToken(res.token);
+            API.setUser(res.student);
+            if (window.EcosystemSync?.Cookie2FA) {
+                EcosystemSync.Cookie2FA.recordVerified(res.student.uid);
+            }
+            API.showToast("Login successful! Redirecting to Dashboard...", "success");
+            setTimeout(() => {
+                if (res.student.role === "admin") {
+                    window.location.href = "/Admin.html";
+                } else {
+                    window.location.href = "/dashboard.html";
+                }
+            }, 900);
+        }
+
+        async function verifyDpg2FA() {
+            const msgEl = document.getElementById("twoFaStatusMsg");
+            try {
+                msgEl.innerHTML = '<span class="text-primary">Opening DPGNotes SSO verification...</span>';
+                const dpgPayload = await EcosystemSync.openDpgNotesSso();
+                if (!pending2faLogin) return;
+                const elig = pending2faLogin.elig;
+                if (dpgPayload.uid !== elig.dpgUid && String(dpgPayload.email || "").toLowerCase() !== String(elig.email || "").toLowerCase()) {
+                    throw new Error("Signed-in DPGNotes account does not match your linked DigiIndia account.");
+                }
+                bootstrap.Modal.getInstance(document.getElementById("ecosystem2faModal"))?.hide();
+                completeLoginRedirect(pending2faLogin.loginRes);
+            } catch (err) {
+                msgEl.innerHTML = `<span class="text-danger">${err.message}</span>`;
+            }
+        }
+
+        async function verifyAnh2FA() {
+            const msgEl = document.getElementById("twoFaStatusMsg");
+            try {
+                msgEl.innerHTML = '<span class="text-primary">Opening ANH Dashboard verification...</span>';
+                const anhPayload = await EcosystemSync.openAnhSso();
+                if (!pending2faLogin) return;
+                const elig = pending2faLogin.elig;
+                if (anhPayload.uid !== elig.anhUid && String(anhPayload.email || "").toLowerCase() !== String(elig.email || "").toLowerCase()) {
+                    throw new Error("Signed-in ANH Dashboard account does not match your linked DigiIndia account.");
+                }
+                bootstrap.Modal.getInstance(document.getElementById("ecosystem2faModal"))?.hide();
+                completeLoginRedirect(pending2faLogin.loginRes);
+            } catch (err) {
+                msgEl.innerHTML = `<span class="text-danger">${err.message}</span>`;
+            }
+        }
+
+        async function verifyAnhPasskey2FA() {
+            const msgEl = document.getElementById("twoFaStatusMsg");
+            const passkey = (document.getElementById("twoFaPasskeyInput").value || "").trim();
+            if (!passkey || !pending2faLogin) return;
+            try {
+                msgEl.innerHTML = '<span class="text-primary">Verifying ANH Passkey...</span>';
+                const resp = await fetch(`${EcosystemSync.DPG_API_BASE}/api/anh/passkeys/verify`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ email: pending2faLogin.elig.email, passkey })
+                });
+                const data = await resp.json().catch(() => ({}));
+                if (!resp.ok || !data.valid) throw new Error(data.message || "Invalid ANH backup passkey.");
+                bootstrap.Modal.getInstance(document.getElementById("ecosystem2faModal"))?.hide();
+                completeLoginRedirect(pending2faLogin.loginRes);
+            } catch (err) {
+                msgEl.innerHTML = `<span class="text-danger">${err.message}</span>`;
+            }
+        }
+
         document.getElementById("homeLoginForm").addEventListener("submit", async (e) => {
             e.preventDefault();
             const identifier = document.getElementById("loginIdentifier").value.trim();
@@ -270,16 +368,35 @@
                     method: "POST",
                     body: JSON.stringify({ identifier, password })
                 });
-                API.setToken(res.token);
-                API.setUser(res.student);
-                API.showToast("Login successful! Redirecting to Dashboard...", "success");
-                setTimeout(() => {
-                    if (res.student.role === "admin") {
-                        window.location.href = "/Admin.html";
-                    } else {
-                        window.location.href = "/dashboard.html";
+
+                // Check cookie-tracked long-interval 2FA only if user has linked DPGNotes or ANH
+                let elig = { eligible: false };
+                try {
+                    elig = await API.request("/auth/2fa/eligibility", {
+                        method: "POST",
+                        body: JSON.stringify({ identifier })
+                    });
+                } catch {}
+
+                if (elig.eligible && window.EcosystemSync?.Cookie2FA?.needs2FA(res.student.uid, elig.cookie2faEnabled)) {
+                    pending2faLogin = { loginRes: res, elig };
+                    const btnBox = document.getElementById("twoFaProviderButtons");
+                    btnBox.innerHTML = "";
+                    if (elig.dpgLinked) {
+                        btnBox.innerHTML += `<button type="button" class="btn btn-primary" onclick="verifyDpg2FA()"><i class="bi bi-journal-check me-2"></i>Verify with Linked DPGNotes</button>`;
                     }
-                }, 1000);
+                    if (elig.anhLinked) {
+                        btnBox.innerHTML += `<button type="button" class="btn btn-outline-primary" onclick="verifyAnh2FA()"><i class="bi bi-shield-check me-2"></i>Verify with Linked ANH Dashboard</button>`;
+                        document.getElementById("twoFaPasskeyBox").classList.remove("d-none");
+                    } else {
+                        document.getElementById("twoFaPasskeyBox").classList.add("d-none");
+                    }
+                    document.getElementById("twoFaStatusMsg").innerHTML = "";
+                    new bootstrap.Modal(document.getElementById("ecosystem2faModal")).show();
+                    return;
+                }
+
+                completeLoginRedirect(res);
             } catch (err) {
                 API.showToast(err.message, "error");
             }

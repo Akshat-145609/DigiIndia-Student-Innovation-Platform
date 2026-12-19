@@ -122,15 +122,63 @@ class NetworkService:
     def list_network(uid: str):
         followers = followers_repo.query(filters=[("followingUID", "==", uid)])
         following = followers_repo.query(filters=[("followerUID", "==", uid)])
-        connections = connections_repo.query(filters=[("studentA", "==", uid)]) + connections_repo.query(filters=[("studentB", "==", uid)])
+        raw_conns = connections_repo.query(filters=[("studentA", "==", uid)]) + connections_repo.query(filters=[("studentB", "==", uid)])
         pending_requests = requests_repo.query(filters=[("receiverUID", "==", uid), ("status", "==", "pending")])
+
+        # Build fast O(1) lookup map of profiles to avoid N+1 Firestore roundtrips
+        all_profiles = profiles_repo.query(limit=300)
+        prof_map = {}
+        for p in all_profiles:
+            p_uid = p.get("studentUID") or p.get("profileId") or p.get("id")
+            if p_uid:
+                prof_map[p_uid] = p
+
+        def _peer_card(peer_uid: str):
+            p = prof_map.get(peer_uid) or profiles_repo.get(peer_uid) or {}
+            room_id = f"{min(uid, peer_uid)}_{max(uid, peer_uid)}"
+            return {
+                "peerUID": peer_uid,
+                "roomId": room_id,
+                "fullName": p.get("fullName", "Student Innovator"),
+                "spn": p.get("spn", "--------"),
+                "college": p.get("college", "University"),
+                "course": p.get("course", ""),
+                "avatarURL": p.get("avatarURL", ""),
+                "trustScore": p.get("trustScore", 80),
+            }
+
+        seen_conns = set()
+        detailed_connections = []
+        for c in raw_conns:
+            peer_uid = c.get("studentB") if c.get("studentA") == uid else c.get("studentA")
+            if not peer_uid or peer_uid == uid or peer_uid in seen_conns:
+                continue
+            seen_conns.add(peer_uid)
+            detailed_connections.append(_peer_card(peer_uid))
+
+        seen_followers = set()
+        detailed_followers = []
+        for f in followers:
+            f_uid = f.get("followerUID")
+            if f_uid and f_uid != uid and f_uid not in seen_followers:
+                seen_followers.add(f_uid)
+                detailed_followers.append(_peer_card(f_uid))
+
+        seen_following = set()
+        detailed_following = []
+        for f in following:
+            f_uid = f.get("followingUID")
+            if f_uid and f_uid != uid and f_uid not in seen_following:
+                seen_following.add(f_uid)
+                detailed_following.append(_peer_card(f_uid))
 
         detailed_pending = []
         for r in pending_requests:
-            sender_profile = profiles_repo.get(r.get("senderUID")) or {}
+            s_uid = r.get("senderUID")
+            sender_profile = prof_map.get(s_uid) or profiles_repo.get(s_uid) or {}
             detailed_pending.append({
                 "requestId": r.get("requestId"),
-                "senderUID": r.get("senderUID"),
+                "senderUID": s_uid,
                 "senderName": sender_profile.get("fullName", "Student"),
                 "spn": sender_profile.get("spn", "--------"),
                 "college": sender_profile.get("college", "University"),
@@ -139,9 +187,12 @@ class NetworkService:
             })
 
         return {
-            "followersCount": len(followers),
-            "followingCount": len(following),
-            "connectionsCount": len(connections),
+            "followersCount": len(detailed_followers),
+            "followingCount": len(detailed_following),
+            "connectionsCount": len(detailed_connections),
+            "connections": detailed_connections,
+            "followers": detailed_followers,
+            "following": detailed_following,
             "pendingRequests": detailed_pending
         }
 

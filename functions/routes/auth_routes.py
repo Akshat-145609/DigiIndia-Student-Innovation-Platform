@@ -1,6 +1,7 @@
 from fastapi import APIRouter, HTTPException, Depends
 from models.schemas import StudentRegisterSchema, LoginSchema, OTPRequestSchema, OTPVerifySchema
 from services.auth_service import AuthService
+from services.ecosystem_service import EcosystemService
 from middleware.auth_middleware import require_authenticated_user
 
 router = APIRouter(prefix="/auth", tags=["Authentication"])
@@ -78,4 +79,13 @@ def reset_password(schema: ResetConfirmSchema):
         return AuthService.reset_password_with_otp(schema.identifier, schema.otp, schema.newPassword)
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
+
+
+class TwoFaCheckSchema(BaseModel):
+    identifier: str
+
+
+@router.post("/2fa/eligibility")
+def check_2fa_eligibility(schema: TwoFaCheckSchema):
+    return EcosystemService.check_2fa_eligibility(schema.identifier)
 

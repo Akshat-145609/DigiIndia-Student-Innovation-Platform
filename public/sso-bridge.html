@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigiIndia SSO Bridge</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-light d-flex align-items-center justify-content-center min-vh-100 p-3">
+  <div class="card shadow-sm border-0 rounded-4 p-4" style="max-width: 420px; width: 100%;">
+    <h5 class="fw-bold text-primary mb-1">DigiIndia Student SSO</h5>
+    <p class="small text-muted mb-3">Authenticate your verified DigiIndia Student account to link with <span id="targetAppLabel">Ecosystem App</span>.</p>
+    <div id="ssoStatus" class="alert alert-info py-2 small d-none"></div>
+    <form id="ssoLoginForm">
+      <div class="mb-2">
+        <label class="form-label small fw-semibold">Email or SPN</label>
+        <input type="text" id="ssoIdentifier" class="form-control rounded-3" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label small fw-semibold">Password</label>
+        <input type="password" id="ssoPassword" class="form-control rounded-3" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100 rounded-3">Sign In &amp; Authorize Link</button>
+    </form>
+  </div>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/api.js"></script>
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const ssoApp = params.get("sso_app") || "ecosystem";
+      const ssoOrigin = params.get("sso_origin") || "*";
+      document.getElementById("targetAppLabel").textContent = ssoApp;
+
+      const ALLOWED_ORIGINS = [
+        "https://dpgnotes.web.app",
+        "https://dpgnotes.firebaseapp.com",
+        "https://anh-dashboard-881238.web.app",
+        "https://anh-dashboard-881238.firebaseapp.com",
+        "http://localhost:5000",
+        "http://127.0.0.1:5000",
+        "http://localhost:8000",
+        "http://127.0.0.1:8000"
+      ];
+
+      function showStatus(msg, type = "info") {
+        const el = document.getElementById("ssoStatus");
+        el.className = `alert alert-${type} py-2 small`;
+        el.textContent = msg;
+        el.classList.remove("d-none");
+      }
+
+      async function dispatchProfileToOpener() {
+        const me = await API.request("/students/profile/me");
+        const targetOrigin = ALLOWED_ORIGINS.includes(ssoOrigin) ? ssoOrigin : "*";
+        if (window.opener) {
+          window.opener.postMessage({
+            type: "DIGIINDIA_SSO_TOKEN",
+            ssoApp,
+            token: API.getToken(),
+            uid: me.uid,
+            spn: me.spn,
+            email: me.email,
+            role: me.role,
+            verificationStatus: me.verificationStatus,
+            linkedAccounts: me.linkedAccounts || {},
+            profile: me.profile || {}
+          }, targetOrigin);
+          showStatus("Authorized! Returning to " + ssoApp + "...", "success");
+          setTimeout(() => window.close(), 500);
+        }
+      }
+
+      if (API.getToken()) {
+        showStatus("Existing DigiIndia session found. Authorizing...", "info");
+        dispatchProfileToOpener().catch(() => {
+          document.getElementById("ssoStatus").classList.add("d-none");
+        });
+      }
+
+      document.getElementById("ssoLoginForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        try {
+          showStatus("Signing in...", "info");
+          const res = await API.request("/auth/login", {
+            method: "POST",
+            body: JSON.stringify({
+              identifier: document.getElementById("ssoIdentifier").value.trim(),
+              password: document.getElementById("ssoPassword").value
+            })
+          });
+          API.setToken(res.token);
+          API.setUser(res.student);
+          await dispatchProfileToOpener();
+        } catch (err) {
+          showStatus(err.message || "Authentication failed.", "danger");
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

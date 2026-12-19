@@ -1,7 +1,9 @@
 import urllib.parse
 import html as pyhtml
-from fastapi import APIRouter
+from fastapi import APIRouter, Depends, Body
 from fastapi.responses import HTMLResponse, JSONResponse
+from middleware.auth_middleware import get_current_user
+from services.ecosystem_service import EcosystemService
 from services.search_service import SearchService
 from services.vector_search_service import VectorSearchEngine
 from services.digibot_service import DigiBotCrawler
@@ -367,5 +369,20 @@ def handle_search_redirect(url: str = "", format: str = "html"):
 </body>
 </html>"""
     return HTMLResponse(content=html_content)
+
+
+@router.get("/quota")
+def get_search_quota(guestId: str = "", feature: str = "search", user: dict = Depends(get_current_user)):
+    uid = user.get("uid", "") if user else ""
+    return EcosystemService.get_search_quota(uid=uid, guest_id=guestId, feature=feature)
+
+
+@router.post("/quota/consume")
+def consume_search_quota(payload: dict = Body(default={}), user: dict = Depends(get_current_user)):
+    uid = user.get("uid", "") if user else ""
+    guest_id = str(payload.get("guestId") or "")
+    paid_with_coins = bool(payload.get("paidWithDpgCoins", False))
+    feature = str(payload.get("feature") or "search")
+    return EcosystemService.consume_search_quota(uid=uid, guest_id=guest_id, paid_with_dpg_coins=paid_with_coins, feature=feature)
 
 

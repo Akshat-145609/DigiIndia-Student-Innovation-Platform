@@ -42,6 +42,7 @@ class StudentService:
             "role": student.get("role", "student"),
             "status": student.get("status", "active"),
             "verificationStatus": student.get("verificationStatus", "pending"),
+            "linkedAccounts": student.get("linkedAccounts") or {},
             "profile": profile
         }
 

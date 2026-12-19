@@ -1043,6 +1043,9 @@
                 <button class="serp-tab-btn" onclick="setSerpCategory('semantic', this)">
                     <i class="bi bi-cpu text-purple"></i>Semantic RAG
                 </button>
+                <button class="serp-tab-btn" onclick="setSerpCategory('dpgnotes', this)">
+                    <i class="bi bi-journal-bookmark-fill text-primary"></i>DPGNotes
+                </button>
                 <button class="serp-tab-btn ms-auto text-primary" onclick="triggerDigiBot()">
                     <i class="bi bi-robot"></i>Run DigiBot
                 </button>
@@ -1186,11 +1189,33 @@
     </div>
 
 
+    <!-- Quota Exceeded Custom Modal -->
+    <div class="modal fade" id="searchQuotaModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4 p-3">
+                <div class="modal-header border-0 pb-1">
+                    <h5 class="modal-title fw-bold text-danger"><i class="bi bi-hourglass-split me-2"></i>Daily Search Quota Exceeded</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-muted mb-2" id="quotaModalReason">You have reached your daily free search query limit.</p>
+                    <div class="alert alert-light border small mb-3">
+                        <i class="bi bi-clock me-1 text-primary"></i>Daily Free Quota resets at <strong>00:00:00 IST</strong>
+                        (<span id="quotaIstCountdown" class="fw-semibold text-primary">--:--:--</span> remaining).
+                    </div>
+                    <div id="quotaModalActions" class="d-grid gap-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- SCRIPT DEPENDENCIES (IN STRICT SAFE ORDER) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script src="/js/config.js"></script>
     <script src="/js/api.js"></script>
+    <script src="/js/ecosystem-sync.js"></script>
+    <script src="https://dpgnotes.web.app/contributor-hover-card.js" defer></script>
     <script src="/js/network.js"></script>
 
     <script>
@@ -2418,6 +2443,8 @@
 
         async function sendAiChatMessage(text) {
             if (!text || isAiChatLoading) return;
+            const allowed = await enforceSearchQuota(text, "ai_overview", 1200);
+            if (!allowed) return;
             isAiChatLoading = true;
 
             // Push User Message
@@ -3024,6 +3051,129 @@
             container.innerHTML = html;
         }
 
+        function renderDpgNotesCard(item) {
+            const safeUrl = stripHtmlAndSanitize(item.url || "https://dpgnotes.web.app");
+            const safeTitle = stripHtmlAndSanitize(item.title || "DPGNotes Resource");
+            const safeDesc = stripHtmlAndSanitize(item.description || "");
+            const safeAuthor = stripHtmlAndSanitize(item.authorName || "DPGNotes Contributor");
+            const authorUid = stripHtmlAndSanitize(item.authorUid || "");
+            const profileUrl = authorUid ? `https://dpgnotes.web.app/profile.html?uid=${encodeURIComponent(authorUid)}` : "https://dpgnotes.web.app";
+            return `
+                <div class="card border-0 shadow-sm rounded-4 p-3 mb-3">
+                    <div class="d-flex justify-content-between align-items-start gap-2">
+                        <div>
+                            <span class="badge bg-${item.badgeColor || 'primary'}-subtle text-${item.badgeColor || 'primary'} mb-1">${stripHtmlAndSanitize(item.type)}</span>
+                            <h6 class="fw-bold mb-1">
+                                <a href="${safeUrl}" target="_blank" rel="noopener" class="text-decoration-none text-primary">${safeTitle}</a>
+                            </h6>
+                            <p class="small text-muted mb-2">${safeDesc}</p>
+                            <div class="small text-secondary">
+                                Contributor:
+                                <a href="${profileUrl}" target="_blank" rel="noopener"
+                                   class="contributor-name-link fw-semibold text-decoration-none"
+                                   data-contrib-uid="${authorUid}"
+                                   data-contrib-name="${safeAuthor}">${safeAuthor}</a>
+                            </div>
+                        </div>
+                        <a href="${safeUrl}" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm text-nowrap">Open</a>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderDpgNotesResultsPage(query) {
+            const container = document.getElementById("serpResultsContainer");
+            const items = searchDataCache.get(`dpgnotes_${query}`) || [];
+            document.getElementById("serpStatsText").innerText = `About ${items.length} DPGNotes academic resources`;
+            if (!items.length) {
+                container.innerHTML = `<div class="text-center py-5 text-muted">No matching DPGNotes PDFs, Solutions, or Quizzes found for "${stripHtmlAndSanitize(query)}".</div>`;
+                return;
+            }
+            container.innerHTML = items.map(renderDpgNotesCard).join("");
+        }
+
+        function showQuotaExceededModal(quotaStatus) {
+            const reasonEl = document.getElementById("quotaModalReason");
+            const actionsEl = document.getElementById("quotaModalActions");
+            const cdEl = document.getElementById("quotaIstCountdown");
+
+            const updateCountdown = () => {
+                const now = new Date();
+                const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+                const ist = new Date(utcMs + 5.5 * 3600000);
+                const midnight = new Date(ist);
+                midnight.setHours(24, 0, 0, 0);
+                const diff = Math.max(0, Math.floor((midnight - ist) / 1000));
+                const h = String(Math.floor(diff / 3600)).padStart(2, "0");
+                const m = String(Math.floor((diff % 3600) / 60)).padStart(2, "0");
+                const s = String(diff % 60).padStart(2, "0");
+                if (cdEl) cdEl.textContent = `${h}:${m}:${s}`;
+            };
+            updateCountdown();
+            if (window._quotaCdTimer) clearInterval(window._quotaCdTimer);
+            window._quotaCdTimer = setInterval(updateCountdown, 1000);
+
+            if (!quotaStatus.isAuthenticated) {
+                reasonEl.textContent = `Guest users get ${quotaStatus.limit} free queries per day. Create a DigiIndia Student account or sign in for 5 daily free queries!`;
+                actionsEl.innerHTML = `
+                    <a href="/CreateAccount.html" class="btn btn-primary">Create DigiIndia Student Account</a>
+                    <a href="/index.html" class="btn btn-outline-primary">Sign In to DigiIndia</a>
+                `;
+            } else if (!quotaStatus.dpgLinked) {
+                const cost = quotaStatus.coinCostPerQuery || 800;
+                reasonEl.textContent = `You have used all ${quotaStatus.limit} daily free queries. Link your DPGNotes Student account in Settings to continue using ${cost} DPGCoins per request.`;
+                actionsEl.innerHTML = `
+                    <a href="/dashboard.html#settings" class="btn btn-primary">Link DPGNotes Account in Settings</a>
+                    <a href="https://dpgnotes.web.app/earnCoin.html" target="_blank" class="btn btn-outline-secondary">Learn About DPGCoins</a>
+                `;
+            } else {
+                const cost = quotaStatus.coinCostPerQuery || 800;
+                reasonEl.textContent = `Your linked DPGNotes account does not have enough DPGCoins (${cost} DPGCoins required per over-quota request) or session needs re-linking.`;
+                actionsEl.innerHTML = `
+                    <a href="https://dpgnotes.web.app/earnCoin.html" target="_blank" class="btn btn-primary">Earn DPGCoins on DPGNotes</a>
+                    <a href="/dashboard.html#settings" class="btn btn-outline-primary">Re-sync DPGNotes in Settings</a>
+                `;
+            }
+            new bootstrap.Modal(document.getElementById("searchQuotaModal")).show();
+        }
+
+        async function enforceSearchQuota(query, feature = "search", coinCost = 800) {
+            if (!query || !window.EcosystemSync) return true;
+            const guestId = EcosystemSync.getGuestId();
+            const quota = await API.request(`/search/quota?guestId=${encodeURIComponent(guestId)}&feature=${encodeURIComponent(feature)}`).catch(() => null);
+            if (!quota) return true;
+
+            if (!quota.quotaExceeded) {
+                await API.request("/search/quota/consume", {
+                    method: "POST",
+                    body: JSON.stringify({ guestId, paidWithDpgCoins: false, feature })
+                }).catch(() => {});
+                return true;
+            }
+
+            if (quota.dpgLinked) {
+                try {
+                    const links = await API.request("/students/ecosystem-links");
+                    const dpgUid = links?.dpgnotes?.dpgUid;
+                    if (dpgUid) {
+                        const sourceLabel = feature === "ai_overview" ? "DigiIndia AI Overview" : "DigiIndia Search Engine";
+                        const newBal = await EcosystemSync.DpgSearchBridge.deductCoinsForSearch(dpgUid, query, coinCost, sourceLabel);
+                        await API.request("/search/quota/consume", {
+                            method: "POST",
+                            body: JSON.stringify({ guestId, paidWithDpgCoins: true, feature })
+                        });
+                        API.showToast(`Over-quota ${feature === "ai_overview" ? "AI message" : "query"}: ${coinCost} DPGCoins deducted (Remaining: ${newBal}).`, "info");
+                        return true;
+                    }
+                } catch (coinErr) {
+                    API.showToast(coinErr.message, "warning");
+                }
+            }
+
+            showQuotaExceededModal(quota);
+            return false;
+        }
+
         // ==========================================
         // MAIN EXECUTE SERP SEARCH DISPATCHER
         // ==========================================
@@ -3035,6 +3185,12 @@
 
             if (currentSerpCategory === "ai_overview") {
                 renderAiOverviewWorkspace();
+                return;
+            }
+
+            const allowed = await enforceSearchQuota(query);
+            if (!allowed) {
+                container.innerHTML = `<div class="alert alert-warning rounded-4 p-3 my-3">Daily search quota exceeded. Use the modal options or wait until 00:00:00 IST.</div>`;
                 return;
             }
 
@@ -3128,6 +3284,17 @@
                     return;
                 }
 
+                // 6b. DPGNotes Tab
+                if (currentSerpCategory === "dpgnotes") {
+                    const dpgKey = `dpgnotes_${query}`;
+                    if (!searchDataCache.has(dpgKey) && window.EcosystemSync) {
+                        const dpgItems = await EcosystemSync.DpgSearchBridge.searchAll(query).catch(() => []);
+                        searchDataCache.set(dpgKey, dpgItems);
+                    }
+                    renderDpgNotesResultsPage(query);
+                    return;
+                }
+
                 // 7. ALL RESULTS TAB
                 const pKey = `projects_${query}`;
                 if (!searchDataCache.has(pKey)) {
@@ -3139,9 +3306,23 @@
                     const students = await API.request(`/search/students?q=${encodeURIComponent(query)}`).catch(() => []);
                     searchDataCache.set(sKey, students);
                 }
+                const dpgKey = `dpgnotes_${query}`;
+                if (!searchDataCache.has(dpgKey) && window.EcosystemSync) {
+                    const dpgItems = await EcosystemSync.DpgSearchBridge.searchAll(query).catch(() => []);
+                    searchDataCache.set(dpgKey, dpgItems);
+                }
                 syncUserProjectsAndInnovators(query);
 
                 renderAllResultsPage();
+                const dpgItems = searchDataCache.get(dpgKey) || [];
+                if (dpgItems.length) {
+                    container.insertAdjacentHTML("beforeend", `
+                        <div class="mt-4 pt-3 border-top">
+                            <h6 class="fw-bold text-primary mb-3"><i class="bi bi-journal-bookmark-fill me-2"></i>DPGNotes Academic Resources (${dpgItems.length})</h6>
+                            ${dpgItems.slice(0, 6).map(renderDpgNotesCard).join("")}
+                        </div>
+                    `);
+                }
 
             } catch (err) {
                 container.innerHTML = `

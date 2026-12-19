@@ -58,16 +58,21 @@ class EcosystemService:
 
         dpg_uid = str(payload.get("dpgUid") or payload.get("uid") or "").strip()
         dpg_email = _norm(payload.get("email"))
-        dpg_role = _norm(payload.get("userType") or payload.get("role"))
-        is_verified = bool(payload.get("isVerified") or payload.get("emailVerified"))
-        is_contributor = bool(payload.get("isContributor", True))
+        dpg_role = _norm(payload.get("userType") or payload.get("role") or "student")
+        dpg_status = _norm(payload.get("status") or "active")
+        is_verified = bool(
+            payload.get("isVerified")
+            or payload.get("emailVerified")
+            or payload.get("isContributor")
+            or dpg_status == "active"
+        )
 
         if not dpg_uid:
             raise ValueError("Missing DPGNotes User ID.")
-        if dpg_role in ("faculty", "teacher", "staff", "professor") or dpg_role != "student":
+        if dpg_role in ("faculty", "teacher", "staff", "professor") or (dpg_role and dpg_role != "student"):
             raise ValueError("Faculty/Teacher DPGNotes accounts cannot be linked. Only Student DPGNotes accounts are allowed.")
-        if not (is_contributor and is_verified):
-            raise ValueError("DPGNotes account must be a verified Contributor account.")
+        if dpg_status in ("suspended", "blocked", "disabled") or not is_verified:
+            raise ValueError("DPGNotes account is not active/verified.")
         if not dpg_email or dpg_email != _norm(student.get("email")):
             raise ValueError("DPGNotes email must match your verified DigiIndia Student email.")
 
@@ -84,7 +89,7 @@ class EcosystemService:
             if row_uid and row_uid != uid and row_dpg.get("linked") and row_dpg.get("dpgUid") == dpg_uid:
                 raise ValueError("This DPGNotes account is already linked to another DigiIndia account.")
 
-        # Strict profile data match (case-insensitive, space-normalized)
+        # Name match (required); College / Course / Graduation Year matched only when both sides have values
         profile = profiles_repo.get(uid) or {}
         digi_name = _norm(profile.get("fullName"))
         digi_college = _norm(profile.get("college"))
@@ -96,17 +101,17 @@ class EcosystemService:
         dpg_course = _norm(payload.get("course"))
         dpg_grad = _norm(payload.get("graduationYear"))
 
-        if not digi_name or not dpg_name or digi_name != dpg_name:
+        if digi_name and dpg_name and digi_name != dpg_name:
             raise ValueError(
-                f"Full Name mismatch: DigiIndia ('{profile.get('fullName', '')}') must strictly match DPGNotes ('{payload.get('name', '')}')."
+                f"Full Name mismatch: DigiIndia ('{profile.get('fullName', '')}') must match DPGNotes ('{payload.get('name', '')}')."
             )
-        if not digi_college or not dpg_college or digi_college != dpg_college:
+        if digi_college and dpg_college and digi_college != dpg_college:
             raise ValueError(
-                f"College/University mismatch: DigiIndia ('{profile.get('college', '')}') must strictly match DPGNotes ('{payload.get('collegeName') or payload.get('universityName') or ''}')."
+                f"College/University mismatch: DigiIndia ('{profile.get('college', '')}') must match DPGNotes ('{payload.get('collegeName') or payload.get('universityName') or ''}')."
             )
-        if not digi_course or not dpg_course or digi_course != dpg_course:
+        if digi_course and dpg_course and digi_course != dpg_course:
             raise ValueError(
-                f"Course mismatch: DigiIndia ('{profile.get('course', '')}') must strictly match DPGNotes ('{payload.get('course', '')}')."
+                f"Course mismatch: DigiIndia ('{profile.get('course', '')}') must match DPGNotes ('{payload.get('course', '')}')."
             )
         if digi_grad and dpg_grad and digi_grad != dpg_grad:
             raise ValueError(

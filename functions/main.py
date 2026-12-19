@@ -29,15 +29,21 @@ app = FastAPI(
 # CORS Setup
 origins = [
     settings.FRONTEND_URL,
+    "http://localhost:5000",
+    "http://127.0.0.1:5000",
     "http://localhost:5500",
     "http://127.0.0.1:5500",
     "http://localhost:8000",
+    "http://127.0.0.1:8000",
     "http://localhost:3000",
     "https://digiindia-studentcollaboration.web.app",
     "https://digiindia-studentcollaboration.firebaseapp.com",
     "https://digiindia-student-innovation-platform-2.onrender.com",
     "https://digiindia-student-platform.onrender.com",
-    "*"
+    "https://dpgnotes.web.app",
+    "https://dpgnotes.firebaseapp.com",
+    "https://anh-dashboard-881238.web.app",
+    "https://anh-dashboard-881238.firebaseapp.com",
 ]
 
 app.add_middleware(

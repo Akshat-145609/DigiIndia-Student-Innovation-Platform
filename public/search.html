@@ -3134,11 +3134,16 @@
                     <a href="/dashboard.html#settings" class="btn btn-outline-primary">Re-sync DPGNotes in Settings</a>
                 `;
             }
-            new bootstrap.Modal(document.getElementById("searchQuotaModal")).show();
+            bootstrap.Modal.getOrCreateInstance(document.getElementById("searchQuotaModal")).show();
         }
+
+        let lastQuotaChargedSearchQuery = "";
 
         async function enforceSearchQuota(query, feature = "search", coinCost = 800) {
             if (!query || !window.EcosystemSync) return true;
+            if (feature === "search" && query === lastQuotaChargedSearchQuery) {
+                return true; // Tab switching for the same query never re-deducts quota/coins
+            }
             const guestId = EcosystemSync.getGuestId();
             const quota = await API.request(`/search/quota?guestId=${encodeURIComponent(guestId)}&feature=${encodeURIComponent(feature)}`).catch(() => null);
             if (!quota) return true;
@@ -3148,6 +3153,7 @@
                     method: "POST",
                     body: JSON.stringify({ guestId, paidWithDpgCoins: false, feature })
                 }).catch(() => {});
+                if (feature === "search") lastQuotaChargedSearchQuery = query;
                 return true;
             }
 
@@ -3162,6 +3168,7 @@
                             method: "POST",
                             body: JSON.stringify({ guestId, paidWithDpgCoins: true, feature })
                         });
+                        if (feature === "search") lastQuotaChargedSearchQuery = query;
                         API.showToast(`Over-quota ${feature === "ai_overview" ? "AI message" : "query"}: ${coinCost} DPGCoins deducted (Remaining: ${newBal}).`, "info");
                         return true;
                     }

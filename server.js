@@ -1038,6 +1038,334 @@ app.put(['/api/v1/students/profile/me', '/api/v1/students/me', '/api/v1/profile/
   }
 });
 
+// ==========================================
+// ECOSYSTEM SYNC (DPGNotes & ANH), 2FA & QUOTA
+// ==========================================
+const _normEco = (v) => String(v || '').trim().replace(/\s+/g, ' ').toLowerCase();
+const _istToday = () => {
+  const istMs = Date.now() + (5.5 * 3600000);
+  return new Date(istMs).toISOString().slice(0, 10);
+};
+
+async function _getEcosystemLinks(uid) {
+  const allLinks = await getCollectionDocs('linked_ecosystems');
+  let doc = allLinks.find(l => l.uid === uid || l.id === uid);
+  if (!doc) {
+    const students = await getCollectionDocs('students');
+    const st = students.find(s => s.uid === uid);
+    doc = (st && st.linkedAccounts) ? st.linkedAccounts : {};
+  }
+  return {
+    uid,
+    dpgnotes: doc.dpgnotes || { linked: false },
+    anh: doc.anh || { linked: false },
+    cookie2faEnabled: doc.cookie2faEnabled !== false
+  };
+}
+
+async function _saveEcosystemLinks(uid, linksDoc) {
+  const payload = {
+    uid,
+    dpgnotes: linksDoc.dpgnotes || { linked: false },
+    anh: linksDoc.anh || { linked: false },
+    cookie2faEnabled: linksDoc.cookie2faEnabled !== false,
+    updatedAt: Date.now() / 1000
+  };
+  await saveDoc('linked_ecosystems', uid, payload);
+  const students = await getCollectionDocs('students');
+  const st = students.find(s => s.uid === uid);
+  if (st) {
+    st.linkedAccounts = {
+      dpgnotes: payload.dpgnotes,
+      anh: payload.anh,
+      cookie2faEnabled: payload.cookie2faEnabled
+    };
+    st.updatedAt = Date.now() / 1000;
+    await saveDoc('students', uid, st);
+  }
+  return payload;
+}
+
+async function _linkDpgNotesForUser(uid, body) {
+  const students = await getCollectionDocs('students');
+  const student = students.find(s => s.uid === uid);
+  if (!student) throw new Error('DigiIndia student account not found.');
+  if (_normEco(student.verificationStatus) !== 'verified') {
+    throw new Error('Only verified DigiIndia Student accounts can link with DPGNotes.');
+  }
+  const dpgUid = String(body.dpgUid || body.uid || '').trim();
+  const dpgEmail = _normEco(body.email);
+  const dpgRole = _normEco(body.userType || body.role);
+  const isVerified = Boolean(body.isVerified || body.emailVerified);
+  const isContributor = body.isContributor !== false;
+
+  if (!dpgUid) throw new Error('Missing DPGNotes User ID.');
+  if (['faculty', 'teacher', 'staff', 'professor'].includes(dpgRole) || dpgRole !== 'student') {
+    throw new Error('Faculty/Teacher DPGNotes accounts cannot be linked. Only Student DPGNotes accounts are allowed.');
+  }
+  if (!(isContributor && isVerified)) {
+    throw new Error('DPGNotes account must be a verified Contributor account.');
+  }
+  if (!dpgEmail || dpgEmail !== _normEco(student.email)) {
+    throw new Error('DPGNotes email must match your verified DigiIndia Student email.');
+  }
+
+  const currentLinks = await _getEcosystemLinks(uid);
+  if (currentLinks.dpgnotes?.linked && currentLinks.dpgnotes.dpgUid && currentLinks.dpgnotes.dpgUid !== dpgUid) {
+    throw new Error('This DigiIndia account is already linked to another DPGNotes account.');
+  }
+  const allLinks = await getCollectionDocs('linked_ecosystems');
+  const conflict = allLinks.find(r => r.uid && r.uid !== uid && r.dpgnotes?.linked && r.dpgnotes.dpgUid === dpgUid);
+  if (conflict) {
+    throw new Error('This DPGNotes account is already linked to another DigiIndia account.');
+  }
+
+  const profiles = await getCollectionDocs('profiles');
+  const profile = profiles.find(p => p.profileId === uid || p.studentUID === uid) || {};
+  const dpgCollege = body.collegeName || body.universityName || body.college || '';
+
+  if (_normEco(profile.fullName) !== _normEco(body.name || body.fullName)) {
+    throw new Error(`Full Name mismatch: DigiIndia ('${profile.fullName || ''}') vs DPGNotes ('${body.name || ''}').`);
+  }
+  if (_normEco(profile.college) !== _normEco(dpgCollege)) {
+    throw new Error(`College/University mismatch: DigiIndia ('${profile.college || ''}') vs DPGNotes ('${dpgCollege}').`);
+  }
+  if (_normEco(profile.course) !== _normEco(body.course)) {
+    throw new Error(`Course mismatch: DigiIndia ('${profile.course || ''}') vs DPGNotes ('${body.course || ''}').`);
+  }
+  if (profile.graduationYear && body.graduationYear && _normEco(profile.graduationYear) !== _normEco(body.graduationYear)) {
+    throw new Error(`Graduation Year mismatch: DigiIndia ('${profile.graduationYear}') vs DPGNotes ('${body.graduationYear}').`);
+  }
+
+  const dpgData = {
+    linked: true,
+    dpgUid,
+    email: body.email || student.email,
+    name: body.name || profile.fullName,
+    userType: 'Student',
+    collegeName: dpgCollege || profile.college,
+    course: body.course || profile.course,
+    studentId: body.studentId || '',
+    profilePic: body.profilePic || '',
+    dpgCoins: Number(body.dpgCoins || 0),
+    linkedAt: Date.now() / 1000,
+    lastSyncedAt: Date.now() / 1000
+  };
+  await _saveEcosystemLinks(uid, { ...currentLinks, dpgnotes: dpgData });
+  return _getEcosystemLinks(uid);
+}
+
+app.get('/api/v1/students/ecosystem-links', authenticateToken, async (req, res) => {
+  try {
+    return res.json(await _getEcosystemLinks(req.user.uid));
+  } catch (err) {
+    return res.status(500).json({ detail: err.message });
+  }
+});
+
+app.post('/api/v1/students/ecosystem-links/dpgnotes', authenticateToken, async (req, res) => {
+  try {
+    return res.json(await _linkDpgNotesForUser(req.user.uid, req.body || {}));
+  } catch (err) {
+    return res.status(400).json({ detail: err.message });
+  }
+});
+
+app.delete('/api/v1/students/ecosystem-links/dpgnotes', authenticateToken, async (req, res) => {
+  try {
+    const cur = await _getEcosystemLinks(req.user.uid);
+    await _saveEcosystemLinks(req.user.uid, { ...cur, dpgnotes: { linked: false } });
+    return res.json(await _getEcosystemLinks(req.user.uid));
+  } catch (err) {
+    return res.status(500).json({ detail: err.message });
+  }
+});
+
+app.post('/api/v1/students/ecosystem-links/anh', authenticateToken, async (req, res) => {
+  try {
+    const uid = req.user.uid;
+    const body = req.body || {};
+    const students = await getCollectionDocs('students');
+    const student = students.find(s => s.uid === uid);
+    if (!student) return res.status(404).json({ detail: 'DigiIndia student account not found.' });
+    if (_normEco(student.verificationStatus) !== 'verified') {
+      return res.status(400).json({ detail: 'Only verified DigiIndia Student accounts can link with ANH Dashboard.' });
+    }
+    const anhUid = String(body.anhUid || body.uid || '').trim();
+    const anhEmail = _normEco(body.email);
+    if (!anhUid) return res.status(400).json({ detail: 'Missing ANH Dashboard User ID.' });
+    if (!anhEmail || anhEmail !== _normEco(student.email)) {
+      return res.status(400).json({ detail: 'ANH Dashboard email must match your verified DigiIndia Student email.' });
+    }
+
+    const cur = await _getEcosystemLinks(uid);
+    if (cur.anh?.linked && cur.anh.anhUid && cur.anh.anhUid !== anhUid) {
+      return res.status(400).json({ detail: 'This DigiIndia account is already linked to another ANH Dashboard account.' });
+    }
+    const allLinks = await getCollectionDocs('linked_ecosystems');
+    const conflict = allLinks.find(r => r.uid && r.uid !== uid && r.anh?.linked && r.anh.anhUid === anhUid);
+    if (conflict) {
+      return res.status(400).json({ detail: 'This ANH Dashboard account is already linked to another DigiIndia account.' });
+    }
+
+    const anhData = {
+      linked: true,
+      anhUid,
+      anhUserId: body.user_id || body.anhUserId || '',
+      email: body.email || student.email,
+      fullName: body.full_name || body.fullName || '',
+      linkedAt: Date.now() / 1000,
+      lastSyncedAt: Date.now() / 1000
+    };
+    await _saveEcosystemLinks(uid, { ...cur, anh: anhData });
+
+    const dpgAutoLink = { attempted: false, linked: false, reason: '' };
+    if (body.dpgPayload && (body.dpgPayload.dpgUid || body.dpgPayload.uid)) {
+      dpgAutoLink.attempted = true;
+      try {
+        await _linkDpgNotesForUser(uid, body.dpgPayload);
+        dpgAutoLink.linked = true;
+      } catch (e) {
+        dpgAutoLink.linked = false;
+        dpgAutoLink.reason = e.message;
+      }
+    }
+
+    const out = await _getEcosystemLinks(uid);
+    out.dpgAutoLink = dpgAutoLink;
+    return res.json(out);
+  } catch (err) {
+    return res.status(400).json({ detail: err.message });
+  }
+});
+
+app.delete('/api/v1/students/ecosystem-links/anh', authenticateToken, async (req, res) => {
+  try {
+    const cur = await _getEcosystemLinks(req.user.uid);
+    await _saveEcosystemLinks(req.user.uid, { ...cur, anh: { linked: false } });
+    return res.json(await _getEcosystemLinks(req.user.uid));
+  } catch (err) {
+    return res.status(500).json({ detail: err.message });
+  }
+});
+
+app.put('/api/v1/students/ecosystem-links/cookie-2fa', authenticateToken, async (req, res) => {
+  try {
+    const cur = await _getEcosystemLinks(req.user.uid);
+    await _saveEcosystemLinks(req.user.uid, { ...cur, cookie2faEnabled: req.body?.enabled !== false });
+    return res.json(await _getEcosystemLinks(req.user.uid));
+  } catch (err) {
+    return res.status(500).json({ detail: err.message });
+  }
+});
+
+app.post('/api/v1/auth/2fa/eligibility', async (req, res) => {
+  try {
+    const ident = _normEco(req.body?.identifier);
+    if (!ident) return res.json({ eligible: false, dpgLinked: false, anhLinked: false });
+    const students = await getCollectionDocs('students');
+    const st = students.find(s => [s.spn, s.email, s.securityEmail, s.phone, s.uid].some(x => _normEco(x) === ident));
+    if (!st) return res.json({ eligible: false, dpgLinked: false, anhLinked: false });
+    const links = await _getEcosystemLinks(st.uid);
+    return res.json({
+      eligible: Boolean(links.dpgnotes?.linked || links.anh?.linked),
+      uid: st.uid,
+      email: st.email || '',
+      dpgLinked: Boolean(links.dpgnotes?.linked),
+      dpgUid: links.dpgnotes?.dpgUid || '',
+      anhLinked: Boolean(links.anh?.linked),
+      anhUid: links.anh?.anhUid || '',
+      cookie2faEnabled: links.cookie2faEnabled !== false
+    });
+  } catch (err) {
+    return res.json({ eligible: false, dpgLinked: false, anhLinked: false });
+  }
+});
+
+async function _computeQuotaStatus(req) {
+  const authHeader = req.headers.authorization || '';
+  let uid = '';
+  if (authHeader.startsWith('Bearer ')) {
+    try {
+      const decoded = jwt.verify(authHeader.slice(7), JWT_SECRET);
+      uid = decoded.uid || '';
+    } catch {}
+  }
+  const feature = (req.query.feature || req.body?.feature) === 'ai_overview' ? 'ai_overview' : 'search';
+  const prefix = feature === 'ai_overview' ? 'ai_' : '';
+  const coinCostPerQuery = feature === 'ai_overview' ? 1200 : 800;
+  const today = _istToday();
+  const guestId = String(req.query.guestId || req.body?.guestId || 'anon').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64) || 'anon';
+
+  let isVerifiedStudent = false;
+  let dpgLinked = false;
+  let limit = 3;
+  let key = `${prefix}guest_${guestId}_${today}`;
+
+  if (uid) {
+    const students = await getCollectionDocs('students');
+    const st = students.find(s => s.uid === uid) || {};
+    isVerifiedStudent = _normEco(st.verificationStatus) === 'verified';
+    const links = await _getEcosystemLinks(uid);
+    dpgLinked = Boolean(links.dpgnotes?.linked);
+    limit = isVerifiedStudent ? 5 : 3;
+    key = `${prefix}user_${uid}_${today}`;
+  }
+
+  const allQuotas = await getCollectionDocs('search_quotas');
+  const doc = allQuotas.find(q => q.key === key || q.id === key) || { key, feature, dateIst: today, used: 0, coinQueries: 0 };
+  const used = Number(doc.used || 0);
+  return {
+    key,
+    feature,
+    dateIst: today,
+    isAuthenticated: Boolean(uid),
+    isVerifiedStudent,
+    dpgLinked,
+    limit,
+    used,
+    remaining: Math.max(0, limit - used),
+    quotaExceeded: used >= limit,
+    coinCostPerQuery,
+    resetAt: '00:00:00 IST',
+    _doc: doc
+  };
+}
+
+app.get('/api/v1/search/quota', async (req, res) => {
+  try {
+    const s = await _computeQuotaStatus(req);
+    delete s._doc;
+    return res.json(s);
+  } catch (err) {
+    return res.status(500).json({ detail: err.message });
+  }
+});
+
+app.post('/api/v1/search/quota/consume', async (req, res) => {
+  try {
+    const s = await _computeQuotaStatus(req);
+    const doc = s._doc;
+    if (s.used < s.limit) {
+      doc.used = s.used + 1;
+      doc.updatedAt = Date.now() / 1000;
+      await saveDoc('search_quotas', s.key, doc);
+    } else if (req.body?.paidWithDpgCoins && s.dpgLinked) {
+      doc.coinQueries = Number(doc.coinQueries || 0) + 1;
+      doc.updatedAt = Date.now() / 1000;
+      await saveDoc('search_quotas', s.key, doc);
+    } else {
+      delete s._doc;
+      return res.json({ ...s, allowed: false });
+    }
+    const updated = await _computeQuotaStatus(req);
+    delete updated._doc;
+    return res.json({ ...updated, allowed: true });
+  } catch (err) {
+    return res.status(500).json({ detail: err.message });
+  }
+});
+
 // GET /api/v1/students/profile/spn/:spn
 app.get('/api/v1/students/profile/spn/:spn', async (req, res) => {
   try {
@@ -3854,14 +4182,46 @@ app.get('/api/v1/network/my', authenticateToken, async (req, res) => {
       });
 
     const allFollowers = await getCollectionDocs('followers');
-    const followersCount = allFollowers.filter(f => f.followingUID === myUID).length;
-    const followingCount = allFollowers.filter(f => f.followerUID === myUID).length;
+    const peerCard = (peerUID) => {
+      const peerStudent = allStudents.find(s => s.uid === peerUID) || {};
+      const peerProfile = allProfiles.find(p => p.profileId === peerUID || p.studentUID === peerUID) || {};
+      return {
+        peerUID,
+        roomId: [myUID, peerUID].sort().join('_'),
+        fullName: peerProfile.fullName || peerStudent.email || 'Student Innovator',
+        spn: peerStudent.spn || '',
+        college: peerProfile.college || 'University',
+        course: peerProfile.course || '',
+        avatarURL: peerProfile.avatarURL || '',
+        trustScore: peerProfile.trustScore || 80
+      };
+    };
+
+    const followersList = [];
+    const seenFollowers = new Set();
+    allFollowers.filter(f => f.followingUID === myUID).forEach(f => {
+      if (f.followerUID && f.followerUID !== myUID && !seenFollowers.has(f.followerUID)) {
+        seenFollowers.add(f.followerUID);
+        followersList.push(peerCard(f.followerUID));
+      }
+    });
+
+    const followingList = [];
+    const seenFollowing = new Set();
+    allFollowers.filter(f => f.followerUID === myUID).forEach(f => {
+      if (f.followingUID && f.followingUID !== myUID && !seenFollowing.has(f.followingUID)) {
+        seenFollowing.add(f.followingUID);
+        followingList.push(peerCard(f.followingUID));
+      }
+    });
 
     return res.json({
       connectionsCount: connectionsList.length,
-      followersCount,
-      followingCount,
+      followersCount: followersList.length,
+      followingCount: followingList.length,
       connections: connectionsList,
+      followers: followersList,
+      following: followingList,
       pendingRequests
     });
   } catch (err) {
@@ -4029,9 +4389,34 @@ app.get('/api/v1/messages/rooms', authenticateToken, async (req, res) => {
         roomsMap.set(roomId, {
           roomId,
           participants: [userUID, peerUID],
-          lastMessage: 'Start a conversation...',
+          lastMessage: 'Connected • Click to start messaging',
           lastMessageTime: c.connectedAt || Date.now() / 1000
         });
+      }
+    });
+
+    // Also include followers & following peers so they appear in Active Conversations
+    const allFollowers = await getCollectionDocs('followers');
+    allFollowers.forEach(f => {
+      let peerUID = null;
+      let label = '';
+      if (f.followingUID === userUID && f.followerUID && f.followerUID !== userUID) {
+        peerUID = f.followerUID;
+        label = 'Follower';
+      } else if (f.followerUID === userUID && f.followingUID && f.followingUID !== userUID) {
+        peerUID = f.followingUID;
+        label = 'Following';
+      }
+      if (peerUID) {
+        const roomId = [userUID, peerUID].sort().join('_');
+        if (!roomsMap.has(roomId)) {
+          roomsMap.set(roomId, {
+            roomId,
+            participants: [userUID, peerUID],
+            lastMessage: `${label} • Click to start messaging`,
+            lastMessageTime: f.createdAt || 0
+          });
+        }
       }
     });
 

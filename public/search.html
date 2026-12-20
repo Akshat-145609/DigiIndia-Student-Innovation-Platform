@@ -3067,8 +3067,9 @@
                                 <a href="${safeUrl}" target="_blank" rel="noopener" class="text-decoration-none text-primary">${safeTitle}</a>
                             </h6>
                             <p class="small text-muted mb-2">${safeDesc}</p>
-                            <div class="small text-secondary">
-                                Contributor:
+                            <div class="small text-secondary d-flex align-items-center gap-1 mt-1">
+                                <span>Contributor:</span>
+                                ${item.authorPhoto ? `<img src="${stripHtmlAndSanitize(item.authorPhoto)}" alt="${safeAuthor}" class="contributor-photo-trigger rounded-circle" data-contributor-photo="true" data-contrib-uid="${authorUid}" data-contrib-name="${safeAuthor}" style="width:20px;height:20px;object-fit:cover;">` : ""}
                                 <a href="${profileUrl}" target="_blank" rel="noopener"
                                    class="contributor-name-link fw-semibold text-decoration-none"
                                    data-contrib-uid="${authorUid}"

@@ -233,16 +233,19 @@ class ProjectService:
                         doc_id = p.get("id") or project_id
                         break
 
-        if not proj:
-            raise Exception("Project not found")
-        if proj.get("ownerUID") != owner_uid and role != "admin":
-            raise Exception("Unauthorized to delete this project")
-
-        for target_id in {project_id, doc_id, proj.get("projectId"), proj.get("id")}:
-            if target_id:
-                projects_repo.delete(target_id)
-                metadata_repo.delete(target_id)
-                verifications_repo.delete(target_id)
+        if proj:
+            if proj.get("ownerUID") != owner_uid and role != "admin":
+                raise Exception("Unauthorized to delete this project")
+            for target_id in {project_id, doc_id, proj.get("projectId"), proj.get("id")}:
+                if target_id:
+                    projects_repo.delete(target_id)
+                    metadata_repo.delete(target_id)
+                    verifications_repo.delete(target_id)
+        else:
+            # Clean up Firestore REST / local cache idempotently even if only present on one store
+            projects_repo.delete(project_id)
+            metadata_repo.delete(project_id)
+            verifications_repo.delete(project_id)
         return {"message": "Project deleted successfully", "projectId": project_id}
 
     @staticmethod

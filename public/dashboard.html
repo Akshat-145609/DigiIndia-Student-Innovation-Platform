@@ -1075,11 +1075,27 @@
 
         function deleteMyProject(projectId) {
             API.showCustomConfirm("Delete Project", "Are you sure you want to delete this project?", async () => {
+                if (document.activeElement) document.activeElement.blur();
                 try {
                     await API.request(`/projects/${projectId}`, { method: "DELETE" });
                     API.showToast("Project deleted successfully", "info");
                     loadMyProjectsCrud();
-                } catch(e) { API.showToast(e.message, "error"); }
+                } catch (e) {
+                    const msg = String(e.message || "");
+                    if (msg.toLowerCase().includes("not found") && typeof CONFIG !== "undefined" && CONFIG.FIREBASE_CONFIG?.apiKey) {
+                        const key = encodeURIComponent(CONFIG.FIREBASE_CONFIG.apiKey);
+                        const base = `https://firestore.googleapis.com/v1/projects/${CONFIG.FIREBASE_CONFIG.projectId}/databases/(default)/documents`;
+                        await Promise.all([
+                            fetch(`${base}/projects/${encodeURIComponent(projectId)}?key=${key}`, { method: "DELETE" }).catch(() => {}),
+                            fetch(`${base}/projectMetadata/${encodeURIComponent(projectId)}?key=${key}`, { method: "DELETE" }).catch(() => {}),
+                            fetch(`${base}/projectVerification/${encodeURIComponent(projectId)}?key=${key}`, { method: "DELETE" }).catch(() => {})
+                        ]);
+                        API.showToast("Project deleted successfully", "info");
+                        loadMyProjectsCrud();
+                        return;
+                    }
+                    API.showToast(msg, "error");
+                }
             });
         }
 

@@ -503,39 +503,75 @@
 
       for (const qz of quizzes) {
         if (qz.visibility && norm(qz.visibility) === "private") continue;
-        if (!matchQuery([qz.title, qz.subject, qz.subjectCode, (qz.tags || []).join(" "), qz.contributorName])) continue;
+        const qzAuthorName = qz.contributorName || qz.authorName || qz.userName || qz.creatorName || qz.createdByName || "";
+        if (!matchQuery([qz.title, qz.subject, qz.subjectCode, (qz.tags || []).join(" "), qzAuthorName])) continue;
+        const pathParts = (qz._path || "").split("/");
+        const contribIdx = pathParts.indexOf("contributors");
+        const pathUid = (contribIdx >= 0 && pathParts[contribIdx + 1]) ? pathParts[contribIdx + 1] : "";
         results.push({
           type: "Quiz",
           badgeColor: "success",
           title: qz.title || "Online Quiz",
           description: `${qz.subject || ""} ${qz.totalQuestions ? `(${qz.totalQuestions} Questions)` : ""}`.trim() || "Public DPGNotes Quiz",
           url: `${DPG_WEB_BASE}/Quizes/index.html?quizId=${encodeURIComponent(qz._id || qz.quizId)}`,
-          authorUid: qz.contributorUid || qz.uid || "",
-          authorName: qz.contributorName || "DPGNotes Contributor",
-          authorPhoto: qz.contributorPhoto || ""
+          authorUid: qz.contributorUid || qz.authorUid || qz.userId || qz.uid || qz.createdBy || qz.ownerUid || pathUid || "",
+          authorName: qzAuthorName || "DPGNotes Contributor",
+          authorPhoto: qz.contributorPhoto || qz.authorPhoto || qz.userPhoto || ""
         });
       }
 
       for (const sol of assignments) {
         if (sol.visibility && norm(sol.visibility) === "private") continue;
-        if (!matchQuery([sol.subjectName, sol.title, sol.subject, sol.subjectCode, sol.question, sol.contributorName])) continue;
+        const solAuthorName = sol.contributorName || sol.authorName || sol.userName || sol.creatorName || "";
+        if (!matchQuery([sol.subjectName, sol.title, sol.subject, sol.subjectCode, sol.question, solAuthorName])) continue;
         const isPractical = (sol._path || "").includes("practical_solutions");
         const id = sol._id || sol.solutionId || "";
         const basePath = isPractical ? "PracticalSolution" : "AssignmentSolution";
+        const pathParts = (sol._path || "").split("/");
+        const colIdx = pathParts.indexOf(isPractical ? "practical_solutions" : "assignment_solutions");
+        const pathUid = (colIdx >= 0 && pathParts[colIdx + 1]) ? pathParts[colIdx + 1] : "";
         results.push({
           type: isPractical ? "Practical Solution" : "Assignment Solution",
           badgeColor: isPractical ? "info" : "warning",
           title: sol.subjectName || sol.title || sol.subject || sol.subjectCode || (isPractical ? "Practical Lab Solution" : "Assignment Solution"),
           description: sol.subjectCode ? `Subject Code: ${sol.subjectCode}` : (sol.description || "Verified Solution"),
           url: `${DPG_WEB_BASE}/${basePath}/index.html?id=${encodeURIComponent(id)}`,
-          authorUid: sol.contributorUid || sol.uid || sol.userId || "",
-          authorName: sol.contributorName || sol.userName || "DPGNotes Contributor",
-          authorPhoto: sol.contributorPhoto || ""
+          authorUid: sol.contributorUid || sol.authorUid || sol.uid || sol.userId || sol.createdBy || pathUid || "",
+          authorName: solAuthorName || "DPGNotes Contributor",
+          authorPhoto: sol.contributorPhoto || sol.authorPhoto || sol.userPhoto || ""
         });
       }
 
       void practicals;
-      return results.slice(0, 30);
+      const topResults = results.slice(0, 30);
+
+      // Enrich missing contributor names/photos from DPGNotes users/{uid} so hover card & name always work
+      const uidsToFetch = Array.from(new Set(
+        topResults.map(r => r.authorUid).filter(Boolean)
+      )).slice(0, 20);
+      if (uidsToFetch.length) {
+        const userMap = {};
+        await Promise.all(uidsToFetch.map(async (u) => {
+          try {
+            const raw = await fsRequest(DPG_PROJECT_ID, `users/${encodeURIComponent(u)}`, "GET", null, "");
+            const d = decodeFirestoreDoc(raw);
+            if (d) userMap[u] = d;
+          } catch {}
+        }));
+        for (const r of topResults) {
+          const uDoc = userMap[r.authorUid];
+          if (uDoc) {
+            if (!r.authorName || r.authorName === "DPGNotes Contributor") {
+              r.authorName = uDoc.name || uDoc.fullName || r.authorName;
+            }
+            if (!r.authorPhoto && uDoc.profilePic) {
+              r.authorPhoto = uDoc.profilePic;
+            }
+          }
+        }
+      }
+
+      return topResults;
     },
 
     async deductCoinsForSearch(dpgUid, queryText, coinCost = 800, sourceLabel = "DigiIndia Search Engine") {

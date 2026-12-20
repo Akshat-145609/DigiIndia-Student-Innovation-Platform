@@ -4,6 +4,7 @@
   const DPG_WEB_BASE = "https://dpgnotes.web.app";
   const DPG_API_BASE = "https://dpgnotes.onrender.com";
   const DPG_PROJECT_ID = "dpgnotes";
+  const DPG_FIREBASE_WEB_KEY = "AIzaSyClhxuoGf7ELHD0srUBUPyQM6_CvYNafIE";
 
   const ANH_WEB_BASE = "https://anh-dashboard-881238.web.app";
   const ANH_PROJECT_ID = "anh-dashboard-881238";
@@ -135,16 +136,51 @@
     } catch {}
   }
 
+  async function getValidDpgToken() {
+    const sess = getStoredSession(DPG_SESSION_KEY);
+    if (!sess) return "";
+    const ageMs = Date.now() - Number(sess.savedAt || 0);
+    if (sess.idToken && ageMs < 50 * 60 * 1000) return sess.idToken;
+    if (sess.refreshToken) {
+      const refreshed = await refreshFirebaseToken(sess.refreshToken, DPG_FIREBASE_WEB_KEY).catch(() => null);
+      if (refreshed?.idToken) {
+        setStoredSession(DPG_SESSION_KEY, {
+          ...sess,
+          idToken: refreshed.idToken,
+          refreshToken: refreshed.refreshToken,
+          savedAt: Date.now()
+        });
+        return refreshed.idToken;
+      }
+    }
+    return sess.idToken || "";
+  }
+
   async function fsRequest(projectId, path, method = "GET", body = null, idToken = "") {
     const base = `https://firestore.googleapis.com/v1/projects/${projectId}/databases/(default)/documents`;
     const url = `${base}/${path.replace(/^\/+/, "")}`;
-    const headers = { "Content-Type": "application/json" };
-    if (idToken) headers["Authorization"] = `Bearer ${idToken}`;
-    const res = await fetch(url, {
-      method,
-      headers,
-      body: body ? JSON.stringify(body) : undefined
-    });
+    const doFetch = (tok) => {
+      const headers = { "Content-Type": "application/json" };
+      if (tok) headers["Authorization"] = `Bearer ${tok}`;
+      return fetch(url, { method, headers, body: body ? JSON.stringify(body) : undefined });
+    };
+
+    let res = await doFetch(idToken);
+    if (res.status === 401 && idToken) {
+      if (projectId === DPG_PROJECT_ID) {
+        const sess = getStoredSession(DPG_SESSION_KEY);
+        const refreshed = sess?.refreshToken
+          ? await refreshFirebaseToken(sess.refreshToken, DPG_FIREBASE_WEB_KEY).catch(() => null)
+          : null;
+        if (refreshed?.idToken) {
+          setStoredSession(DPG_SESSION_KEY, { ...sess, idToken: refreshed.idToken, refreshToken: refreshed.refreshToken, savedAt: Date.now() });
+          res = await doFetch(refreshed.idToken);
+        }
+      }
+      if (res.status === 401 && method === "GET") {
+        res = await doFetch(""); // Fallback to public read if token expired/invalid
+      }
+    }
     if (!res.ok) {
       const err = await res.json().catch(() => ({}));
       throw new Error(err?.error?.message || `Firestore ${method} failed (${res.status})`);
@@ -172,13 +208,15 @@
 
   async function fsRunQuery(projectId, structuredQuery, idToken = "") {
     const url = `https://firestore.googleapis.com/v1/projects/${projectId}/databases/(default)/documents:runQuery`;
-    const headers = { "Content-Type": "application/json" };
-    if (idToken) headers["Authorization"] = `Bearer ${idToken}`;
-    const res = await fetch(url, {
-      method: "POST",
-      headers,
-      body: JSON.stringify({ structuredQuery })
-    });
+    const doQuery = (tok) => {
+      const headers = { "Content-Type": "application/json" };
+      if (tok) headers["Authorization"] = `Bearer ${tok}`;
+      return fetch(url, { method: "POST", headers, body: JSON.stringify({ structuredQuery }) });
+    };
+    let res = await doQuery(idToken);
+    if (res.status === 401 && idToken) {
+      res = await doQuery(""); // Public read fallback
+    }
     if (!res.ok) return [];
     const rows = await res.json();
     return rows.filter(r => r.document).map(r => ({
@@ -501,8 +539,7 @@
     },
 
     async deductCoinsForSearch(dpgUid, queryText, coinCost = 800, sourceLabel = "DigiIndia Search Engine") {
-      const sess = getStoredSession(DPG_SESSION_KEY);
-      const token = sess?.idToken || "";
+      const token = await getValidDpgToken();
       if (!token) throw new Error("DPGNotes session expired. Please re-link or sign in to DPGNotes in Dashboard Settings.");
       const rawUser = await fsRequest(DPG_PROJECT_ID, `users/${dpgUid}`, "GET", null, token);
       const userDoc = decodeFirestoreDoc(rawUser) || {};
@@ -531,17 +568,14 @@
       return getStoredSession(DPG_SESSION_KEY)?.idToken || "";
     },
     async listAll(dpgUid) {
-      const token = this.getToken();
+      const token = await getValidDpgToken();
       const [pdfs, assignments, practicals, quizzes] = await Promise.all([
         fsRunQuery(DPG_PROJECT_ID, {
           from: [{ collectionId: "documents" }],
           where: { fieldFilter: { field: { fieldPath: "userId" }, op: "EQUAL", value: { stringValue: dpgUid } } },
           limit: 50
         }, token).catch(() => []),
-        fsRunQuery(DPG_PROJECT_ID, {
-          from: [{ collectionId: "solutions" }],
-          limit: 50
-        }, token).then(() => fsRequest(DPG_PROJECT_ID, `assignment_solutions/${dpgUid}/solutions`, "GET", null, token))
+        fsRequest(DPG_PROJECT_ID, `assignment_solutions/${dpgUid}/solutions`, "GET", null, token)
           .then(r => (r.documents || []).map(decodeFirestoreDoc)).catch(() => []),
         fsRequest(DPG_PROJECT_ID, `practical_solutions/${dpgUid}/solutions`, "GET", null, token)
           .then(r => (r.documents || []).map(decodeFirestoreDoc)).catch(() => []),

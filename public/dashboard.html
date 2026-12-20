@@ -386,7 +386,7 @@
                 <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
                     <div>
                         <h4 class="fw-bold text-primary mb-0"><i class="bi bi-collection me-2"></i>DPGNotes Resource Management</h4>
-                        <small class="text-muted">Direct Read / Write / Update / Delete on your linked DPGNotes Firestore resources.</small>
+                        <small class="text-muted">View your linked DPGNotes resources. Create, Edit, and Delete actions redirect to DPGNotes official site.</small>
                     </div>
                     <button class="btn btn-gradient btn-sm" onclick="openResourceCreateModal()"><i class="bi bi-plus-circle me-1"></i>New Resource</button>
                 </div>
@@ -716,50 +716,43 @@
         </div>
     </div>
 
-    <!-- DPGNotes Resource Create/Edit Modal -->
+    <!-- DPGNotes Contribute Resource Modal (Redirects to DPGNotes Official Site) -->
     <div class="modal fade" id="dpgResourceModal" tabindex="-1">
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content glass-card border-0 p-3 shadow-lg">
                 <div class="modal-header border-0 pb-1">
-                    <h5 class="modal-title fw-bold text-primary" id="dpgResModalTitle">Add DPGNotes Resource</h5>
+                    <h5 class="modal-title fw-bold text-primary" id="dpgResModalTitle">What Kind of Resource you want to Contribute?</h5>
                     <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                 </div>
-                <form id="dpgResourceForm" class="modal-body">
-                    <input type="hidden" id="dpgResEditId">
-                    <div class="mb-2">
-                        <label class="form-label small fw-semibold">Resource Type</label>
-                        <select id="dpgResKind" class="form-select form-select-sm">
-                            <option value="pdf">PDF Resource</option>
-                            <option value="assignment">Assignment Solution</option>
-                            <option value="practical">Practical Solution</option>
-                            <option value="quiz">Quiz</option>
-                        </select>
+                <div class="modal-body">
+                    <p class="small text-muted mb-3">Choose a resource category to open the respective DPGNotes Contributor interface directly.</p>
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <a href="https://dpgnotes.web.app/dashboard.html?tab=contributionTab&action=create&resourceType=pdf" target="_blank" rel="noopener" class="btn btn-outline-primary w-100 py-3 d-flex flex-column align-items-center gap-1 rounded-4" onclick="bootstrap.Modal.getInstance(document.getElementById('dpgResourceModal'))?.hide()">
+                                <i class="bi bi-file-earmark-pdf fs-4"></i>
+                                <span class="fw-semibold small">Pdf Resources</span>
+                            </a>
+                        </div>
+                        <div class="col-6">
+                            <a href="https://dpgnotes.web.app/Quizes/quiz-generator.html?action=create" target="_blank" rel="noopener" class="btn btn-outline-success w-100 py-3 d-flex flex-column align-items-center gap-1 rounded-4" onclick="bootstrap.Modal.getInstance(document.getElementById('dpgResourceModal'))?.hide()">
+                                <i class="bi bi-patch-question fs-4"></i>
+                                <span class="fw-semibold small">Quizes</span>
+                            </a>
+                        </div>
+                        <div class="col-6">
+                            <a href="https://dpgnotes.web.app/AssignmentSolution/generate.html?action=create" target="_blank" rel="noopener" class="btn btn-outline-warning w-100 py-3 d-flex flex-column align-items-center gap-1 rounded-4" onclick="bootstrap.Modal.getInstance(document.getElementById('dpgResourceModal'))?.hide()">
+                                <i class="bi bi-journal-text fs-4"></i>
+                                <span class="fw-semibold small">Assignment Solution</span>
+                            </a>
+                        </div>
+                        <div class="col-6">
+                            <a href="https://dpgnotes.web.app/PracticalSolution/generate.html?action=create" target="_blank" rel="noopener" class="btn btn-outline-info w-100 py-3 d-flex flex-column align-items-center gap-1 rounded-4" onclick="bootstrap.Modal.getInstance(document.getElementById('dpgResourceModal'))?.hide()">
+                                <i class="bi bi-terminal fs-4"></i>
+                                <span class="fw-semibold small">Practical Solution</span>
+                            </a>
+                        </div>
                     </div>
-                    <div class="mb-2">
-                        <label class="form-label small fw-semibold">Title</label>
-                        <input type="text" id="dpgResTitle" class="form-control form-control-sm" required>
-                    </div>
-                    <div class="mb-2">
-                        <label class="form-label small fw-semibold">Subject / Discipline</label>
-                        <input type="text" id="dpgResDiscipline" class="form-control form-control-sm" placeholder="e.g. Computer Science">
-                    </div>
-                    <div class="mb-2">
-                        <label class="form-label small fw-semibold">Description / Content</label>
-                        <textarea id="dpgResDesc" class="form-control form-control-sm" rows="3"></textarea>
-                    </div>
-                    <div class="mb-2" id="dpgResUrlGroup">
-                        <label class="form-label small fw-semibold">PDF / Resource URL</label>
-                        <input type="url" id="dpgResUrl" class="form-control form-control-sm" placeholder="https://...">
-                    </div>
-                    <div class="mb-3">
-                        <label class="form-label small fw-semibold">Visibility</label>
-                        <select id="dpgResVisibility" class="form-select form-select-sm">
-                            <option value="public">Public</option>
-                            <option value="private">Private</option>
-                        </select>
-                    </div>
-                    <button type="submit" class="btn btn-gradient btn-sm w-100">Save to DPGNotes Firestore</button>
-                </form>
+                </div>
             </div>
         </div>
     </div>
@@ -1745,7 +1738,10 @@
                 ];
                 renderDpgResourcesTable();
             } catch (err) {
-                tbody.innerHTML = `<tr><td colspan="5" class="text-center text-danger">${err.message}</td></tr>`;
+                const isQuota = String(err.message || "").toLowerCase().includes("quota") || String(err.message || "").includes("429");
+                tbody.innerHTML = isQuota
+                    ? `<tr><td colspan="5" class="text-center text-warning small py-3">DPGNotes Firestore temporarily reached its Spark Plan daily quota. <a href="https://dpgnotes.web.app/dashboard.html?tab=manageResourcesTab" target="_blank" class="fw-semibold">Open DPGNotes Resource Manager</a></td></tr>`
+                    : `<tr><td colspan="5" class="text-center text-danger">${stripHtmlAndSanitize(err.message)}</td></tr>`;
             }
         }
 
@@ -1762,6 +1758,27 @@
             renderDpgResourcesTable();
         }
 
+        function getDpgViewUrl(kind, id, title) {
+            const base = "https://dpgnotes.web.app";
+            if (kind === "pdf") return `${base}/dpgnotes-pdf-viewer.html?resourceID=${encodeURIComponent(id)}&title=${encodeURIComponent(title || "")}`;
+            if (kind === "assignment") return `${base}/AssignmentSolution/index.html?id=${encodeURIComponent(id)}`;
+            if (kind === "practical") return `${base}/PracticalSolution/index.html?id=${encodeURIComponent(id)}`;
+            if (kind === "quiz") return `${base}/Quizes/index.html?quizId=${encodeURIComponent(id)}`;
+            return base;
+        }
+
+        function getDpgActionUrl(action, kind, id) {
+            const base = "https://dpgnotes.web.app";
+            if (action === "edit") {
+                if (kind === "assignment") return `${base}/AssignmentSolution/generate.html?action=edit&id=${encodeURIComponent(id)}`;
+                if (kind === "practical") return `${base}/PracticalSolution/generate.html?action=edit&id=${encodeURIComponent(id)}`;
+                if (kind === "quiz") return `${base}/Quizes/quiz-generator.html?action=edit&quizId=${encodeURIComponent(id)}`;
+                return `${base}/dashboard.html?tab=manageResourcesTab&action=edit&resourceType=pdf&resourceId=${encodeURIComponent(id)}`;
+            }
+            if (kind === "quiz") return `${base}/Quizes/quiz-generator.html?action=delete&quizId=${encodeURIComponent(id)}`;
+            return `${base}/dashboard.html?tab=manageResourcesTab&action=delete&resourceType=${encodeURIComponent(kind)}&resourceId=${encodeURIComponent(id)}`;
+        }
+
         function renderDpgResourcesTable() {
             const tbody = document.getElementById("dpgResourceMgmtTable");
             const items = activeResFilter === "all" ? cachedDpgResources : cachedDpgResources.filter(r => r.kind === activeResFilter);
@@ -1769,86 +1786,44 @@
                 tbody.innerHTML = `<tr><td colspan="5" class="text-center text-muted">No resources found.</td></tr>`;
                 return;
             }
-            tbody.innerHTML = items.map(r => `
+            tbody.innerHTML = items.map(r => {
+                const viewUrl = getDpgViewUrl(r.kind, r.id, r.title);
+                return `
                 <tr>
-                    <td><span class="badge bg-primary-subtle text-primary">${r.label}</span></td>
-                    <td class="fw-semibold">${r.title || "Untitled"}</td>
-                    <td>${r.discipline}</td>
-                    <td><span class="badge ${r.visibility === "private" ? "bg-secondary" : "bg-success"}">${r.visibility}</span></td>
-                    <td>
-                        <button class="btn btn-outline-primary btn-sm me-1" onclick="editDpgResource('${r.kind}','${r.id}')"><i class="bi bi-pencil"></i></button>
-                        <button class="btn btn-outline-danger btn-sm" onclick="deleteDpgResource('${r.kind}','${r.id}')"><i class="bi bi-trash"></i></button>
+                    <td><span class="badge bg-primary-subtle text-primary">${stripHtmlAndSanitize(r.label)}</span></td>
+                    <td class="fw-semibold">${stripHtmlAndSanitize(r.title || "Untitled")}</td>
+                    <td>${stripHtmlAndSanitize(r.discipline)}</td>
+                    <td><span class="badge ${r.visibility === "private" ? "bg-secondary" : "bg-success"}">${stripHtmlAndSanitize(r.visibility)}</span></td>
+                    <td class="text-nowrap">
+                        <a href="${viewUrl}" target="_blank" rel="noopener" class="btn btn-outline-success btn-sm me-1" title="View on DPGNotes"><i class="bi bi-eye"></i> View</a>
+                        <button class="btn btn-outline-primary btn-sm me-1" onclick="editDpgResource('${r.kind}','${r.id}')" title="Edit on DPGNotes"><i class="bi bi-pencil"></i></button>
+                        <button class="btn btn-outline-danger btn-sm" onclick="deleteDpgResource('${r.kind}','${r.id}')" title="Delete on DPGNotes"><i class="bi bi-trash"></i></button>
                     </td>
                 </tr>
-            `).join("");
+            `;}).join("");
         }
 
         function openResourceCreateModal() {
-            document.getElementById("dpgResModalTitle").textContent = "Add DPGNotes Resource";
-            document.getElementById("dpgResEditId").value = "";
-            document.getElementById("dpgResKind").disabled = false;
-            document.getElementById("dpgResourceForm").reset();
-            new bootstrap.Modal(document.getElementById("dpgResourceModal")).show();
+            bootstrap.Modal.getOrCreateInstance(document.getElementById("dpgResourceModal")).show();
         }
 
         function editDpgResource(kind, id) {
-            const item = cachedDpgResources.find(r => r.kind === kind && r.id === id);
-            if (!item) return;
-            document.getElementById("dpgResModalTitle").textContent = "Edit DPGNotes Resource";
-            document.getElementById("dpgResEditId").value = id;
-            document.getElementById("dpgResKind").value = kind;
-            document.getElementById("dpgResKind").disabled = true;
-            document.getElementById("dpgResTitle").value = item.title || "";
-            document.getElementById("dpgResDiscipline").value = item.discipline || "";
-            document.getElementById("dpgResDesc").value = item.raw?.description || item.raw?.content || "";
-            document.getElementById("dpgResUrl").value = item.raw?.pdfUrl || "";
-            document.getElementById("dpgResVisibility").value = item.visibility || "public";
-            new bootstrap.Modal(document.getElementById("dpgResourceModal")).show();
+            const targetUrl = getDpgActionUrl("edit", kind, id);
+            API.showCustomConfirm(
+                "Edit on DPGNotes",
+                "Resource editing is managed on the official DPGNotes platform. Redirect to DPGNotes to edit this resource?",
+                () => window.open(targetUrl, "_blank", "noopener")
+            );
         }
 
-        async function deleteDpgResource(kind, id) {
-            const dpgUid = cachedEcosystemLinks?.dpgnotes?.dpgUid;
-            if (!dpgUid || !confirm("Delete this resource from DPGNotes Firestore?")) return;
-            try {
-                await EcosystemSync.DpgResourceManager.deleteResource(kind, dpgUid, id);
-                API.showToast("Resource deleted from DPGNotes!", "success");
-                loadDpgResources();
-            } catch (err) {
-                API.showToast(err.message, "error");
-            }
+        function deleteDpgResource(kind, id) {
+            const targetUrl = getDpgActionUrl("delete", kind, id);
+            API.showCustomConfirm(
+                "Delete on DPGNotes",
+                "Resource deletion is managed on the official DPGNotes platform. Redirect to DPGNotes to delete this resource?",
+                () => window.open(targetUrl, "_blank", "noopener")
+            );
         }
-
-        document.getElementById("dpgResourceForm").addEventListener("submit", async (e) => {
-            e.preventDefault();
-            const dpgUid = cachedEcosystemLinks?.dpgnotes?.dpgUid;
-            const userName = cachedDigiProfile?.profile?.fullName || currentUser?.fullName || "Contributor";
-            const editId = document.getElementById("dpgResEditId").value;
-            const kind = document.getElementById("dpgResKind").value;
-            const payload = {
-                title: document.getElementById("dpgResTitle").value.trim(),
-                discipline: document.getElementById("dpgResDiscipline").value.trim(),
-                description: document.getElementById("dpgResDesc").value.trim(),
-                url: document.getElementById("dpgResUrl").value.trim(),
-                visibility: document.getElementById("dpgResVisibility").value
-            };
-            try {
-                if (editId) {
-                    await EcosystemSync.DpgResourceManager.updateResource(kind, dpgUid, editId, {
-                        title: payload.title,
-                        description: payload.description,
-                        visibility: payload.visibility
-                    });
-                    API.showToast("DPGNotes resource updated!", "success");
-                } else {
-                    await EcosystemSync.DpgResourceManager.createResource(kind, dpgUid, userName, payload);
-                    API.showToast("DPGNotes resource created!", "success");
-                }
-                bootstrap.Modal.getInstance(document.getElementById("dpgResourceModal"))?.hide();
-                loadDpgResources();
-            } catch (err) {
-                API.showToast(err.message, "error");
-            }
-        });
     </script>
 </body>
 </html>

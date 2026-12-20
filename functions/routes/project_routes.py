@@ -43,7 +43,7 @@ def update_project(project_id: str, schema: ProjectUpdateSchema, user: dict = De
 @router.delete("/{project_id}")
 def delete_project(project_id: str, user: dict = Depends(require_authenticated_user)):
     try:
-        return ProjectService.delete_project(user["uid"], project_id)
+        return ProjectService.delete_project(user["uid"], project_id, role=user.get("role", "student"))
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
 

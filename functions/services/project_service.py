@@ -217,13 +217,32 @@ class ProjectService:
         return proj
 
     @staticmethod
-    def delete_project(owner_uid: str, project_id: str):
+    def delete_project(owner_uid: str, project_id: str, role: str = "student"):
         proj = projects_repo.get(project_id)
-        if not proj or proj.get("ownerUID") != owner_uid:
-            raise Exception("Project not found or unauthorized")
-        projects_repo.delete(project_id)
-        metadata_repo.delete(project_id)
-        verifications_repo.delete(project_id)
+        doc_id = project_id
+        if not proj:
+            matches = projects_repo.query(filters=[("projectId", "==", project_id)], limit=5)
+            if matches:
+                proj = matches[0]
+                doc_id = proj.get("id") or proj.get("projectId") or project_id
+            else:
+                all_p = projects_repo.query(limit=500)
+                for p in all_p:
+                    if p.get("projectId") == project_id or p.get("id") == project_id:
+                        proj = p
+                        doc_id = p.get("id") or project_id
+                        break
+
+        if not proj:
+            raise Exception("Project not found")
+        if proj.get("ownerUID") != owner_uid and role != "admin":
+            raise Exception("Unauthorized to delete this project")
+
+        for target_id in {project_id, doc_id, proj.get("projectId"), proj.get("id")}:
+            if target_id:
+                projects_repo.delete(target_id)
+                metadata_repo.delete(target_id)
+                verifications_repo.delete(target_id)
         return {"message": "Project deleted successfully", "projectId": project_id}
 
     @staticmethod

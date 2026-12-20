@@ -2654,16 +2654,19 @@ app.delete('/api/v1/projects/:projectId', authenticateToken, async (req, res) =>
   try {
     const { projectId } = req.params;
     const projects = await getCollectionDocs('projects');
-    const project = projects.find(p => p.projectId === projectId);
+    const project = projects.find(p => p.projectId === projectId || p.id === projectId);
     if (!project) return res.status(404).json({ detail: 'Project not found' });
     if (project.ownerUID !== req.user.uid && req.user.role !== 'admin') {
       return res.status(403).json({ detail: 'Unauthorized' });
     }
 
+    const docIds = Array.from(new Set([projectId, project.id, project.projectId].filter(Boolean)));
     if (firestore) {
-      await firestore.collection('projects').doc(projectId).delete().catch(() => {});
-      await firestore.collection('projectMetadata').doc(projectId).delete().catch(() => {});
-      await firestore.collection('projectVerification').doc(projectId).delete().catch(() => {});
+      for (const did of docIds) {
+        await firestore.collection('projects').doc(did).delete().catch(() => {});
+        await firestore.collection('projectMetadata').doc(did).delete().catch(() => {});
+        await firestore.collection('projectVerification').doc(did).delete().catch(() => {});
+      }
     }
     ['projects', 'projectMetadata', 'projectVerification'].forEach(col => {
       const fp = path.join(DATA_STORE_DIR, `${col}.json`);

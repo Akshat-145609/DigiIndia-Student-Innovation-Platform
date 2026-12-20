@@ -1731,10 +1731,10 @@
             try {
                 const { pdfs, assignments, practicals, quizzes } = await EcosystemSync.DpgResourceManager.listAll(dpgUid);
                 cachedDpgResources = [
-                    ...pdfs.map(x => ({ kind: "pdf", label: "PDF", id: x._id || x.documentId, title: x.title, discipline: x.discipline || x.category || "-", visibility: x.visibility || "public", raw: x })),
-                    ...assignments.map(x => ({ kind: "assignment", label: "Assignment", id: x._id || x.solutionId, title: x.title || x.subject, discipline: x.subject || "-", visibility: x.visibility || "public", raw: x })),
-                    ...practicals.map(x => ({ kind: "practical", label: "Practical", id: x._id || x.solutionId, title: x.title || x.subject, discipline: x.subject || "-", visibility: x.visibility || "public", raw: x })),
-                    ...quizzes.map(x => ({ kind: "quiz", label: "Quiz", id: x._id || x.quizId, title: x.title, discipline: x.subject || "-", visibility: x.visibility || "public", raw: x }))
+                    ...pdfs.map(x => ({ kind: "pdf", label: "PDF", id: x._id || x.documentId, title: x.title || "Untitled PDF", discipline: x.discipline || x.category || "-", visibility: x.visibility || "public", raw: x })),
+                    ...assignments.map(x => ({ kind: "assignment", label: "Assignment", id: x._id || x.solutionId, title: x.subjectName || x.subject || x.title || x.subjectCode || "Assignment Solution", discipline: x.subjectCode || x.subjectName || x.subject || "-", visibility: x.visibility || "public", raw: x })),
+                    ...practicals.map(x => ({ kind: "practical", label: "Practical", id: x._id || x.solutionId, title: x.subjectName || x.subject || x.title || x.subjectCode || "Practical Solution", discipline: x.subjectCode || x.subjectName || x.subject || "-", visibility: x.visibility || "public", raw: x })),
+                    ...quizzes.map(x => ({ kind: "quiz", label: "Quiz", id: x._id || x.quizId, title: x.title || x.subjectName || x.subject || "Online Quiz", discipline: x.subject || x.subjectCode || "-", visibility: x.visibility || "public", raw: x }))
                 ];
                 renderDpgResourcesTable();
             } catch (err) {

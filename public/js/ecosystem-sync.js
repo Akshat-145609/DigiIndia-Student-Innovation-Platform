@@ -518,15 +518,15 @@
 
       for (const sol of assignments) {
         if (sol.visibility && norm(sol.visibility) === "private") continue;
-        if (!matchQuery([sol.title, sol.subject, sol.subjectCode, sol.question, sol.contributorName])) continue;
+        if (!matchQuery([sol.subjectName, sol.title, sol.subject, sol.subjectCode, sol.question, sol.contributorName])) continue;
         const isPractical = (sol._path || "").includes("practical_solutions");
         const id = sol._id || sol.solutionId || "";
         const basePath = isPractical ? "PracticalSolution" : "AssignmentSolution";
         results.push({
           type: isPractical ? "Practical Solution" : "Assignment Solution",
           badgeColor: isPractical ? "info" : "warning",
-          title: sol.title || sol.subject || (isPractical ? "Practical Lab Solution" : "Assignment Solution"),
-          description: sol.subjectCode ? `Subject: ${sol.subjectCode}` : (sol.description || "Verified Solution"),
+          title: sol.subjectName || sol.title || sol.subject || sol.subjectCode || (isPractical ? "Practical Lab Solution" : "Assignment Solution"),
+          description: sol.subjectCode ? `Subject Code: ${sol.subjectCode}` : (sol.description || "Verified Solution"),
           url: `${DPG_WEB_BASE}/${basePath}/index.html?id=${encodeURIComponent(id)}`,
           authorUid: sol.contributorUid || sol.uid || sol.userId || "",
           authorName: sol.contributorName || sol.userName || "DPGNotes Contributor",
@@ -568,18 +568,18 @@
       return getStoredSession(DPG_SESSION_KEY)?.idToken || "";
     },
     async listAll(dpgUid) {
-      const token = await getValidDpgToken();
+      // All 4 resource collections are public-read in DPGNotes firestore.rules; omit stale Bearer tokens to prevent 401 console errors
       const [pdfs, assignments, practicals, quizzes] = await Promise.all([
         fsRunQuery(DPG_PROJECT_ID, {
           from: [{ collectionId: "documents" }],
           where: { fieldFilter: { field: { fieldPath: "userId" }, op: "EQUAL", value: { stringValue: dpgUid } } },
           limit: 50
-        }, token).catch(() => []),
-        fsRequest(DPG_PROJECT_ID, `assignment_solutions/${dpgUid}/solutions`, "GET", null, token)
+        }, "").catch(() => []),
+        fsRequest(DPG_PROJECT_ID, `assignment_solutions/${dpgUid}/solutions`, "GET", null, "")
           .then(r => (r.documents || []).map(decodeFirestoreDoc)).catch(() => []),
-        fsRequest(DPG_PROJECT_ID, `practical_solutions/${dpgUid}/solutions`, "GET", null, token)
+        fsRequest(DPG_PROJECT_ID, `practical_solutions/${dpgUid}/solutions`, "GET", null, "")
           .then(r => (r.documents || []).map(decodeFirestoreDoc)).catch(() => []),
-        fsRequest(DPG_PROJECT_ID, `contributors/${dpgUid}/quizzes`, "GET", null, token)
+        fsRequest(DPG_PROJECT_ID, `contributors/${dpgUid}/quizzes`, "GET", null, "")
           .then(r => (r.documents || []).map(decodeFirestoreDoc)).catch(() => [])
       ]);
       return { pdfs, assignments, practicals, quizzes };

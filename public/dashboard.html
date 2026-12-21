@@ -15,7 +15,16 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
     <link rel="stylesheet" href="/css/style.css">
+    <style>
+        .ai-md-body pre { border-radius: 10px; padding: 12px; font-size: 12px; overflow-x: auto; margin: 8px 0; }
+        .ai-md-body h1, .ai-md-body h2, .ai-md-body h3 { font-size: 1rem; font-weight: 700; margin-top: 10px; color: #1e3a8a; }
+        .ai-md-body ul, .ai-md-body ol { padding-left: 1.2rem; margin-bottom: 8px; }
+        .ai-md-body p { margin-bottom: 8px; }
+        .ai-url-audit-card { background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%); border: 1px solid #e2e8f0; border-radius: 14px; padding: 14px; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06); }
+        .ai-grade-pill { font-weight: 700; padding: 3px 10px; border-radius: 999px; font-size: 12px; }
+    </style>
     <script src="/js/link-handler.js"></script>
 </head>
 <body>
@@ -763,6 +772,12 @@
 
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-css.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-json.min.js"></script>
     <script src="/js/config.js"></script>
     <script src="/js/api.js"></script>
     <script src="/js/ecosystem-sync.js"></script>
@@ -945,16 +960,22 @@
                 if (currentAITab === "assistant") {
                     const res = await API.request("/ai/assistant", { method: "POST", body: JSON.stringify({ prompt }) });
                     const reply = res.reply || res.response || (typeof res === "string" ? res : JSON.stringify(res));
-                    container.innerHTML = `<div class="p-2 bg-white rounded-3 small text-dark fw-medium" style="white-space: pre-wrap; line-height: 1.6;">${reply}</div>`;
+                    const rendered = DigiIndiaAI.renderMarkdown(reply, res.model || "Gemini", res.charCount || reply.length);
+                    const auditHeader = res.auditJson ? DigiIndiaAI.renderAuditSnippet(res.auditJson) : "";
+                    container.innerHTML = `${auditHeader}${rendered}`;
+                    DigiIndiaAI.highlightCode(container);
                 } else if (currentAITab === "url") {
                     const res = await DigiIndiaAI.analyzeUrl(prompt);
                     container.innerHTML = res;
+                    DigiIndiaAI.highlightCode(container);
                 } else if (currentAITab === "seo") {
                     const res = await DigiIndiaAI.analyzeSEO(prompt);
                     container.innerHTML = res;
+                    DigiIndiaAI.highlightCode(container);
                 } else if (currentAITab === "train") {
                     const res = await DigiIndiaAI.trainFromRepo(prompt);
                     container.innerHTML = res;
+                    DigiIndiaAI.highlightCode(container);
                 }
             } catch(e) {
                 container.innerHTML = `<div class="alert alert-danger py-2 small">${e.message}</div>`;

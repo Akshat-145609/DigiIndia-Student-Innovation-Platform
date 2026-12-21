@@ -40,7 +40,8 @@ class SandboxSchema(BaseModel):
     jsCode: Optional[str] = ""
 
 class TrainUrlSchema(BaseModel):
-    url: str
+    url: Optional[str] = ""
+    prompt: Optional[str] = ""
 
 class UploadMdSchema(BaseModel):
     title: str
@@ -246,7 +247,7 @@ def verification_status_ln(url: str, verification_token: str = ""):
 @router.post("/train-url")
 def train_url(schema: TrainUrlSchema, user: dict = Depends(require_authenticated_user)):
     try:
-        return AIService.train_ai_model_from_url(schema.url)
+        return AIService.train_ai_model_from_input(url=schema.url or "", prompt=schema.prompt or "")
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
 

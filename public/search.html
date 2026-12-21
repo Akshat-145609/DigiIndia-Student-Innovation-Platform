@@ -3125,17 +3125,49 @@
                 reasonEl.textContent = `You have used all ${quotaStatus.limit} daily free queries. Link your DPGNotes Student account in Settings to continue using ${cost} DPGCoins per request.`;
                 actionsEl.innerHTML = `
                     <a href="/dashboard.html#settings" class="btn btn-primary">Link DPGNotes Account in Settings</a>
-                    <a href="https://dpgnotes.web.app/earnCoin.html" target="_blank" class="btn btn-outline-secondary">Learn About DPGCoins</a>
+                    <button type="button" class="btn btn-outline-secondary" onclick="openEarnCoinSafely()">Learn &amp; Earn DPGCoins</button>
                 `;
             } else {
                 const cost = quotaStatus.coinCostPerQuery || 800;
                 reasonEl.textContent = `Your linked DPGNotes account does not have enough DPGCoins (${cost} DPGCoins required per over-quota request) or session needs re-linking.`;
                 actionsEl.innerHTML = `
-                    <a href="https://dpgnotes.web.app/earnCoin.html" target="_blank" class="btn btn-primary">Earn DPGCoins on DPGNotes</a>
+                    <button type="button" class="btn btn-primary" onclick="openEarnCoinSafely()">Earn DPGCoins on DPGNotes</button>
                     <a href="/dashboard.html#settings" class="btn btn-outline-primary">Re-sync DPGNotes in Settings</a>
                 `;
             }
             bootstrap.Modal.getOrCreateInstance(document.getElementById("searchQuotaModal")).show();
+        }
+
+        async function openEarnCoinSafely() {
+            const guestId = window.EcosystemSync ? EcosystemSync.getGuestId() : ("g_" + Date.now());
+            let dpgUid = "";
+            try {
+                if (API.getToken()) {
+                    const links = await API.request("/students/ecosystem-links");
+                    dpgUid = links?.dpgnotes?.dpgUid || "";
+                }
+            } catch {}
+
+            let sessionId = "rec_" + Date.now().toString(36) + "_" + Math.random().toString(36).substring(2, 8);
+            try {
+                const resp = await fetch("https://dpgnotes.onrender.com/api/coins/create-recovery-session", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        uid: dpgUid || null,
+                        guestId: dpgUid ? null : guestId,
+                        sessionId
+                    })
+                });
+                const d = await resp.json().catch(() => ({}));
+                if (d && d.sessionId) sessionId = d.sessionId;
+            } catch {}
+
+            const idParam = dpgUid
+                ? `contributor-id=${encodeURIComponent(dpgUid)}`
+                : `guest-id=${encodeURIComponent(guestId)}`;
+            const targetUrl = `https://dpgnotes.web.app/earnCoin.html?session-id=${encodeURIComponent(sessionId)}&${idParam}&go-to=${encodeURIComponent(window.location.href)}`;
+            window.open(targetUrl, "_blank", "noopener");
         }
 
         let lastQuotaChargedSearchQuery = "";

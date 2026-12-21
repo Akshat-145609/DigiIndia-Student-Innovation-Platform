@@ -485,44 +485,59 @@
       ]);
 
       const matchQuery = (fields) => fields.some(f => norm(f).includes(q));
+      const isPublicDpgResource = (item, isPdf = false) => {
+        if (!item) return false;
+        const vis = norm(item.visibility);
+        const st = norm(item.status);
+        const mode = norm(item.accessMode || item.shareMode);
+        if (vis && vis !== "public") return false; // excludes private, protected, unlisted
+        if (mode && mode !== "public") return false;
+        if (item.isPublic === false) return false;
+        if (item.isPasswordProtected === true || item.isEncrypted === true) return false;
+        if (item.passwordHash || item.accessKey || item.secretKey || item.shareToken || item.passkey) return false;
+        if (st && ["archived", "private", "draft", "rejected", "pending", "suspended"].includes(st)) return false;
+        if (isPdf && st && st !== "approved" && item.isApproved !== true) return false;
+        return true;
+      };
 
       for (const doc of pdfs) {
-        if (doc.visibility && norm(doc.visibility) === "private") continue;
-        if (!matchQuery([doc.title, doc.description, doc.discipline, (doc.tags || []).join(" "), doc.userName])) continue;
+        if (!isPublicDpgResource(doc, true)) continue;
+        const docAuthorName = doc.userName || doc.authorName || doc.ownerName || doc.contributorName || "";
+        if (!matchQuery([doc.title, doc.description, doc.discipline, (doc.tags || []).join(" "), docAuthorName])) continue;
         results.push({
           type: "PDF Resource",
           badgeColor: "primary",
           title: doc.title || "Untitled PDF",
           description: doc.description || doc.discipline || "DPGNotes PDF Resource",
           url: `${DPG_WEB_BASE}/dpgnotes-pdf-viewer.html?resourceID=${encodeURIComponent(doc._id || doc.documentId)}&title=${encodeURIComponent(doc.title || "")}`,
-          authorUid: doc.userId || doc.uploaderId || "",
-          authorName: doc.userName || "DPGNotes Contributor",
-          authorPhoto: doc.userPhoto || ""
+          authorUid: doc.userId || doc.uploaderId || doc.uploaderUid || doc.uid || "",
+          authorName: docAuthorName || "DPGNotes Contributor",
+          authorPhoto: doc.userPhoto || doc.profilePic || ""
         });
       }
 
       for (const qz of quizzes) {
-        if (qz.visibility && norm(qz.visibility) === "private") continue;
-        const qzAuthorName = qz.contributorName || qz.authorName || qz.userName || qz.creatorName || qz.createdByName || "";
-        if (!matchQuery([qz.title, qz.subject, qz.subjectCode, (qz.tags || []).join(" "), qzAuthorName])) continue;
+        if (!isPublicDpgResource(qz, false)) continue;
+        const qzAuthorName = qz.ownerName || qz.contributorName || qz.authorName || qz.userName || qz.creatorName || qz.createdByName || "";
+        if (!matchQuery([qz.title, qz.subjectName, qz.subject, qz.subjectCode, (qz.tags || []).join(" "), qzAuthorName])) continue;
         const pathParts = (qz._path || "").split("/");
         const contribIdx = pathParts.indexOf("contributors");
         const pathUid = (contribIdx >= 0 && pathParts[contribIdx + 1]) ? pathParts[contribIdx + 1] : "";
         results.push({
           type: "Quiz",
           badgeColor: "success",
-          title: qz.title || "Online Quiz",
-          description: `${qz.subject || ""} ${qz.totalQuestions ? `(${qz.totalQuestions} Questions)` : ""}`.trim() || "Public DPGNotes Quiz",
+          title: qz.title || qz.subjectName || "Online Quiz",
+          description: `${qz.subjectName || qz.subject || ""} ${qz.totalQuestions ? `(${qz.totalQuestions} Questions)` : ""}`.trim() || "Public DPGNotes Quiz",
           url: `${DPG_WEB_BASE}/Quizes/index.html?quizId=${encodeURIComponent(qz._id || qz.quizId)}`,
           authorUid: qz.contributorUid || qz.authorUid || qz.userId || qz.uid || qz.createdBy || qz.ownerUid || pathUid || "",
           authorName: qzAuthorName || "DPGNotes Contributor",
-          authorPhoto: qz.contributorPhoto || qz.authorPhoto || qz.userPhoto || ""
+          authorPhoto: qz.contributorPhoto || qz.authorPhoto || qz.userPhoto || qz.photoURL || ""
         });
       }
 
       for (const sol of assignments) {
-        if (sol.visibility && norm(sol.visibility) === "private") continue;
-        const solAuthorName = sol.contributorName || sol.authorName || sol.userName || sol.creatorName || "";
+        if (!isPublicDpgResource(sol, false)) continue;
+        const solAuthorName = sol.studentName || sol.contributorName || sol.authorName || sol.userName || sol.creatorName || "";
         if (!matchQuery([sol.subjectName, sol.title, sol.subject, sol.subjectCode, sol.question, solAuthorName])) continue;
         const isPractical = (sol._path || "").includes("practical_solutions");
         const id = sol._id || sol.solutionId || "";
@@ -530,15 +545,16 @@
         const pathParts = (sol._path || "").split("/");
         const colIdx = pathParts.indexOf(isPractical ? "practical_solutions" : "assignment_solutions");
         const pathUid = (colIdx >= 0 && pathParts[colIdx + 1]) ? pathParts[colIdx + 1] : "";
+        const contribUid = sol.contributorUid || sol.authorUid || sol.uid || sol.userId || sol.createdBy || pathUid || "";
         results.push({
           type: isPractical ? "Practical Solution" : "Assignment Solution",
           badgeColor: isPractical ? "info" : "warning",
           title: sol.subjectName || sol.title || sol.subject || sol.subjectCode || (isPractical ? "Practical Lab Solution" : "Assignment Solution"),
           description: sol.subjectCode ? `Subject Code: ${sol.subjectCode}` : (sol.description || "Verified Solution"),
-          url: `${DPG_WEB_BASE}/${basePath}/index.html?id=${encodeURIComponent(id)}`,
-          authorUid: sol.contributorUid || sol.authorUid || sol.uid || sol.userId || sol.createdBy || pathUid || "",
+          url: `${DPG_WEB_BASE}/${basePath}/index.html?id=${encodeURIComponent(id)}${contribUid ? `&contributor=${encodeURIComponent(contribUid)}` : ""}`,
+          authorUid: contribUid,
           authorName: solAuthorName || "DPGNotes Contributor",
-          authorPhoto: sol.contributorPhoto || sol.authorPhoto || sol.userPhoto || ""
+          authorPhoto: sol.photoURL || sol.profilePic || sol.contributorPhoto || sol.authorPhoto || sol.userPhoto || ""
         });
       }
 

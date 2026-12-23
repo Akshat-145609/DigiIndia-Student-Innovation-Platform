@@ -2560,7 +2560,19 @@ app.post('/api/v1/projects', authenticateToken, async (req, res) => {
 app.get('/api/v1/projects/my', authenticateToken, async (req, res) => {
   try {
     const allProjects = await getCollectionDocs('projects');
-    const myProjects = allProjects.filter(p => p.ownerUID === req.user.uid);
+    const verifs = await getCollectionDocs('projectVerification');
+    const myProjects = allProjects
+      .filter(p => p.ownerUID === req.user.uid)
+      .map(p => {
+        const pid = p.projectId || p.id;
+        const v = verifs.find(item => item.projectId === pid || item.id === pid);
+        const token = (v && v.verificationToken) || p.verificationToken || '';
+        return {
+          ...p,
+          verificationToken: token,
+          metaTagHtml: token ? `<meta name="digiindia-student-innovation-platform" content="${token}">` : ''
+        };
+      });
     res.json(myProjects);
   } catch (err) {
     res.status(500).json({ detail: err.message });
@@ -2650,13 +2662,22 @@ app.get('/api/v1/projects/:projectId', async (req, res) => {
 
     const verifs = await getCollectionDocs('projectVerification');
     let verification = verifs.find(v => v.projectId === projectId || v.id === projectId);
-    if (!verification) {
+    if (!verification || !verification.verificationToken) {
+      const token = (verification && verification.verificationToken) || project.verificationToken || crypto.randomBytes(12).toString('hex');
       verification = {
+        ...(verification || {}),
         projectId,
         verificationStatus: project.verificationStatus || 'pending',
         verificationMethod: 'meta_tag',
-        verificationToken: project.verificationToken || projectId.slice(0, 16)
+        verificationToken: token,
+        metaTag: `<meta name="digiindia-student-innovation-platform" content="${token}">`,
+        metaTagHtml: `<meta name="digiindia-student-innovation-platform" content="${token}">`,
+        attemptCount: (verification && verification.attemptCount) || 0,
+        updatedAt: Date.now() / 1000
       };
+      await saveDoc('projectVerification', projectId, verification);
+    } else if (!verification.metaTagHtml) {
+      verification.metaTagHtml = `<meta name="digiindia-student-innovation-platform" content="${verification.verificationToken}">`;
     }
 
     res.json({ project, metadata, verification });
@@ -2700,23 +2721,38 @@ app.delete('/api/v1/projects/:projectId', authenticateToken, async (req, res) =>
     }
 
     const docIds = Array.from(new Set([projectId, project.id, project.projectId].filter(Boolean)));
-    if (firestore) {
-      for (const did of docIds) {
-        await firestore.collection('projects').doc(did).delete().catch(() => {});
-        await firestore.collection('projectMetadata').doc(did).delete().catch(() => {});
-        await firestore.collection('projectVerification').doc(did).delete().catch(() => {});
-      }
+    for (const did of docIds) {
+      await deleteDoc('projects', did);
+      await deleteDoc('projectMetadata', did);
+      await deleteDoc('projectVerification', did);
     }
+
     ['projects', 'projectMetadata', 'projectVerification'].forEach(col => {
       const fp = path.join(DATA_STORE_DIR, `${col}.json`);
       if (fs.existsSync(fp)) {
         try {
           const data = JSON.parse(fs.readFileSync(fp, 'utf-8'));
-          delete data[projectId];
-          fs.writeFileSync(fp, JSON.stringify(data, null, 2));
+          let changed = false;
+          for (const key of Object.keys(data)) {
+            const item = data[key];
+            if (docIds.includes(key) || (item && (docIds.includes(item.projectId) || docIds.includes(item.id)))) {
+              delete data[key];
+              changed = true;
+            }
+          }
+          if (changed) {
+            fs.writeFileSync(fp, JSON.stringify(data, null, 2));
+          }
         } catch (e) {}
       }
     });
+
+    if (req.headers['x-peer-forwarded'] !== '1') {
+      forwardToPeer(`${PYTHON_PEER_BASE}/api/v1/projects/${encodeURIComponent(projectId)}`, 'DELETE', null, {
+        'Authorization': req.headers.authorization || ''
+      }).catch(() => {});
+    }
+
     res.json({ message: 'Project deleted successfully', projectId });
   } catch (err) {
     res.status(400).json({ detail: err.message });

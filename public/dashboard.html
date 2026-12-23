@@ -559,12 +559,17 @@
                     <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                 </div>
                 <div class="modal-body">
+                    <p id="modalMetaTagProjectTitle" class="fw-bold text-primary mb-2 small"></p>
                     <p class="text-muted small">Copy the generated HTML meta tag below and insert it into the <code>&lt;head&gt;</code> section of your project's homepage HTML:</p>
-                    <div class="p-3 bg-dark text-light rounded-3 position-relative mb-3">
-                        <code id="modalMetaTagText" class="text-warning font-monospace fs-6"></code>
+                    <div class="p-3 bg-dark text-light rounded-3 position-relative mb-3 pe-5">
+                        <code id="modalMetaTagText" class="text-warning font-monospace fs-6 text-break"></code>
                         <button class="btn btn-sm btn-light position-absolute top-50 end-0 translate-middle-y me-2" onclick="copyMetaTag()"><i class="bi bi-clipboard me-1"></i>Copy Tag</button>
                     </div>
-                    <div class="alert alert-info py-2 small"><i class="bi bi-info-circle me-1"></i>After pasting this meta tag on your website, click <strong>"Run Ownership Crawler Check"</strong> under the Verify Project tab.</div>
+                    <div class="alert alert-info py-2 small"><i class="bi bi-info-circle me-1"></i>After pasting this meta tag on your website, click <strong>"Run Ownership Crawler Check"</strong> below or under the Verify Project tab.</div>
+                    <div class="d-flex justify-content-end gap-2">
+                        <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary btn-sm d-none" id="modalRunCrawlBtn"><i class="bi bi-arrow-repeat me-1"></i>Run Ownership Crawler Check</button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -1005,8 +1010,18 @@
             };
             try {
                 const res = await API.request("/projects", { method: "POST", body: JSON.stringify(payload) });
-                const metaTag = res.verification.metaTagHtml;
+                const metaTag = res.verification?.metaTagHtml || (res.verification?.verificationToken ? `<meta name="digiindia-student-innovation-platform" content="${res.verification.verificationToken}">` : '');
+                const pid = res.project?.projectId || '';
+                document.getElementById("modalMetaTagProjectTitle").innerText = payload.title ? `Project: ${payload.title}` : '';
                 document.getElementById("modalMetaTagText").innerText = metaTag;
+                const crawlBtn = document.getElementById("modalRunCrawlBtn");
+                if (crawlBtn && pid) {
+                    crawlBtn.classList.remove("d-none");
+                    crawlBtn.onclick = () => {
+                        bootstrap.Modal.getInstance(document.getElementById("metaTagModal"))?.hide();
+                        triggerCrawl(pid);
+                    };
+                }
                 
                 const bsModal = new bootstrap.Modal(document.getElementById("metaTagModal"));
                 bsModal.show();
@@ -1015,6 +1030,44 @@
                 API.showToast(err.message, "error");
             }
         });
+
+        let myProjectsCache = [];
+
+        async function openMetaTagModal(projectId, projectTitle = "") {
+            try {
+                const cached = myProjectsCache.find(p => (p.projectId || p.id) === projectId);
+                let metaTag = cached?.metaTagHtml || (cached?.verificationToken ? `<meta name="digiindia-student-innovation-platform" content="${cached.verificationToken}">` : "");
+                let title = projectTitle || cached?.title || "";
+
+                if (!metaTag) {
+                    const res = await API.request(`/projects/${projectId}`);
+                    const verif = res.verification || {};
+                    const token = verif.verificationToken || "";
+                    metaTag = verif.metaTagHtml || verif.metaTag || (token ? `<meta name="digiindia-student-innovation-platform" content="${token}">` : "");
+                    if (!title && res.project?.title) title = res.project.title;
+                }
+
+                if (!metaTag) {
+                    API.showToast("Verification meta tag is not available yet for this project.", "warning");
+                    return;
+                }
+
+                document.getElementById("modalMetaTagProjectTitle").innerText = title ? `Project: ${title}` : "";
+                document.getElementById("modalMetaTagText").innerText = metaTag;
+                const crawlBtn = document.getElementById("modalRunCrawlBtn");
+                if (crawlBtn) {
+                    crawlBtn.classList.remove("d-none");
+                    crawlBtn.onclick = () => {
+                        bootstrap.Modal.getInstance(document.getElementById("metaTagModal"))?.hide();
+                        triggerCrawl(projectId);
+                    };
+                }
+                const bsModal = bootstrap.Modal.getOrCreateInstance(document.getElementById("metaTagModal"));
+                bsModal.show();
+            } catch (err) {
+                API.showToast(err.message || "Unable to load verification tag", "error");
+            }
+        }
 
         function copyMetaTag() {
             const txt = document.getElementById("modalMetaTagText").innerText;
@@ -1027,18 +1080,20 @@
             const tbody = document.getElementById("myProjectsCrudTable");
             try {
                 const projects = await API.request("/projects/my");
-                tbody.innerHTML = projects.map(p => `
+                myProjectsCache = Array.isArray(projects) ? projects : [];
+                tbody.innerHTML = myProjectsCache.map(p => `
                     <tr>
                         <td class="fw-bold"><a href="/project.html?id=${p.projectId}" class="text-primary text-decoration-none">${p.title}</a></td>
                         <td>
                             <button class="btn btn-sm btn-outline-${p.visibility==='public'?'success':'secondary'}" onclick="toggleProjectVisibility('${p.projectId}', '${p.visibility}')">
-                                <i class="bi bi-${p.visibility==='public'?'eye':'eye-slash'} me-1"></i>${p.visibility.toUpperCase()}
+                                <i class="bi bi-${p.visibility==='public'?'eye':'eye-slash'} me-1"></i>${(p.visibility||'public').toUpperCase()}
                             </button>
                         </td>
-                        <td><span class="badge bg-${p.verificationStatus==='verified'?'success':'warning'}">${p.verificationStatus}</span></td>
+                        <td><span class="badge bg-${p.verificationStatus==='verified'?'success':'warning'}">${p.verificationStatus||'pending'}</span></td>
                         <td>${p.trustScore||40}</td>
-                        <td>
-                            <button class="btn btn-sm btn-outline-primary me-1" onclick="openEditProjectModal('${p.projectId}')"><i class="bi bi-pencil"></i> Edit</button>
+                        <td class="d-flex flex-wrap gap-1">
+                            <button class="btn btn-sm btn-outline-info" onclick="openMetaTagModal('${p.projectId}')" title="View Verification Meta Tag"><i class="bi bi-code-slash"></i> Tag</button>
+                            <button class="btn btn-sm btn-outline-primary" onclick="openEditProjectModal('${p.projectId}')"><i class="bi bi-pencil"></i> Edit</button>
                             <button class="btn btn-sm btn-outline-danger" onclick="deleteMyProject('${p.projectId}')"><i class="bi bi-trash"></i></button>
                         </td>
                     </tr>
@@ -1137,8 +1192,11 @@
                                 <h6 class="fw-bold text-primary mb-0">${p.title}</h6>
                                 <span class="badge bg-${p.verificationStatus === 'verified' ? 'success' : 'warning'}">${p.verificationStatus}</span>
                             </div>
-                            <p class="small text-muted mb-2 text-truncate">${p.repositoryURL}</p>
-                            <button class="btn btn-outline-primary btn-sm w-100" onclick="triggerCrawl('${p.projectId}')"><i class="bi bi-arrow-repeat me-1"></i>Run Ownership Crawler Check</button>
+                            <p class="small text-muted mb-2 text-truncate">${p.liveURL || p.repositoryURL}</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-info btn-sm" onclick="openMetaTagModal('${p.projectId}')"><i class="bi bi-code-slash me-1"></i>View Tag</button>
+                                <button class="btn btn-outline-primary btn-sm flex-grow-1" onclick="triggerCrawl('${p.projectId}')"><i class="bi bi-arrow-repeat me-1"></i>Run Ownership Crawler Check</button>
+                            </div>
                         </div>
                     </div>
                 `).join("");
@@ -1238,6 +1296,7 @@
                     API.showToast(res.log, "warning");
                 }
                 loadUserProjectsForVerification();
+                loadMyProjectsCrud();
             } catch (err) {
                 API.showToast(err.message, "error");
             }

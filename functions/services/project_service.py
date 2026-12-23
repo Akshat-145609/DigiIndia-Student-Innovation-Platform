@@ -186,19 +186,39 @@ class ProjectService:
         verif = verifications_repo.get(project_id) or {}
 
         # Auto-create verification record if missing so audit checks never fail
-        if not verif:
+        if not verif or not verif.get("verificationToken"):
+            import secrets
+            token = (verif or {}).get("verificationToken") or proj.get("verificationToken") or secrets.token_hex(12)
             verif = {
+                **(verif or {}),
                 "projectId": project_id,
                 "verificationStatus": proj.get("verificationStatus", "pending"),
                 "verificationMethod": "meta_tag",
-                "verificationToken": proj.get("verificationToken", project_id[:16])
+                "verificationToken": token,
+                "metaTag": f'<meta name="digiindia-student-innovation-platform" content="{token}">',
+                "metaTagHtml": f'<meta name="digiindia-student-innovation-platform" content="{token}">',
+                "updatedAt": time.time()
             }
+            verifications_repo.set(project_id, verif)
+        elif not verif.get("metaTagHtml"):
+            verif["metaTagHtml"] = f'<meta name="digiindia-student-innovation-platform" content="{verif["verificationToken"]}">'
 
         return {"project": proj, "metadata": meta, "verification": verif}
 
     @staticmethod
     def list_user_projects(owner_uid: str):
-        return projects_repo.query(filters=[("ownerUID", "==", owner_uid)])
+        projs = projects_repo.query(filters=[("ownerUID", "==", owner_uid)])
+        verifs = {str(v.get("projectId") or v.get("id")): v for v in verifications_repo.query(limit=500)}
+        enriched = []
+        for p in projs:
+            pid = str(p.get("projectId") or p.get("id") or "")
+            v = verifs.get(pid) or {}
+            token = v.get("verificationToken") or p.get("verificationToken") or ""
+            p_copy = dict(p)
+            p_copy["verificationToken"] = token
+            p_copy["metaTagHtml"] = f'<meta name="digiindia-student-innovation-platform" content="{token}">' if token else ""
+            enriched.append(p_copy)
+        return enriched
 
     @staticmethod
     def list_public_projects(limit: int = 50):

@@ -250,10 +250,24 @@ class FirestoreRepository:
         if not doc_id:
             return None
 
-        # 1. Local disk cache lookup by exact key
         col = _load_collection(self.collection_name)
-        if doc_id in col:
-            return col[doc_id]
+        local_doc = col.get(doc_id)
+
+        # For volatile/auth collections, check Firestore REST first for fresher updates
+        if self.collection_name in ("students", "otpVerifications"):
+            rest_doc = _fetch_firestore_rest_doc(self.collection_name, doc_id)
+            if rest_doc:
+                local_ts = float((local_doc or {}).get("updatedAt") or (local_doc or {}).get("createdAt") or 0)
+                remote_ts = float(rest_doc.get("updatedAt") or rest_doc.get("createdAt") or 0)
+                if not local_doc or remote_ts >= local_ts:
+                    merged = {**(local_doc or {}), **rest_doc}
+                    col[doc_id] = merged
+                    _save_collection(self.collection_name, col)
+                    return merged
+
+        # 1. Local disk cache lookup by exact key
+        if local_doc is not None:
+            return local_doc
 
         # 2. Local disk cache lookup by entity fields
         for k, v in col.items():
@@ -365,14 +379,28 @@ class FirestoreRepository:
         except Exception:
             pass
 
-        # Local disk store supplements and overrides remote docs
+        # Local disk store supplements remote docs only when newer (or missing remotely)
+        disk_updated = False
         for doc_id, doc_data in disk_col.items():
             if doc_id in combined_dict:
-                merged = dict(combined_dict[doc_id])
-                merged.update(doc_data)
-                combined_dict[doc_id] = merged
+                remote_doc = combined_dict[doc_id]
+                local_ts = float(doc_data.get("updatedAt") or doc_data.get("createdAt") or 0)
+                remote_ts = float(remote_doc.get("updatedAt") or remote_doc.get("createdAt") or 0)
+                if remote_ts > local_ts:
+                    merged = dict(doc_data)
+                    merged.update(remote_doc)
+                    combined_dict[doc_id] = merged
+                    disk_col[doc_id] = merged
+                    disk_updated = True
+                else:
+                    merged = dict(remote_doc)
+                    merged.update(doc_data)
+                    combined_dict[doc_id] = merged
             else:
                 combined_dict[doc_id] = {"id": doc_id, **doc_data}
+
+        if disk_updated and self.collection_name in ("students", "otpVerifications"):
+            _save_collection(self.collection_name, disk_col)
 
 
         results = []

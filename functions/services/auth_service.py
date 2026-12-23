@@ -19,11 +19,12 @@ def _peer_call_node(endpoint: str, method: str = "POST", data: dict = None) -> d
         import httpx
         peer_base = getattr(settings, "NODE_PEER_BASE", "https://digiindia-student-innovation-platform-2.onrender.com")
         url = f"{peer_base}{endpoint}"
-        with httpx.Client(timeout=6.0) as client:
+        headers = {"Accept": "application/json", "X-Peer-Forwarded": "1"}
+        with httpx.Client(timeout=4.5) as client:
             if method.upper() == "POST":
-                r = client.post(url, json=data or {}, headers={"Accept": "application/json"})
+                r = client.post(url, json=data or {}, headers=headers)
             else:
-                r = client.get(url, headers={"Accept": "application/json"})
+                r = client.get(url, headers=headers)
             if r.status_code == 200:
                 return r.json()
     except Exception:
@@ -179,7 +180,7 @@ class AuthService:
         }
 
     @classmethod
-    def login(cls, schema: LoginSchema):
+    def login(cls, schema: LoginSchema, allow_peer: bool = True):
         identifier = schema.identifier.strip()
         target = identifier.lower()
         student = None
@@ -187,7 +188,9 @@ class AuthService:
         # Fetch all student records across Firestore and local store
         all_students = students_repo.query(limit=500)
         
-        # 1. Search for matching SPN, Email, SecurityEmail, Phone, or UID
+        # 1. Search for matching SPN, Email, UID first; fallback to SecurityEmail or Phone
+        primary_matches = []
+        secondary_matches = []
         for s in all_students:
             spn = str(s.get("spn", "")).strip().lower()
             email = str(s.get("email", "")).strip().lower()
@@ -195,8 +198,17 @@ class AuthService:
             phone = str(s.get("phone", "")).strip().lower()
             uid = str(s.get("uid", "")).strip().lower()
 
-            if target in [spn, email, sec_email, phone, uid]:
-                student = s
+            if target in [spn, email, uid]:
+                primary_matches.append(s)
+            elif target in [sec_email, phone]:
+                secondary_matches.append(s)
+
+        candidates = primary_matches + secondary_matches
+        student = candidates[0] if candidates else None
+        # Prefer the candidate whose password actually verifies if multiple match
+        for cand in candidates:
+            if cls.verify_password(schema.password, cand.get("passwordHash", "")):
+                student = cand
                 break
 
         # Check for Super Admin bypass login
@@ -238,27 +250,28 @@ class AuthService:
                 "token": token
             }
 
-        # Peer Authentication Failover: Check Node.js Render Gateway
-        peer_data = _peer_call_node("/api/v1/auth/login", "POST", {"identifier": schema.identifier, "password": schema.password})
-        if peer_data and peer_data.get("token") and peer_data.get("student"):
-            peer_s = peer_data["student"]
-            uid = peer_s.get("uid") or (student.get("uid") if student else str(uuid.uuid4()))
-            synced_student = {
-                **(student or {}),
-                "uid": uid,
-                "spn": peer_s.get("spn") or (student.get("spn") if student else ""),
-                "email": peer_s.get("email") or (student.get("email") if student else target),
-                "passwordHash": cls.hash_password(schema.password),
-                "role": peer_s.get("role", "student"),
-                "status": "active",
-                "verificationStatus": "verified",
-                "updatedAt": time.time()
-            }
-            try:
-                students_repo.set(uid, synced_student)
-            except Exception:
-                pass
-            return peer_data
+        # Peer Authentication Failover: Check Node.js Render Gateway (with loop guard)
+        if allow_peer:
+            peer_data = _peer_call_node("/api/v1/auth/login", "POST", {"identifier": schema.identifier, "password": schema.password})
+            if peer_data and peer_data.get("token") and peer_data.get("student"):
+                peer_s = peer_data["student"]
+                uid = peer_s.get("uid") or (student.get("uid") if student else str(uuid.uuid4()))
+                synced_student = {
+                    **(student or {}),
+                    "uid": uid,
+                    "spn": peer_s.get("spn") or (student.get("spn") if student else ""),
+                    "email": peer_s.get("email") or (student.get("email") if student else target),
+                    "passwordHash": cls.hash_password(schema.password),
+                    "role": peer_s.get("role", "student"),
+                    "status": "active",
+                    "verificationStatus": "verified",
+                    "updatedAt": time.time()
+                }
+                try:
+                    students_repo.set(uid, synced_student)
+                except Exception:
+                    pass
+                return peer_data
 
         raise Exception("Invalid SPN/Email or password")
 
@@ -338,7 +351,7 @@ class AuthService:
         }
 
     @classmethod
-    def reset_password_with_otp(cls, identifier: str, otp: str, new_password: str):
+    def reset_password_with_otp(cls, identifier: str, otp: str, new_password: str, allow_peer: bool = True):
         if len(new_password) < 6:
             raise Exception("New password must be at least 6 characters long")
 
@@ -363,7 +376,7 @@ class AuthService:
         if record and time.time() <= record.get("expiresAt", 0) and record.get("otp") == otp:
             reset_success = True
             otps_repo.delete(target_email)
-        else:
+        elif allow_peer:
             # Peer reset fallback with Node Render
             peer_res = _peer_call_node("/api/v1/auth/forgot-password/reset", "POST", {
                 "identifier": identifier,
@@ -376,21 +389,11 @@ class AuthService:
         if not reset_success:
             raise Exception("Invalid OTP verification code or expired request")
 
-        # Hash and update password locally
+        # Hash and update password locally & in Firestore
         hashed_password = cls.hash_password(new_password)
         student["passwordHash"] = hashed_password
         student["updatedAt"] = time.time()
         students_repo.set(student["uid"], student)
-
-        # Non-blocking peer sync to Node Render
-        try:
-            _peer_call_node("/api/v1/auth/forgot-password/reset", "POST", {
-                "identifier": identifier,
-                "otp": otp,
-                "newPassword": new_password
-            })
-        except Exception:
-            pass
 
         return {"message": "Password reset successfully! You can now log in with your new password.", "status": "success"}
 

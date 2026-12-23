@@ -151,7 +151,8 @@
                         <div class="alert alert-info py-2 small">
                             <i class="bi bi-info-circle me-1"></i>Use your 8-digit SPN or registered Email address.
                         </div>
-                        <button type="submit" class="btn btn-gradient w-100 py-2 shadow-sm mb-2">Login Now</button>
+                        <div id="loginErrorAlert" class="alert alert-danger py-2 small d-none"></div>
+                        <button type="submit" id="loginSubmitBtn" class="btn btn-gradient w-100 py-2 shadow-sm mb-2">Login Now</button>
                     </form>
                     <div class="text-center mt-3 pt-2 border-top">
                         <span class="small text-muted">Don't have an account? </span>
@@ -171,6 +172,7 @@
                     <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                 </div>
                 <div class="modal-body">
+                    <div id="fpErrorAlert" class="alert alert-danger py-2 small d-none"></div>
                     <div id="forgotStep1">
                         <p class="small text-muted mb-3">Enter your 8-digit SPN or Primary/Security Email to receive a 6-digit verification OTP code.</p>
                         <div class="mb-3">
@@ -362,6 +364,10 @@
             e.preventDefault();
             const identifier = document.getElementById("loginIdentifier").value.trim();
             const password = document.getElementById("loginPassword").value.trim();
+            const errBox = document.getElementById("loginErrorAlert");
+            const submitBtn = document.getElementById("loginSubmitBtn");
+            if (errBox) { errBox.classList.add("d-none"); errBox.textContent = ""; }
+            if (submitBtn) { submitBtn.disabled = true; submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Signing in...'; }
 
             try {
                 const res = await API.request("/auth/login", {
@@ -398,7 +404,10 @@
 
                 completeLoginRedirect(res);
             } catch (err) {
+                if (errBox) { errBox.textContent = err.message; errBox.classList.remove("d-none"); }
                 API.showToast(err.message, "error");
+            } finally {
+                if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "Login Now"; }
             }
         });
 
@@ -421,8 +430,11 @@
         }
 
         async function sendPasswordResetOTP() {
+            const fpErr = document.getElementById("fpErrorAlert");
+            if (fpErr) { fpErr.classList.add("d-none"); fpErr.textContent = ""; }
             const identifier = document.getElementById("fpIdentifier").value.trim();
             if (!identifier) {
+                if (fpErr) { fpErr.textContent = "Please enter your SPN or Email address"; fpErr.classList.remove("d-none"); }
                 API.showToast("Please enter your SPN or Email address", "error");
                 return;
             }
@@ -436,19 +448,24 @@
                 document.getElementById("forgotStep2").classList.remove("d-none");
                 API.showToast("Verification OTP sent to registered email addresses!", "success");
             } catch (err) {
+                if (fpErr) { fpErr.textContent = err.message; fpErr.classList.remove("d-none"); }
                 API.showToast(err.message, "error");
             }
         }
 
         async function submitPasswordReset() {
+            const fpErr = document.getElementById("fpErrorAlert");
+            if (fpErr) { fpErr.classList.add("d-none"); fpErr.textContent = ""; }
             const otpCode = document.getElementById("fpOtpCode").value.trim();
             const newPassword = document.getElementById("fpNewPassword").value.trim();
 
             if (!otpCode || otpCode.length !== 6) {
+                if (fpErr) { fpErr.textContent = "Please enter valid 6-digit OTP code"; fpErr.classList.remove("d-none"); }
                 API.showToast("Please enter valid 6-digit OTP code", "error");
                 return;
             }
             if (!newPassword || newPassword.length < 6) {
+                if (fpErr) { fpErr.textContent = "New password must be at least 6 characters"; fpErr.classList.remove("d-none"); }
                 API.showToast("New password must be at least 6 characters", "error");
                 return;
             }
@@ -471,6 +488,7 @@
                 const loginModal = new bootstrap.Modal(document.getElementById("loginModal"));
                 loginModal.show();
             } catch (err) {
+                if (fpErr) { fpErr.textContent = err.message; fpErr.classList.remove("d-none"); }
                 API.showToast(err.message, "error");
             }
         }

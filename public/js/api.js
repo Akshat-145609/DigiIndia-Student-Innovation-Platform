@@ -122,8 +122,9 @@ const API = {
     showToast(message, type = "info") {
         const container = document.getElementById("toast-container") || document.body;
         const toast = document.createElement("div");
-        toast.className = `alert alert-${type === "error" ? "danger" : type} alert-dismissible fade show position-fixed bottom-0 end-0 m-3 z-3 shadow-lg`;
+        toast.className = `alert alert-${type === "error" ? "danger" : type} alert-dismissible fade show position-fixed bottom-0 end-0 m-3 shadow-lg`;
         toast.style.minWidth = "300px";
+        toast.style.zIndex = "2050";
         toast.innerHTML = `
             <strong>${type === "error" ? "Error" : "Notice"}:</strong> ${message}
             <button type="button" class="btn-close" data-bs-dismiss="alert"></button>

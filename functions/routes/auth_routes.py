@@ -1,4 +1,4 @@
-from fastapi import APIRouter, HTTPException, Depends
+from fastapi import APIRouter, HTTPException, Depends, Request
 from models.schemas import StudentRegisterSchema, LoginSchema, OTPRequestSchema, OTPVerifySchema
 from services.auth_service import AuthService
 from services.ecosystem_service import EcosystemService
@@ -32,9 +32,10 @@ def login_info():
     }
 
 @router.post("/login")
-def login(schema: LoginSchema):
+def login(schema: LoginSchema, request: Request):
     try:
-        return AuthService.login(schema)
+        allow_peer = request.headers.get("x-peer-forwarded") != "1"
+        return AuthService.login(schema, allow_peer=allow_peer)
     except Exception as e:
         raise HTTPException(status_code=401, detail=str(e))
 
@@ -74,9 +75,10 @@ def request_password_reset_otp(schema: ResetRequestSchema):
         raise HTTPException(status_code=400, detail=str(e))
 
 @router.post("/forgot-password/reset")
-def reset_password(schema: ResetConfirmSchema):
+def reset_password(schema: ResetConfirmSchema, request: Request):
     try:
-        return AuthService.reset_password_with_otp(schema.identifier, schema.otp, schema.newPassword)
+        allow_peer = request.headers.get("x-peer-forwarded") != "1"
+        return AuthService.reset_password_with_otp(schema.identifier, schema.otp, schema.newPassword, allow_peer=allow_peer)
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
 
